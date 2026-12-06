@@ -1,0 +1,10 @@
+{
+  "type": "nekorodynamictrees:bop_twiglet",
+  "family": "mangrove",
+  "leaves_properties": "nekorodynamictrees:bop_mangrove_twiglet",
+  "perfect_biomes": {
+    "type": "biomesoplenty:bog"
+  },
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

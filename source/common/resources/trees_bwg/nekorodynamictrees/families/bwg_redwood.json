@@ -1,0 +1,16 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_redwood",
+  "common_species": "nekorodynamictrees:bwg_redwood",
+  "primitive_log": "biomeswevegone:redwood_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_redwood_log",
+  "max_branch_radius": 24,
+  "max_signal_depth": 64,
+  "generate_surface_root": true,
+  "conifer_variants": true,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/redwood/log",
+    "branch_top": "biomeswevegone:block/redwood/log_top",
+    "stripped_branch": "biomeswevegone:block/redwood/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/redwood/stripped_log_top"
+  }
+}

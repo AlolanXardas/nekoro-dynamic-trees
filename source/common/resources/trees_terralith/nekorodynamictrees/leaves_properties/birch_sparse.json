@@ -1,0 +1,5 @@
+{
+  "primitive_leaves": "minecraft:birch_leaves",
+  "cell_kit": "nekorodynamictrees:sparse",
+  "scruffy_leaf_chance": 0.5
+}

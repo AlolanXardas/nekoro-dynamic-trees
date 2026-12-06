@@ -1,0 +1,21 @@
+{
+  "family": "nekorodynamictrees:bwg_aspen",
+  "tapering": 0.25,
+  "signal_energy": 10.0,
+  "growth_rate": 0.8,
+  "lowest_branch_height": 6,
+  "soil_longevity": 2,
+  "leaves_properties": "nekorodynamictrees:bwg_aspen",
+  "growth_logic_kit": "nekorodynamictrees:bwg_aspen",
+  "always_show_on_waila": false,
+  "perfect_biomes": {
+    "name": "biomeswevegone:aspen.*"
+  },
+  "features": [
+    "conifer_topper"
+  ],
+  "generate_seed": false,
+  "generate_sapling": false,
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

@@ -1,0 +1,5 @@
+{
+  "primitive_soil": "biomeswevegone:lush_farmland",
+  "acceptable_soils": [ "dirt_like" ],
+  "substitute_soil" : "nekorodynamictrees:bwg_lush_dirt"
+}

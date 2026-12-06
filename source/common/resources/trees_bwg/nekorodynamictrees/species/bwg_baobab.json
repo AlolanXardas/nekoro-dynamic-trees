@@ -1,0 +1,55 @@
+{
+  "family": "nekorodynamictrees:bwg_baobab",
+  "tapering": 1.1,
+  "signal_energy": 28.0,
+  "up_probability": 1,
+  "lowest_branch_height": 15,
+  "growth_rate": 0.4,
+  "soil_longevity": 20,
+  "max_branch_radius": 24,
+  "leaves_properties": "nekorodynamictrees:bwg_baobab",
+  "perfect_biomes": {
+    "name": "biomeswevegone:.*baobab.*"
+  },
+  "primitive_saplings": [
+    "biomeswevegone:baobab_sapling",
+    {
+      "sapling_item": "biomeswevegone:baobab_fruit",
+      "can_craft_seed_to_sapling": false
+    }
+  ],
+  "fruits": [
+    "nekorodynamictrees:bwg_baobab_fruit"
+  ],
+  "features": [
+    {
+      "name": "clear_volume",
+      "properties": {
+        "height": 20
+      }
+    },
+    {
+      "name": "mound",
+      "properties": {
+        "offset": false
+      }
+    },
+    {
+      "name": "fruit",
+      "properties": {
+        "fruit": "nekorodynamictrees:bwg_baobab_fruit"
+      }
+    },
+    {
+      "name": "alt_leaves",
+      "properties": {
+        "alternative_leaves": "nekorodynamictrees:bwg_flowering_baobab",
+        "place_chance": 0.25
+      }
+    }
+  ],
+  "generate_seed": true,
+  "generate_sapling": true,
+  "preferred_climate": "arid",
+  "climate_tolerance": 0.5
+}

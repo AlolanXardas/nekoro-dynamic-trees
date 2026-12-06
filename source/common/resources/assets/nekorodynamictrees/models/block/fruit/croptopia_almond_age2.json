@@ -1,0 +1,79 @@
+{
+  "render_type": "minecraft:cutout",
+  "credit": "Made with Blockbench",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "nekorodynamictrees:block/croptopia_almond",
+    "fruit": "nekorodynamictrees:block/croptopia_almond"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        11,
+        6
+      ],
+      "to": [
+        10,
+        16,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            5,
+            8,
+            10
+          ],
+          "texture": "#fruit"
+        },
+        "east": {
+          "uv": [
+            4,
+            5,
+            8,
+            10
+          ],
+          "texture": "#fruit"
+        },
+        "south": {
+          "uv": [
+            4,
+            5,
+            8,
+            10
+          ],
+          "texture": "#fruit"
+        },
+        "west": {
+          "uv": [
+            4,
+            5,
+            8,
+            10
+          ],
+          "texture": "#fruit"
+        },
+        "up": {
+          "uv": [
+            4,
+            0,
+            8,
+            4
+          ],
+          "texture": "#fruit"
+        },
+        "down": {
+          "uv": [
+            4,
+            11,
+            8,
+            15
+          ],
+          "texture": "#fruit"
+        }
+      }
+    }
+  ]
+}

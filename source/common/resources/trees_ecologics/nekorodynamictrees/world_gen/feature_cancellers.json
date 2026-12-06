@@ -1,0 +1,21 @@
+[
+  {
+    "__comment": "Ecologics' own trees where Dynamic Trees versions grow instead",
+    "select": {
+      "name": "minecraft:(beach|plains|forest|flower_forest|windswept_forest)"
+    },
+    "cancellers": {
+      "type": "tree",
+      "namespace": "ecologics"
+    }
+  },
+  {
+    "select": {
+      "name": "minecraft:lush_caves"
+    },
+    "cancellers": {
+      "type": "rooted_tree",
+      "namespace": "ecologics"
+    }
+  }
+]

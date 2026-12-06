@@ -1,0 +1,16 @@
+{
+  "type": "nekorodynamictrees:bwg_diagonal_palm",
+  "common_leaves": "nekorodynamictrees:bwg_palm",
+  "common_species": "nekorodynamictrees:bwg_palm",
+  "primitive_log": "biomeswevegone:palm_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_palm_log",
+  "primary_thickness": 3,
+  "secondary_thickness": 4,
+  "max_branch_radius": 24,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/palm/log",
+    "branch_top": "biomeswevegone:block/palm/log_top",
+    "stripped_branch": "biomeswevegone:block/palm/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/palm/stripped_log_top"
+  }
+}

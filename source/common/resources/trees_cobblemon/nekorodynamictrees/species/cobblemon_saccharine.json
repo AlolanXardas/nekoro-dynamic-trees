@@ -1,0 +1,15 @@
+{
+  "__comment": "Only in world generation: the leaves drop Cobblemon's own sapling (hand-made loot tables), which grows Cobblemon's tree with its honey",
+  "family": "nekorodynamictrees:cobblemon_saccharine",
+  "tapering": 0.3,
+  "signal_energy": 12.0,
+  "growth_rate": 0.8,
+  "leaves_properties": "nekorodynamictrees:cobblemon_saccharine",
+  "generate_seed": false,
+  "generate_sapling": false,
+  "features": [
+    "bee_nest"
+  ],
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5
+}

@@ -1,0 +1,8 @@
+{
+  "render_type": "minecraft:cutout",
+  "parent": "nekorodynamictrees:block/cobblemon_apricorn_stage_3",
+  "textures": {
+    "particle": "cobblemon:block/crops/pink_apricorn",
+    "apricorn": "cobblemon:block/crops/pink_apricorn"
+  }
+}

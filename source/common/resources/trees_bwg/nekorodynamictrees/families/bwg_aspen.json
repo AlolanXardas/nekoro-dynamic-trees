@@ -1,0 +1,14 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_aspen",
+  "common_species": "nekorodynamictrees:bwg_aspen",
+  "primitive_log": "biomeswevegone:aspen_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_aspen_log",
+  "max_branch_radius": 8,
+  "conifer_variants": true,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/aspen/log",
+    "branch_top": "biomeswevegone:block/aspen/log_top",
+    "stripped_branch": "biomeswevegone:block/aspen/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/aspen/stripped_log_top"
+  }
+}

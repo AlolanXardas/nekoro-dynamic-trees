@@ -1,0 +1,12 @@
+{
+  "type": "scruffy",
+  "scruffy_leaf_chance": 0.33,
+  "primitive_leaves": "biomeswevegone:willow_leaves",
+  "cell_kit": "nekorodynamictrees:bwg_sparse",
+  "model_overrides": {
+    "leaves": "biomeswevegone:block/willow_leaves"
+  },
+  "texture_overrides": {
+    "leaves": "biomeswevegone:block/willow/leaves"
+  }
+}

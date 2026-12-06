@@ -1,0 +1,13 @@
+{
+  "type": "palm",
+  "common_leaves": "nekorodynamictrees:coconut",
+  "common_species": "nekorodynamictrees:coconut",
+  "primitive_log": "ecologics:coconut_log",
+  "primitive_stripped_log": "ecologics:stripped_coconut_log",
+  "primary_thickness": 3,
+  "secondary_thickness": 4,
+  "max_branch_radius": 8,
+  "lang_overrides": {
+    "branch": "Palm Tree"
+  }
+}

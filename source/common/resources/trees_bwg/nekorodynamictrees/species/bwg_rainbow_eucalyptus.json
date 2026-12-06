@@ -1,0 +1,35 @@
+{
+  "type": "nekorodynamictrees:bwg_generates_on_extra_soil",
+  "extra_soil_for_worldgen": "biomeswevegone:mossy_stone",
+  "soil_replacement_for_worldgen": "biomeswevegone:overgrown_stone",
+  "family": "nekorodynamictrees:bwg_rainbow_eucalyptus",
+  "tapering": 0.2,
+  "signal_energy": 32.0,
+  "up_probability": 3,
+  "lowest_branch_height": 16,
+  "growth_rate": 1.4,
+  "growth_logic_kit": {
+    "name": "nekorodynamictrees:bwg_variate_height",
+    "properties": {
+      "height_variation": 4
+    }
+  },
+  "leaves_properties": "nekorodynamictrees:bwg_rainbow_eucalyptus",
+  "mega_species": "nekorodynamictrees:bwg_mega_rainbow_eucalyptus",
+  "perfect_biomes": {
+    "tag": "#minecraft:is_jungle"
+  },
+  "primitive_saplings": [
+    "biomeswevegone:rainbow_eucalyptus_sapling"
+  ],
+  "features": [
+    "bee_nest"
+  ],
+  "lang_overrides": {
+    "seed": "Rainbow Eucalyptus Capsule"
+  },
+  "generate_seed": true,
+  "generate_sapling": true,
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5
+}

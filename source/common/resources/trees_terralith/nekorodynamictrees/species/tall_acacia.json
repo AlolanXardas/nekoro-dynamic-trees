@@ -1,0 +1,24 @@
+{
+  "family": "acacia",
+  "tapering": 0.15,
+  "signal_energy": 24.0,
+  "up_probability": 1,
+  "lowest_branch_height": 6,
+  "growth_rate": 0.6,
+  "growth_logic_kit": "nekorodynamictrees:tall_deciduous",
+  "leaves_properties": "acacia",
+  "perfect_biomes": {
+    "type": "savanna"
+  },
+  "features": [
+    {
+      "name": "vines",
+      "properties": {
+        "quantity": 16,
+        "max_length": 16
+      }
+    }
+  ],
+  "preferred_climate": "arid",
+  "climate_tolerance": 0.5
+}

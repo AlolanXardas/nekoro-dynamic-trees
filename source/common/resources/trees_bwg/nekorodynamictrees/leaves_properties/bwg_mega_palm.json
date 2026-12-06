@@ -1,0 +1,13 @@
+{
+  "type": "palm",
+  "primitive_leaves": "biomeswevegone:palm_leaves",
+  "cell_kit": "nekorodynamictrees:bwg_palm",
+  "color": "#BBFF59",
+  "model_overrides": {
+    "leaves": "biomeswevegone:block/palm_leaves"
+  },
+  "texture_overrides": {
+    "leaves": "biomeswevegone:block/palm/leaves"
+  },
+  "seed_drop_chances": [0.03125, 0.0625, 0.09375, 0.125]
+}

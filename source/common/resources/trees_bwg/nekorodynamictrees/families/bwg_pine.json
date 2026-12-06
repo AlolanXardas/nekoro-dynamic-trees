@@ -1,0 +1,16 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_pine",
+  "common_species": "nekorodynamictrees:bwg_pine",
+  "primitive_log": "biomeswevegone:pine_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_pine_log",
+  "max_branch_radius": 24,
+  "conifer_variants": true,
+  "generate_surface_root": true,
+  "max_signal_depth": 64,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/pine/log",
+    "branch_top": "biomeswevegone:block/pine/log_top",
+    "stripped_branch": "biomeswevegone:block/pine/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/pine/stripped_log_top"
+  }
+}

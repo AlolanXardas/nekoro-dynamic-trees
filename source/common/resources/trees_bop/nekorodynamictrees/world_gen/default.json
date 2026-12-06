@@ -1,0 +1,771 @@
+[
+  {
+    "select": {
+      "name": "biomesoplenty:tropics"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_palm": 6,
+          "nekorodynamictrees:bop_flowering_oak_undergrowth": 2,
+          "nekorodynamictrees:bop_jungle_twiglet": 2,
+          "cocoa": 1
+        }
+      },
+      "density": [
+        5.0
+      ],
+      "chance": 1.0,
+      "forestness": 0.5
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:rainforest"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_mahogany": 9,
+          "nekorodynamictrees:bop_short_jungle": 2,
+          "cocoa": 1
+        }
+      },
+      "density": 1.0,
+      "chance": 1.0,
+      "forestness": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:rocky_rainforest"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_mahogany": 1,
+          "nekorodynamictrees:bop_jungle_twiglet": 6,
+          "oak_undergrowth": 2
+        }
+      },
+      "density": 1.0,
+      "chance": 1.0,
+      "forestness": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:floodplain"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_sparse_oak": 1,
+          "oak_undergrowth": 1
+        }
+      },
+      "density": 0.5,
+      "chance": 0.3
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:auroral_garden"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_rainbow_birch": 6,
+          "nekorodynamictrees:bop_fir": 3,
+          "oak_undergrowth": 1
+        }
+      },
+      "density": 0.5,
+      "chance": 0.8,
+      "forestness": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:jade_cliffs"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_spruce_undergrowth": 15,
+          "spruce": 1
+        }
+      },
+      "density": 1.0,
+      "chance": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:.*woodland"
+    },
+    "apply": {
+      "species": "oak",
+      "density": 0.5,
+      "chance": 0.8,
+      "forestness": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:old_growth_woodland"
+    },
+    "apply": {
+      "density": 1.5,
+      "chance": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:prairie"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_sparse_oak": 7,
+          "oak": 1
+        }
+      },
+      "density": 0.2,
+      "chance": 0.2
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:lavender_field"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_jacaranda": 7,
+          "nekorodynamictrees:bop_flowering_oak": 1
+        }
+      },
+      "density": 0.1,
+      "chance": 0.3
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:jacaranda_glade"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_jacaranda": 7,
+          "nekorodynamictrees:bop_flowering_oak": 1,
+          "nekorodynamictrees:bop_snowblossom_twiglet": 1,
+          "nekorodynamictrees:bop_cherry_twiglet": 1
+        }
+      },
+      "density": 1.0,
+      "chance": 0.75,
+      "forestness": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:snowblossom_grove"
+    },
+    "apply": {
+      "species": "nekorodynamictrees:bop_snowblossom",
+      "density": [
+        0.3
+      ],
+      "chance": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:grove_clearing"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_sparse_oak": 1,
+          "oak_undergrowth": 3,
+          "nekorodynamictrees:bop_flowering_oak_undergrowth": 3
+        }
+      },
+      "density": 0.5,
+      "chance": 0.4
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:mediterranean_forest"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_dark_poplar": 3,
+          "nekorodynamictrees:bop_spruce_poplar": 3,
+          "oak_undergrowth": 1,
+          "nekorodynamictrees:bop_flowering_oak_undergrowth": 1,
+          "nekorodynamictrees:bop_sparse_oak": 3
+        }
+      },
+      "density": 0.4,
+      "chance": 0.5,
+      "forestness": 0.5
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:scrubland"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_oak_twiglet": 1,
+          "nekorodynamictrees:bop_spruce_twiglet": 1
+        }
+      },
+      "density": 0.2,
+      "chance": 0.4
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:tundra"
+    },
+    "apply": {
+      "species": "nekorodynamictrees:bop_maple_twiglet",
+      "density": 0.1,
+      "chance": 0.4
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:bog"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_maple_twiglet": 1,
+          "nekorodynamictrees:bop_mangrove_twiglet": 1,
+          "nekorodynamictrees:bop_spruce_twiglet": 1
+        }
+      },
+      "density": 0.9,
+      "chance": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:.*wasteland"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_dead": 1,
+          "nekorodynamictrees:bop_dying": 1
+        }
+      },
+      "density": 0.1,
+      "chance": 0.01
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:wooded_wasteland"
+    },
+    "apply": {
+      "chance": 0.5
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:volcanic_plains"
+    },
+    "apply": {
+      "species": "nekorodynamictrees:bop_dark_oak_twiglet",
+      "density": 0.1,
+      "chance": 0.6
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:lush_desert"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_acacia_undergrowth": 4,
+          "nekorodynamictrees:bop_sparse_acacia": 1
+        }
+      },
+      "density": 0.4,
+      "chance": 0.5
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:dryland"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_sparse_oak": 1,
+          "nekorodynamictrees:bop_oak_twiglet": 4,
+          "nekorodynamictrees:bop_acacia_twiglet": 2
+        }
+      },
+      "density": 0.8,
+      "chance": 0.4
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:shrubland"
+    },
+    "apply": {
+      "species": "oak_undergrowth",
+      "density": 0.01,
+      "chance": 0.5
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:rocky_shrubland"
+    },
+    "apply": {
+      "species": "oak_undergrowth",
+      "density": 0.01,
+      "chance": 0.1
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:orchard"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_flowering_oak": 1,
+          "nekorodynamictrees:bop_flowering_apple_oak": 5
+        }
+      },
+      "density": 0.2,
+      "chance": 0.3
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:redwood_forest"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_redwood": 5,
+          "nekorodynamictrees:bop_small_redwood": 3,
+          "oak_undergrowth": 1
+        }
+      },
+      "density": 1.0,
+      "chance": 1.0,
+      "forestness": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:.*fir_clearing"
+    },
+    "apply": {
+      "species": "nekorodynamictrees:bop_fir",
+      "density": 2,
+      "chance": 0.1,
+      "forestness": 0.25
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:coniferous_forest"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_mega_fir": 5,
+          "nekorodynamictrees:bop_fir": 1
+        }
+      },
+      "density": [
+        0.8
+      ],
+      "chance": 1.0,
+      "forestness": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:snowy_coniferous_forest"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_mega_fir": 6,
+          "nekorodynamictrees:bop_fir": 4
+        }
+      },
+      "density": [
+        0.6
+      ],
+      "chance": 0.9,
+      "forestness": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:.*maple_woods"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_red_maple": 9,
+          "spruce": 1
+        }
+      },
+      "density": 0.8,
+      "chance": 0.9,
+      "forestness": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:seasonal_forest"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_red_maple": 32,
+          "nekorodynamictrees:bop_orange_maple": 32,
+          "nekorodynamictrees:bop_yellow_maple": 32,
+          "oak": 15,
+          "apple_oak": 1
+        }
+      },
+      "density": 0.9,
+      "chance": 0.8,
+      "forestness": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:pumpkin_patch"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_orange_maple": 1,
+          "oak_undergrowth": 4,
+          "nekorodynamictrees:bop_oak_twiglet": 6
+        }
+      },
+      "density": 0.5,
+      "chance": 0.7
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:ominous_woods"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_mega_umbran": 3,
+          "nekorodynamictrees:bop_umbran": 2,
+          "nekorodynamictrees:bop_dead": 1,
+          "nekorodynamictrees:bop_dying": 2
+        }
+      },
+      "density": 1.0,
+      "chance": 1.0,
+      "forestness": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:field"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "oak_undergrowth": 25,
+          "spruce": 1
+        }
+      },
+      "density": 0.8,
+      "chance": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:forested_field"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "oak_undergrowth": 1,
+          "spruce": 3
+        }
+      },
+      "density": 1.0,
+      "chance": 1.0,
+      "forestness": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:bayou"
+    },
+    "apply": {
+      "species": "nekorodynamictrees:bop_cypress_willow",
+      "density": 0.6,
+      "chance": 0.4
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:dead_forest"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_dead": 1,
+          "nekorodynamictrees:bop_dying": 2,
+          "oak": 2,
+          "spruce": 2
+        }
+      },
+      "density": 0.7,
+      "chance": 0.3,
+      "forestness": 0.25
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:old_growth_dead_forest"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_tall_dead": 2,
+          "nekorodynamictrees:bop_tall_dying": 4,
+          "nekorodynamictrees:bop_dying": 1
+        }
+      },
+      "density": 1.0,
+      "chance": 0.3,
+      "forestness": 0.25
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:wetland"
+    },
+    "apply": {
+      "species": "nekorodynamictrees:bop_willow",
+      "density": 0.5,
+      "chance": 0.75,
+      "forestness": 0.75
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:mystic_grove"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_large_magic_poplar": 3,
+          "nekorodynamictrees:bop_magic_poplar": 5,
+          "nekorodynamictrees:bop_flowering_oak": 4,
+          "nekorodynamictrees:bop_mega_dark_oak": 2
+        }
+      },
+      "density": 1.0,
+      "chance": 1.0
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:muskeg"
+    },
+    "apply": {
+      "species": "nekorodynamictrees:bop_dead",
+      "density": 0.1,
+      "chance": 0.6
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:muskeg"
+    },
+    "apply": {
+      "species": {
+        "method": "splice_before",
+        "random": {
+          "...": 7,
+          "nekorodynamictrees:bop_mini_brown_mushroom": 1
+        }
+      }
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:mystic_grove"
+    },
+    "apply": {
+      "species": {
+        "method": "splice_before",
+        "random": {
+          "...": 6,
+          "nekorodynamictrees:red_mushroom": 1
+        }
+      }
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:fungal_jungle"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "oak_undergrowth": 9,
+          "oak": 1
+        }
+      },
+      "density": [
+        1.5
+      ],
+      "chance": 0.5
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:aspen_glade"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_aspen": 3
+        }
+      },
+      "density": 0.5,
+      "chance": 0.75,
+      "forestness": 0.75
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:hot_springs"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_pine": 3
+        }
+      },
+      "density": 0.4,
+      "chance": 0.5,
+      "forestness": 0.5
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:undergrowth"
+    },
+    "apply": {
+      "species": {
+        "random": {
+          "nekorodynamictrees:bop_hellbark": 1,
+          "nekorodynamictrees:bop_hellbark_bush": 7
+        }
+      },
+      "density": 0.6,
+      "chance": 0.8
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:fungal_jungle"
+    },
+    "apply": {
+      "species": {
+        "method": "splice_before",
+        "random": {
+          "...": 2,
+          "nekorodynamictrees:bop_toadstool": 1
+        }
+      },
+      "chance": 0.75
+    }
+  },
+  {
+    "select": {
+      "name": "biomesoplenty:glowing_grotto"
+    },
+    "apply": {
+      "species": "nekorodynamictrees:bop_glowshroom",
+      "density": [
+        2
+      ],
+      "chance": 0.8
+    }
+  },
+  {
+    "_comment": "Dynamic cacti in place of the cancelled vanilla ones",
+    "select": {
+      "name": "biomesoplenty:lush_desert"
+    },
+    "apply": {
+      "species": {
+        "method": "splice_before",
+        "random": {
+          "...": 8,
+          "nekorodynamictrees:pillar_cactus": 2,
+          "nekorodynamictrees:pipe_cactus": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "Origin trees",
+    "select": {
+      "name": "biomesoplenty:(wintry_)?origin_valley"
+    },
+    "apply": {
+      "species": "nekorodynamictrees:bop_origin",
+      "density": 0.5,
+      "chance": 0.9
+    }
+  },
+  {
+    "__comment": "Empyreal trees in the End",
+    "select": {
+      "name": "biomesoplenty:end_wilds"
+    },
+    "apply": {
+      "species": "nekorodynamictrees:bop_empyreal",
+      "density": 0.3,
+      "chance": 0.8
+    }
+  },
+  {
+    "__comment": "Null trees in the End",
+    "select": {
+      "name": "biomesoplenty:end_corruption"
+    },
+    "apply": {
+      "species": "nekorodynamictrees:bop_null",
+      "density": 0.2,
+      "chance": 0.3
+    }
+  }
+]

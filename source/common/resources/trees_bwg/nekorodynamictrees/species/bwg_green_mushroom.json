@@ -1,0 +1,32 @@
+{
+  "type": "nekorodynamictrees:mushroom",
+  "family": "nekorodynamictrees:bwg_white_mushroom",
+  "tapering": 0,
+  "signal_energy": 10,
+  "growth_rate": 1.2,
+  "soil_longevity": 3,
+  "cap_properties": "nekorodynamictrees:bwg_green_mushroom",
+  "generate_seed": true,
+  "generate_sapling": true,
+  "mushroom_shape_kit": {
+    "name": "nekorodynamictrees:bwg_linear",
+    "properties": {
+      "max_cap_age": 4,
+      "chance_to_age": 0.3
+    }
+  },
+  "primitive_sapling": "biomeswevegone:green_mushroom",
+  "acceptable_soils": [
+    "fungus_like"
+  ],
+  "sapling_shape": "nekorodynamictrees:bwg_tall_flat_mushroom",
+  "features": [
+    "bottom_flare"
+  ],
+  "model_overrides": {
+    "sapling": "nekorodynamictrees:block/saplings/bwg_mushroom_flat_tall"
+  },
+  "lang_overrides": {
+    "seed": "Green Mushroom Cap"
+  }
+}

@@ -1,0 +1,58 @@
+// Ported from Dynamic Trees Addon Lib by the Dynamic Trees team (MIT); see LICENSE.
+package dev.xardas.nekorodynamictrees.croptopia;
+
+
+import com.dtteam.dynamictrees.api.configuration.ConfigurationProperty;
+import com.dtteam.dynamictrees.api.worldgen.LevelContext;
+import com.dtteam.dynamictrees.block.fruit.Fruit;
+import com.dtteam.dynamictrees.systems.genfeature.GenFeatureConfiguration;
+import com.dtteam.dynamictrees.systems.season.SeasonHelper;
+import com.dtteam.dynamictrees.utility.CoordUtils;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.level.LevelAccessor;
+
+public class BananaFruitGenFeature extends AddonPalmFruitGenFeature {
+   public static final ConfigurationProperty<Fruit> FRUIT = ConfigurationProperty.property("fruit", Fruit.class);
+
+   public BananaFruitGenFeature(ResourceLocation registryName) {
+      super(registryName);
+   }
+
+   @Override
+   protected void registerProperties() {
+      this.register(new ConfigurationProperty[]{FRUIT, QUANTITY, FRUITING_RADIUS, PLACE_CHANCE, EXPAND_UP_FRUIT_HEIGHT, EXPAND_DOWN_FRUIT_HEIGHT});
+   }
+
+   @Override
+   public GenFeatureConfiguration createDefaultConfiguration() {
+      return (GenFeatureConfiguration)((GenFeatureConfiguration)((GenFeatureConfiguration)((GenFeatureConfiguration)((GenFeatureConfiguration)((GenFeatureConfiguration)new GenFeatureConfiguration(
+                           this
+                        )
+                        .with(FRUIT, Fruit.NULL))
+                     .with(QUANTITY, 8))
+                  .with(FRUITING_RADIUS, 6))
+               .with(PLACE_CHANCE, 0.25F))
+            .with(EXPAND_UP_FRUIT_HEIGHT, 0))
+         .with(EXPAND_DOWN_FRUIT_HEIGHT, 0);
+   }
+
+   @Override
+   protected void addFruit(GenFeatureConfiguration configuration, LevelContext world, BlockPos rootPos, BlockPos leavesPos, boolean worldGen) {
+      if (rootPos.getY() != leavesPos.getY()) {
+         LevelAccessor acc = world.accessor();
+         Direction placeDir = CoordUtils.HORIZONTALS[acc.getRandom().nextInt(4)];
+         BlockPos pos = this.expandRandom(configuration, acc, leavesPos.offset(placeDir.getNormal()));
+         if (acc.getBlockState(pos).canBeReplaced()) {
+            Float seasonValue = SeasonHelper.getSeasonValue(world, rootPos);
+            Fruit fruit = (Fruit)configuration.get(FRUIT);
+            if (worldGen) {
+               fruit.placeDuringWorldGen(acc, pos, seasonValue);
+            } else {
+               fruit.place(acc, pos, seasonValue);
+            }
+         }
+      }
+   }
+}

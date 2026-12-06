@@ -1,0 +1,6 @@
+{
+  "primitive_leaves": "biomesoplenty:magic_leaves",
+  "cell_kit": "nekorodynamictrees:bop_poplar",
+  "smother": 12,
+  "light_requirement": 10
+}

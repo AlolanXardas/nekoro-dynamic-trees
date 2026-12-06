@@ -1,0 +1,18 @@
+{
+  "family": "dark_oak",
+  "tapering": 0.25,
+  "up_probability": 2,
+  "lowest_branch_height": 6,
+  "signal_energy": 12.0,
+  "growth_rate": 0.7,
+  "soil_longevity": 4,
+  "leaves_properties": "nekorodynamictrees:azalea_ebony",
+  "generate_seed": true,
+  "generate_sapling": true,
+  "growth_logic_kit": "azalea",
+  "lang_overrides": {
+    "seed": "Ebony Pod"
+  },
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5
+}

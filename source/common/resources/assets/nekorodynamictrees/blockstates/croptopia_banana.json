@@ -1,0 +1,50 @@
+{
+    "multipart": [
+        {   "when": { "age": "0" },
+            "apply": { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age0" }
+        },
+        {   "when": { "age": "1" },
+            "apply": { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age1" }
+        },
+        {   "when": { "age": "1" },
+            "apply": [
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age1_petals1" },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age1_petals2" },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age1_petals3" },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age1_petals1", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age1_petals2", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age1_petals3", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age1_petals1", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age1_petals2", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age1_petals3", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age1_petals1", "y": 270 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age1_petals2", "y": 270 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age1_petals3", "y": 270 },
+                { "model": "dynamictrees:block/empty" }
+            ]
+        },
+        {   "when": { "age": "2" },
+            "apply": { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age2" }
+        },
+        {   "when": { "age": "2" },
+            "apply": [
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age2_petals1" },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age2_petals2" },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age2_petals3" },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age2_petals1", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age2_petals2", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age2_petals3", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age2_petals1", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age2_petals2", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age2_petals3", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age2_petals1", "y": 270 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age2_petals2", "y": 270 },
+                { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age2_petals3", "y": 270 },
+                { "model": "dynamictrees:block/empty" }
+            ]
+        },
+        {   "when": { "age": "3" },
+            "apply": { "model": "nekorodynamictrees:block/fruit/croptopia_banana_age3" }
+        }
+    ]
+}

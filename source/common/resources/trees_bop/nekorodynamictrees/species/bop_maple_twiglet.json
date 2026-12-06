@@ -1,0 +1,10 @@
+{
+  "type": "nekorodynamictrees:bop_twiglet",
+  "family": "nekorodynamictrees:bop_maple",
+  "leaves_properties": "nekorodynamictrees:bop_maple_twiglet",
+  "perfect_biomes": {
+    "type": "biomesoplenty:tundra.*"
+  },
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

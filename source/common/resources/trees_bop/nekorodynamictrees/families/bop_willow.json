@@ -1,0 +1,7 @@
+{
+  "common_leaves": "nekorodynamictrees:bop_willow",
+  "common_species": "nekorodynamictrees:bop_willow",
+  "primitive_log": "biomesoplenty:willow_log",
+  "primitive_stripped_log": "biomesoplenty:stripped_willow_log",
+  "max_branch_radius": 24
+}

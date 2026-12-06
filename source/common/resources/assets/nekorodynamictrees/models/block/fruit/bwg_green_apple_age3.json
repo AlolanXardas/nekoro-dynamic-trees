@@ -1,0 +1,7 @@
+{
+    "parent": "dynamictrees:block/fruit/apple_age3",
+    "textures": {
+        "particle": "nekorodynamictrees:block/bwg_green_apple",
+        "apple": "nekorodynamictrees:block/bwg_green_apple"
+    }
+}

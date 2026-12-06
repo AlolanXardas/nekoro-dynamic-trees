@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "facing=south": { "model": "nekorodynamictrees:block/croptopia_banana_sucker" },
+        "facing=west": { "model": "nekorodynamictrees:block/croptopia_banana_sucker", "y": 90 },
+        "facing=north": { "model": "nekorodynamictrees:block/croptopia_banana_sucker", "y": 180 },
+        "facing=east": { "model": "nekorodynamictrees:block/croptopia_banana_sucker", "y": 270 }
+    }
+}

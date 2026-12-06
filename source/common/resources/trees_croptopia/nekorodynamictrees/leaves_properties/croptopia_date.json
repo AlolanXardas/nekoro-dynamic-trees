@@ -1,0 +1,10 @@
+{
+  "type": "dynamictrees:palm",
+  "primitive_leaves": "jungle_leaves",
+  "cell_kit": "dynamictrees:palm",
+  "frond_model_loader": "dynamictrees:large_palm_fronds",
+  "texture_overrides": {
+    "frond": "nekorodynamictrees:block/palm_leaves/croptopia_date_frond",
+    "core_bottom": "nekorodynamictrees:block/palm_leaves/croptopia_date_base"
+  }
+}

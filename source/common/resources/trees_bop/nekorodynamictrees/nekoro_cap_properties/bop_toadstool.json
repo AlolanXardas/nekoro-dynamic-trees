@@ -1,0 +1,9 @@
+{
+  "primitive_cap": "biomesoplenty:toadstool_block",
+  "age_zero_shape": "nekorodynamictrees:bop_toadstool_age0",
+  "material_color": "COLOR_ORANGE",
+  "model_overrides": {
+    "cap_center_age_0_parent": "nekorodynamictrees:block/bop_thick_column"
+  },
+  "mushroom_item": "biomesoplenty:toadstool"
+}

@@ -1,0 +1,12 @@
+{
+    "values": [
+        {
+            "id": "nekorodynamictrees:bwg_spirit_roots",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_white_mangrove_roots",
+            "required": false
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+{
+  "common_leaves": "nekorodynamictrees:green_maple",
+  "common_species": "nekorodynamictrees:green_maple",
+  "primitive_log": "ecologics:maple_log",
+  "primitive_stripped_log": "ecologics:stripped_maple_log",
+  "max_branch_radius": 8
+}

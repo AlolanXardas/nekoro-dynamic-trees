@@ -1,0 +1,6 @@
+{
+  "parent": "dynamictrees:item/standard_seed",
+  "textures": {
+    "layer0": "nekorodynamictrees:item/bop_origin_seed"
+  }
+}

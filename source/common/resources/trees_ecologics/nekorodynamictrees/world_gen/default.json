@@ -1,0 +1,84 @@
+[
+  {
+    "__comment": "Ecologics: coconut palms on beaches; Dynamic Trees grows nothing else there, so the rest of the beach stays empty",
+    "select": {
+      "name": "minecraft:beach"
+    },
+    "apply": {
+      "species": {
+        "method": "splice_before",
+        "random": {
+          "nekorodynamictrees:coconut": 1,
+          "...": 1
+        }
+      },
+      "chance": 1,
+      "density": [
+        1
+      ]
+    }
+  },
+  {
+    "__comment": "Ecologics: walnuts instead of the plains oaks",
+    "select": {
+      "name": "minecraft:plains"
+    },
+    "apply": {
+      "species": {
+        "method": "splice_before",
+        "random": {
+          "nekorodynamictrees:walnut": 2,
+          "...": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "Ecologics: green maples in forests",
+    "select": {
+      "name": "minecraft:(forest|flower_forest)"
+    },
+    "apply": {
+      "species": {
+        "method": "splice_before",
+        "random": {
+          "nekorodynamictrees:green_maple": 1,
+          "...": 8
+        }
+      }
+    }
+  },
+  {
+    "__comment": "Ecologics: maples of every color in windswept forests",
+    "select": {
+      "name": "minecraft:windswept_forest"
+    },
+    "apply": {
+      "species": {
+        "method": "splice_before",
+        "random": {
+          "nekorodynamictrees:green_maple": 2,
+          "nekorodynamictrees:red_maple": 1,
+          "nekorodynamictrees:orange_maple": 1,
+          "nekorodynamictrees:yellow_maple": 1,
+          "...": 10
+        }
+      }
+    }
+  },
+  {
+    "__comment": "Ecologics: prickly pear cacti in deserts",
+    "select": {
+      "name": "minecraft:desert"
+    },
+    "apply": {
+      "species": {
+        "method": "splice_before",
+        "random": {
+          "nekorodynamictrees:prickly_pear_cactus": 1,
+          "...": 10
+        }
+      }
+    }
+  }
+]

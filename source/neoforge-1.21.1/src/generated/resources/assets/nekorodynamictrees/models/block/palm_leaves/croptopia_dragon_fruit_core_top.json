@@ -1,0 +1,6 @@
+{
+  "parent": "nekorodynamictrees:block/smartmodel/croptopia_dragon_fruit_core_top",
+  "textures": {
+    "frond": "nekorodynamictrees:block/palm_leaves/croptopia_dragon_fruit_frond"
+  }
+}

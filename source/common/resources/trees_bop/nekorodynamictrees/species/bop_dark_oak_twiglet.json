@@ -1,0 +1,17 @@
+{
+  "type": "nekorodynamictrees:bop_twiglet",
+  "family": "dark_oak",
+  "leaves_properties": "nekorodynamictrees:bop_dark_oak_twiglet",
+  "perfect_biomes": {
+    "types": [
+      "dead",
+      "swamp"
+    ]
+  },
+  "acceptable_soils": [
+    "dirt_like",
+    "sand_like"
+  ],
+  "preferred_climate": "tropical",
+  "climate_tolerance": 0.5
+}

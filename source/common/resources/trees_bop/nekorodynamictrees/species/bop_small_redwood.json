@@ -1,0 +1,23 @@
+{
+  "family": "nekorodynamictrees:bop_redwood",
+  "tapering": 0.25,
+  "signal_energy": 6.0,
+  "up_probability": 3,
+  "lowest_branch_height": 5,
+  "growth_rate": 0.9,
+  "soil_longevity": 2,
+  "growth_logic_kit": "nekorodynamictrees:bop_small_redwood",
+  "leaves_properties": "nekorodynamictrees:bop_redwood",
+  "generate_seed": false,
+  "generate_sapling": false,
+  "perfect_biomes": {
+    "name": ".*redwood.*"
+  },
+  "primitive_sapling": "biomesoplenty:redwood_sapling",
+  "mega_species": "nekorodynamictrees:bop_redwood",
+  "features": [
+    "conifer_topper"
+  ],
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

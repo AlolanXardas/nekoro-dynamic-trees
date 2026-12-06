@@ -1,0 +1,77 @@
+[
+  {
+    "__comment": "Cancel tree features in BOP biomes outside the Nether.",
+    "select": {
+      "names": [
+        "biomesoplenty:.*"
+      ],
+      "category": [
+        "!nether"
+      ]
+    },
+    "cancellers": {
+      "type": "tree",
+      "namespaces": [
+        "biomesoplenty",
+        "minecraft"
+      ]
+    }
+  },
+  {
+    "__comment": "Cancel standard tree features from the BoP nether.",
+    "select": {
+      "name": "biomesoplenty:undergrowth"
+    },
+    "cancellers": {
+      "type": "tree",
+      "namespaces": [
+        "biomesoplenty",
+        "minecraft"
+      ],
+      "stage": "underground_decoration"
+    }
+  },
+  {
+    "_comment": "Cancel BOP and vanilla huge mushrooms",
+    "select": {
+      "OR": [
+        {
+          "name": "biomesoplenty:mystic_grove"
+        },
+        {
+          "name": "biomesoplenty:fungal_jungle"
+        },
+        {
+          "name": "biomesoplenty:glowing_grotto"
+        },
+        {
+          "name": "biomesoplenty:muskeg"
+        }
+      ]
+    },
+    "cancellers": {
+      "types": [
+        "tree",
+        "nekorodynamictrees:mushroom",
+        "nekorodynamictrees:bop_mushroom"
+      ],
+      "namespaces": [
+        "biomesoplenty",
+        "minecraft"
+      ]
+    }
+  },
+  {
+    "_comment": "Vanilla cacti in the lush desert become dynamic ones",
+    "select": {
+      "name": "biomesoplenty:lush_desert"
+    },
+    "cancellers": {
+      "type": "nekorodynamictrees:cactus",
+      "namespaces": [
+        "biomesoplenty",
+        "minecraft"
+      ]
+    }
+  }
+]

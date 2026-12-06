@@ -1,0 +1,37 @@
+{
+  "family": "nekorodynamictrees:bwg_pine",
+  "tapering": 0.25,
+  "signal_energy": 22.0,
+  "up_probability": 6,
+  "lowest_branch_height": 6,
+  "growth_rate": 1.2,
+  "soil_longevity": 24,
+  "max_branch_radius": 8,
+  "generate_seed": true,
+  "generate_sapling": true,
+  "growth_logic_kit": "nekorodynamictrees:bwg_araucaria",
+  "leaves_properties": "nekorodynamictrees:bwg_araucaria",
+  "common_override": {
+    "name": "biomeswevegone:.*araucaria.*"
+  },
+  "perfect_biomes": {
+    "name": "biomeswevegone:.*araucaria.*"
+  },
+  "features": [
+    "bottom_flare",
+    "mound",
+    {
+      "name": "roots",
+      "properties": {
+        "min_trunk_radius": 8,
+        "levels": 3,
+        "scale_factor": 14
+      }
+    }
+  ],
+  "lang_overrides": {
+    "seed": "Araucaria Cone"
+  },
+  "preferred_climate": "arid",
+  "climate_tolerance": 0.5
+}

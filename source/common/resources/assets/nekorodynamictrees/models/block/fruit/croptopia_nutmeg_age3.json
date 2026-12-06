@@ -1,0 +1,8 @@
+{
+  "render_type": "minecraft:cutout",
+  "parent": "nekorodynamictrees:block/fruit/generic/nut_age3_sided",
+  "textures": {
+    "particle": "nekorodynamictrees:block/croptopia_nutmeg",
+    "fruit": "nekorodynamictrees:block/croptopia_nutmeg"
+  }
+}

@@ -1,0 +1,32 @@
+{
+    "values": [
+        {
+            "id": "nekorodynamictrees:brown_mushroom_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:red_mushroom_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_green_mushroom_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_weeping_milkcap_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_wood_blewit_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_glowshroom_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_toadstool_sapling",
+            "required": false
+        }
+    ]
+}

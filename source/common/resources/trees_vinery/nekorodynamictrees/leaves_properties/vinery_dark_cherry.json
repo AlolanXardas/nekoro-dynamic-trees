@@ -1,0 +1,12 @@
+{
+  "type": "nekorodynamictrees:vinery_cherry_fruiting",
+  "primitive_leaves": "vinery:dark_cherry_leaves",
+  "smother": 4,
+  "cell_kit": "dynamictrees:deciduous",
+  "texture_overrides": {
+    "leaves": "vinery:block/dark_cherry_leaves_0"
+  },
+  "model_overrides": {
+    "leaves": "nekorodynamictrees:block/vinery_dark_cherry_leaves_stage_0"
+  }
+}

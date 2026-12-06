@@ -1,0 +1,20 @@
+{
+  "family": "nekorodynamictrees:bwg_fir",
+  "tapering": 0.25,
+  "signal_energy": 28.0,
+  "up_probability": 8,
+  "lowest_branch_height": 12,
+  "growth_rate": 1.1,
+  "growth_logic_kit": "conifer",
+  "leaves_properties": "nekorodynamictrees:bwg_fir",
+  "perfect_biomes": {
+    "tag": "#c:is_coniferous"
+  },
+  "features": [
+    "conifer_topper"
+  ],
+  "generate_seed": false,
+  "generate_sapling": false,
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

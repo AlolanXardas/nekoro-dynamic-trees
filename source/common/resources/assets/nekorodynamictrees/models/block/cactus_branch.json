@@ -1,0 +1,7 @@
+{
+  "loader": "nekorodynamictrees:cactus",
+  "textures": {
+    "bark": "minecraft:block/cactus_side",
+    "rings": "minecraft:block/cactus_top"
+  }
+}

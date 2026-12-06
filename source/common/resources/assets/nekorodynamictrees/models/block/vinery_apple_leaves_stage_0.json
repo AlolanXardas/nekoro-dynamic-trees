@@ -1,0 +1,4 @@
+{
+  "parent": "vinery:block/apple_leaves_stage_0",
+  "render_type": "minecraft:cutout_mipped"
+}

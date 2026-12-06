@@ -1,0 +1,7 @@
+{
+  "primitive_soil": "biomesoplenty:algal_end_stone",
+  "acceptable_soils": [
+    "end_like",
+    "stone_like"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "common_leaves": "nekorodynamictrees:dark_oak_canopy_mirage",
+  "common_species": "nekorodynamictrees:mirage",
+  "primitive_log": "stripped_warped_stem",
+  "generate_stripped_branch": false,
+  "max_branch_radius": 8
+}

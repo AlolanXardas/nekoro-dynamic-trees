@@ -1,0 +1,11 @@
+{
+  "primitive_leaves": "biomeswevegone:aspen_leaves",
+  "cell_kit": "nekorodynamictrees:bwg_sparse",
+  "can_grow_on_ground": true,
+  "model_overrides": {
+    "leaves": "biomeswevegone:block/aspen_leaves"
+  },
+  "texture_overrides": {
+    "leaves": "biomeswevegone:block/aspen/leaves"
+  }
+}

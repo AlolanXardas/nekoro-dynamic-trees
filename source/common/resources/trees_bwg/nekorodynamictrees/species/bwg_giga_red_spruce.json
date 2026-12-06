@@ -1,0 +1,50 @@
+{
+  "family": "spruce",
+  "tapering": 0.2,
+  "signal_energy": 50.0,
+  "up_probability": 12,
+  "lowest_branch_height": 7,
+  "growth_rate": 1.5,
+  "soil_longevity": 32,
+  "max_branch_radius": 24,
+  "growth_logic_kit": {
+    "name": "conifer",
+    "properties": {
+      "energy_divisor": 5
+    }
+  },
+  "leaves_properties": "nekorodynamictrees:bwg_red_spruce",
+  "world_gen_leaf_map_height": 70,
+  "perfect_biomes": {
+    "name": "biomeswevegone:.*crimson_tundra.*"
+  },
+  "features": [
+    "conifer_topper",
+    "bottom_flare",
+    {
+      "name": "mound",
+      "properties": {
+        "mound_cutoff_radius": 999
+      }
+    },
+    {
+      "name": "roots",
+      "properties": {
+        "min_trunk_radius": 16
+      }
+    },
+    "clear_volume",
+    "podzol"
+  ],
+  "generate_seed": true,
+  "generate_sapling": true,
+  "sapling_shape": "fat_sapling",
+  "model_overrides": {
+    "sapling": "dynamictrees:block/smartmodel/large_sapling"
+  },
+  "lang_overrides": {
+    "seed": "Giga Red Spruce Cone"
+  },
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

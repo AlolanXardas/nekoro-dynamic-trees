@@ -1,0 +1,9 @@
+{
+  "item_stack": "croptopia:cherry",
+  "block_shapes": [
+    { "function": "fruit", "parameters": { "width": 4, "height": 1, "stem_length": 0 } },
+    { "function": "fruit", "parameters": { "width": 4, "height": 3, "stem_length": 0 } },
+    { "function": "fruit", "parameters": { "width": 5, "height": 4, "stem_length": 2 } },
+    { "function": "fruit", "parameters": { "width": 7, "height": 4, "stem_length": 3 } }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "family": "nekorodynamictrees:bwg_ironwood",
+  "tapering": 0.1,
+  "signal_energy": 20.0,
+  "up_probability": 0.8,
+  "lowest_branch_height": 13,
+  "growth_rate": 0.6,
+  "soil_longevity": 10,
+  "max_branch_radius": 10,
+  "leaves_properties": "nekorodynamictrees:bwg_ironwood",
+  "perfect_biomes": {
+    "name": "biomeswevegone:.*ironwood.*"
+  },
+  "primitive_saplings": "biomeswevegone:ironwood_sapling",
+  "features": [
+    {
+      "name": "nekorodynamictrees:bwg_alt_leaves_with_heigth_limit",
+      "properties": {
+        "alternative_leaves": "nekorodynamictrees:bwg_flowering_ironwood",
+        "place_chance": 0.7,
+        "min_height": 98
+      }
+    },
+    "bee_nest"
+  ],
+  "lang_overrides": {
+    "seed": "Ironwood Pod"
+  },
+  "generate_seed": true,
+  "generate_sapling": true,
+  "preferred_climate": "arid",
+  "climate_tolerance": 0.5
+}

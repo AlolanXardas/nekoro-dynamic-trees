@@ -1,0 +1,31 @@
+{
+  "family": "spruce",
+  "tapering": 0.25,
+  "signal_energy": 16.0,
+  "up_probability": 3,
+  "lowest_branch_height": 8,
+  "growth_rate": 0.9,
+  "growth_logic_kit": {
+    "name": "conifer",
+    "properties": {
+      "energy_divisor": 2,
+      "horizontal_limiter": 1.5,
+      "variate_lowest_branch": true
+    }
+  },
+  "leaves_properties": "spruce",
+  "perfect_biomes": {
+    "type": "coniferous"
+  },
+  "acceptable_soils": [
+    "dirt_like"
+  ],
+  "world_gen_acceptable_soils": [
+    "snow_like"
+  ],
+  "features": [
+    "conifer_topper"
+  ],
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5
+}

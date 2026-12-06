@@ -1,0 +1,27 @@
+{
+  "family": "dark_oak",
+  "tapering": 0.25,
+  "signal_energy": 16.0,
+  "up_probability": 3,
+  "lowest_branch_height": 3,
+  "growth_rate": 0.9,
+  "growth_logic_kit": "conifer",
+  "leaves_properties": "nekorodynamictrees:dark_oak_blue_conifer",
+  "generate_seed": true,
+  "generate_sapling": true,
+  "perfect_biomes": {
+    "type": "coniferous"
+  },
+  "acceptable_soils": [
+    "dirt_like"
+  ],
+  "mega_species": "nekorodynamictrees:mega_blue_pine",
+  "features": [
+    "conifer_topper"
+  ],
+  "lang_overrides": {
+    "seed": "Blue Pine Cone"
+  },
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

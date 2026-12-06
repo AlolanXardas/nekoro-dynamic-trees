@@ -1,0 +1,6 @@
+{
+  "parent": "dynamictrees:block/smartmodel/palm/core_top",
+  "textures": {
+    "frond": "nekorodynamictrees:block/bwg_palm_frond"
+  }
+}

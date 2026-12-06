@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "nekorodynamictrees:cobblemon_saccharine_branch",
+      "required": false
+    },
+    {
+      "id": "nekorodynamictrees:stripped_cobblemon_saccharine_branch",
+      "required": false
+    }
+  ]
+}

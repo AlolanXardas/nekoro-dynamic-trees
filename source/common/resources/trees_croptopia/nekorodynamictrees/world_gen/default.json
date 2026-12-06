@@ -1,0 +1,974 @@
+[
+  {
+    "__comment": "apricot: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/apricot",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_apricot": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "apricot: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/apricot",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 300,
+          "nekorodynamictrees:croptopia_apricot": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "avocado: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/avocado",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_avocado": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "avocado: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/avocado",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 300,
+          "nekorodynamictrees:croptopia_avocado": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "cherry: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/cherry",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_cherry": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "cherry: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/cherry",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 300,
+          "nekorodynamictrees:croptopia_cherry": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "lemon: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/lemon",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_lemon": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "lemon: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/lemon",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 300,
+          "nekorodynamictrees:croptopia_lemon": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "lime: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/lime",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_lime": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "lime: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/lime",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 300,
+          "nekorodynamictrees:croptopia_lime": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "orange: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/orange",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_orange": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "orange: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/orange",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 300,
+          "nekorodynamictrees:croptopia_orange": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "pear: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/pear",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_pear": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "pear: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/pear",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 300,
+          "nekorodynamictrees:croptopia_pear": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "persimmon: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/persimmon",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_persimmon": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "persimmon: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/persimmon",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 300,
+          "nekorodynamictrees:croptopia_persimmon": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "plum: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/plum",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_plum": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "plum: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/plum",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 300,
+          "nekorodynamictrees:croptopia_plum": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "starfruit: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/starfruit",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_starfruit": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "starfruit: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/starfruit",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 300,
+          "nekorodynamictrees:croptopia_starfruit": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "nectarine: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/nectarine",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_nectarine": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "nectarine: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/nectarine",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 300,
+          "nekorodynamictrees:croptopia_nectarine": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "peach: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/peach",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_peach": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "peach: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/peach",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 300,
+          "nekorodynamictrees:croptopia_peach": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "apple: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/apple",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "dynamictrees:apple_oak": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "apple: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/apple",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 300,
+          "dynamictrees:apple_oak": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "banana: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/banana",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_banana": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "banana: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/banana",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 160,
+          "nekorodynamictrees:croptopia_banana": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "cinnamon: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/cinnamon",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_cinnamon": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "cinnamon: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/cinnamon",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 160,
+          "nekorodynamictrees:croptopia_cinnamon": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "coconut: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/coconut",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_coconut": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "coconut: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/coconut",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 160,
+          "nekorodynamictrees:croptopia_coconut": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "date: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/date",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_date": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "date: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/date",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 160,
+          "nekorodynamictrees:croptopia_date": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "dragon_fruit: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/dragonfruit",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_dragon_fruit": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "dragon_fruit: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/dragonfruit",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 160,
+          "nekorodynamictrees:croptopia_dragon_fruit": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "fig: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/fig",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_fig": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "fig: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/fig",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 160,
+          "nekorodynamictrees:croptopia_fig": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "grapefruit: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/grapefruit",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_grapefruit": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "grapefruit: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/grapefruit",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 160,
+          "nekorodynamictrees:croptopia_grapefruit": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "kumquat: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/kumquat",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_kumquat": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "kumquat: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/kumquat",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 160,
+          "nekorodynamictrees:croptopia_kumquat": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "mango: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/mango",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_mango": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "mango: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/mango",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 160,
+          "nekorodynamictrees:croptopia_mango": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "nutmeg: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/nutmeg",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_nutmeg": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "nutmeg: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/nutmeg",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 160,
+          "nekorodynamictrees:croptopia_nutmeg": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "almond: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/almond",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_almond": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "almond: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/almond",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 120,
+          "nekorodynamictrees:croptopia_almond": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "cashew: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/cashew",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_cashew": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "cashew: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/cashew",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 120,
+          "nekorodynamictrees:croptopia_cashew": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "pecan: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/pecan",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_pecan": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "pecan: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/pecan",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 120,
+          "nekorodynamictrees:croptopia_pecan": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "walnut: the biomes Croptopia gives this tree, plains",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/walnut",
+        "#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 15,
+          "nekorodynamictrees:croptopia_walnut": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "walnut: the biomes Croptopia gives this tree, other biomes",
+    "select": {
+      "tags": [
+        "#croptopia:has_tree/walnut",
+        "!#c:is_plains"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 120,
+          "nekorodynamictrees:croptopia_walnut": 1
+        }
+      }
+    }
+  }
+]

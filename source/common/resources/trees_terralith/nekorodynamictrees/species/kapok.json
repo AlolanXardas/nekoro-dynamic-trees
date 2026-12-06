@@ -1,0 +1,21 @@
+{
+  "family": "acacia",
+  "tapering": 0.25,
+  "signal_energy": 14.0,
+  "lowest_branch_height": 5,
+  "growth_rate": 0.8,
+  "max_branch_radius": 12,
+  "leaves_properties": "nekorodynamictrees:acacia_kapok",
+  "generate_seed": true,
+  "generate_sapling": true,
+  "features": [
+    "bottom_flare",
+    "mound",
+    "roots"
+  ],
+  "lang_overrides": {
+    "seed": "Kapok Pod"
+  },
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5
+}

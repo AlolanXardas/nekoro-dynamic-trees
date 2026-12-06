@@ -1,0 +1,14 @@
+{
+  "type": "dynamictrees:palm",
+  "primitive_leaves": "jungle_leaves",
+  "cell_kit": "dynamictrees:palm",
+  "color": "#59C93C",
+  "frond_model_loader": "dynamictrees:medium_palm_fronds",
+  "texture_overrides": {
+    "frond": "nekorodynamictrees:block/palm_leaves/croptopia_banana_frond",
+    "core_bottom": "nekorodynamictrees:block/palm_leaves/croptopia_banana_base"
+  },
+  "model_overrides": {
+    "core_bottom": "nekorodynamictrees:block/smartmodel/croptopia_banana_core_bottom"
+  }
+}

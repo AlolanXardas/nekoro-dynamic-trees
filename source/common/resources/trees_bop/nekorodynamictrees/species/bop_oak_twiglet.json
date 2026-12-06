@@ -1,0 +1,10 @@
+{
+  "type": "nekorodynamictrees:bop_twiglet",
+  "family": "oak",
+  "leaves_properties": "nekorodynamictrees:bop_oak_twiglet",
+  "perfect_biomes": {
+    "type": "biomesoplenty:seasonal.*"
+  },
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

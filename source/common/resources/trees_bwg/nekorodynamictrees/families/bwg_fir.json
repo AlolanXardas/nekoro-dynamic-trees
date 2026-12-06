@@ -1,0 +1,14 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_fir",
+  "common_species": "nekorodynamictrees:bwg_fir",
+  "primitive_log": "biomeswevegone:fir_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_fir_log",
+  "max_branch_radius": 24,
+  "conifer_variants": true,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/fir/log",
+    "branch_top": "biomeswevegone:block/fir/log_top",
+    "stripped_branch": "biomeswevegone:block/fir/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/fir/stripped_log_top"
+  }
+}

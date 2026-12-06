@@ -1,0 +1,30 @@
+{
+  "family": "dark_oak",
+  "tapering": 0.3,
+  "signal_energy": 12.0,
+  "up_probability": 8,
+  "lowest_branch_height": 3,
+  "growth_rate": 0.9,
+  "soil_longevity": 3,
+  "growth_logic_kit": {
+    "name": "nekorodynamictrees:twisting_tree",
+    "properties": {
+      "split_ends_energy": 2
+    }
+  },
+  "mega_species": "nekorodynamictrees:mega_ancient",
+  "leaves_properties": "nekorodynamictrees:dark_oak_canopy",
+  "generate_seed": true,
+  "generate_sapling": true,
+  "perfect_biomes": {
+    "name": ".*mirage.*"
+  },
+  "common_override": {
+    "name": ".*mirage.*"
+  },
+  "lang_overrides": {
+    "seed": "Ancient Acorn"
+  },
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5
+}

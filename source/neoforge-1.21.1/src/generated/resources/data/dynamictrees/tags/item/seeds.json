@@ -1,0 +1,684 @@
+{
+    "values": [
+        {
+            "id": "nekorodynamictrees:pillar_cactus_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:pipe_cactus_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:saguaro_cactus_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:coconut_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:green_maple_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:orange_maple_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:prickly_pear_cactus_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:red_maple_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:walnut_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:yellow_maple_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:amethyst_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:ancient_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:birch_pine_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:black_poplar_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:blue_pine_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cedar_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dwarf_pine_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dwarf_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:ebony_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:giga_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:jacaranda_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:kapok_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:larch_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:lush_acacia_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:maple_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mega_ancient_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mega_blue_pine_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mega_larch_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mega_mirage_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mega_oasis_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mega_orange_pine_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mega_red_pine_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mirage_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:moonlight_pine_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:moonlight_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:oasis_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:orange_pine_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:poplar_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:red_pine_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:sakura_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:silverleaf_poplar_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_allium_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_araucaria_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_aspen_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_baobab_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_blue_enchanted_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_blue_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_brown_birch_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_brown_oak_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_brown_zelkova_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_cika_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_cypress_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_ebony_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_fir_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_giga_blue_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_giga_orange_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_giga_red_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_giga_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_giga_yellow_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_green_enchanted_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_holly_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_indigo_jacaranda_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_ironwood_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_jacaranda_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mahogany_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_maple_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_blue_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_cypress_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_fir_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_holly_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_indigo_jacaranda_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_jacaranda_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_mahogany_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_orange_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_palm_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_pine_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_rainbow_eucalyptus_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_red_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_willow_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_yellow_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_orange_birch_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_orange_oak_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_orange_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_orchard_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_palm_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_palo_verde_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_pine_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_pink_allium_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_poplar_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_rainbow_eucalyptus_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_redwood_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_red_birch_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_red_maple_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_red_oak_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_red_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_rose_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_silver_maple_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_skyris_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_spirit_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_white_allium_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_white_mangrove_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_white_sakura_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_willow_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_witch_hazel_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_yellow_birch_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_yellow_poplar_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_yellow_sakura_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_yellow_spruce_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_yucca_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_zelkova_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_aspen_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_dark_poplar_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_dying_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_empyreal_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_fir_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_flowering_oak_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_hellbark_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_jacaranda_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_magic_poplar_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_mahogany_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_mega_fir_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_mega_umbran_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_orange_maple_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_origin_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_palm_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_pine_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_poplar_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_rainbow_birch_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_redwood_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_red_maple_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_snowblossom_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_spruce_poplar_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_umbran_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_willow_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_yellow_maple_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_almond_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_apricot_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_avocado_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_banana_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_cashew_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_cherry_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_cinnamon_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_coconut_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_date_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_dragon_fruit_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_fig_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_grapefruit_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_kumquat_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_lemon_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_lime_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_mango_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_nectarine_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_nutmeg_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_orange_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_peach_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_pear_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_pecan_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_persimmon_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_plum_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_starfruit_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_walnut_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:vinery_apple_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:vinery_dark_cherry_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_black_apricorn_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_blue_apricorn_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_green_apricorn_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_pink_apricorn_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_red_apricorn_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_white_apricorn_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_yellow_apricorn_seed",
+            "required": false
+        }
+    ]
+}

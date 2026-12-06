@@ -1,0 +1,15 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_mahogany",
+  "common_species": "nekorodynamictrees:bwg_mahogany",
+  "primitive_log": "biomeswevegone:mahogany_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_mahogany_log",
+  "max_branch_radius": 24,
+  "generate_surface_root": true,
+  "max_signal_depth": 64,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/mahogany/log",
+    "branch_top": "biomeswevegone:block/mahogany/log_top",
+    "stripped_branch": "biomeswevegone:block/mahogany/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/mahogany/stripped_log_top"
+  }
+}

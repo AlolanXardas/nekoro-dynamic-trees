@@ -1,0 +1,14 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_holly",
+  "common_species": "nekorodynamictrees:bwg_holly",
+  "primitive_log": "biomeswevegone:holly_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_holly_log",
+  "max_branch_radius": 24,
+  "conifer_variants": true,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/holly/log",
+    "branch_top": "biomeswevegone:block/holly/log_top",
+    "stripped_branch": "biomeswevegone:block/holly/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/holly/stripped_log_top"
+  }
+}

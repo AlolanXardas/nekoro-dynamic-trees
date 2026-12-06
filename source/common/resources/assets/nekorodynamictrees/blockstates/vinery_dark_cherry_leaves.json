@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "has_fruit=false,age=0": {
+      "model": "nekorodynamictrees:block/vinery_dark_cherry_leaves_stage_0"
+    },
+    "has_fruit=false,age=1": {
+      "model": "nekorodynamictrees:block/vinery_dark_cherry_leaves_stage_1"
+    },
+    "has_fruit=false,age=2": {
+      "model": "nekorodynamictrees:block/vinery_dark_cherry_leaves_stage_1"
+    },
+    "has_fruit=false,age=3": {
+      "model": "nekorodynamictrees:block/vinery_dark_cherry_leaves_stage_1"
+    },
+    "has_fruit=true,age=0": {
+      "model": "nekorodynamictrees:block/vinery_dark_cherry_leaves_stage_0"
+    },
+    "has_fruit=true,age=1": {
+      "model": "nekorodynamictrees:block/vinery_dark_cherry_leaves_stage_1"
+    },
+    "has_fruit=true,age=2": {
+      "model": "nekorodynamictrees:block/vinery_dark_cherry_leaves_stage_2"
+    },
+    "has_fruit=true,age=3": {
+      "model": "nekorodynamictrees:block/vinery_dark_cherry_leaves_stage_3"
+    }
+  }
+}

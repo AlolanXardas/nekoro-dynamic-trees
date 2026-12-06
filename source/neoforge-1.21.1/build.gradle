@@ -1,0 +1,183 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.gradle.userdev' version '7.1.21'
+}
+
+version = project.mod_version
+group = project.mod_group_id
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+sourceSets.main {
+    java.srcDirs '../common/java-core', '../common/java-neoforge'
+    // trees/ and hand-made assets in common, files written by the data run in src/generated
+    resources.srcDirs '../common/resources', 'src/generated/resources'
+}
+
+repositories {
+    mavenCentral()
+}
+
+// The mods this one builds on, taken from the pack's mods folder (not shipped, not on GitHub).
+// For the data run they are copied into runs/data/mods, so the game loads them as normal mods.
+def treeMods = ['libs/dynamictrees-neoforge-1.21.1-1.7.2.jar',
+                'libs/Ecologics-NeoForge-1.21.1-2.3.12.jar',
+                'libs/Terralith_1.21.x_v2.6.2.jar', 'libs/lithostitched-1.8.1-neoforge-21.1.jar',
+                'libs/Oh-The-Biomes-Weve-Gone-NeoForge-2.6.4.jar', 'libs/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar',
+                'libs/Corgilib-NeoForge-1.21.1-5.0.0.10.jar', 'libs/TerraBlender-neoforge-1.21.1-4.1.0.8.jar',
+                'libs/geckolib-neoforge-1.21.1-4.9.6.jar', 'libs/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar',
+                'libs/GlitchCore-neoforge-1.21.1-2.1.0.2.jar', 'libs/croptopia-neoforge-1.21.1-4.2.4.jar',
+                'libs/EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar', 'libs/letsdo-vinery-neoforge-1.5.6.jar',
+                'libs/letsdo-foundation-neoforge-1.1.0.jar', 'libs/architectury-13.0.12-neoforge.jar',
+                'libs/Cobblemon-neoforge-1.8.4+1.21.1.jar', 'libs/kotlinforforge-5.13.0-all.jar']
+
+dependencies {
+    implementation "net.neoforged:neoforge:${neo_version}"
+    compileOnly files(treeMods)
+}
+
+minecraft {
+    accessTransformers {
+        file('src/main/resources/META-INF/accesstransformer.cfg')
+    }
+}
+
+runs {
+    configureEach {
+        modSource project.sourceSets.main
+    }
+    // gradlew runData: Dynamic Trees writes the branch, leaves, sapling and seed models, loot tables, tags and lang
+    // of every tree in trees/nekorodynamictrees into src/generated/resources
+    data {
+        arguments.addAll '--mod', project.mod_id, '--all',
+                '--output', file('src/generated/resources/').getAbsolutePath(),
+                '--existing', file('../common/resources/').getAbsolutePath(),
+                '--existing-mod', 'dynamictrees',
+                '--existing-mod', 'ecologics', '--existing-mod', 'terralith',
+                '--existing-mod', 'biomeswevegone', '--existing-mod', 'biomesoplenty',
+                '--existing-mod', 'croptopia', '--existing-mod', 'vinery', '--existing-mod', 'cobblemon'
+    }
+}
+
+tasks.register('copyTreeMods', Copy) {
+    from treeMods
+    into 'runs/data/mods'
+}
+tasks.matching { it.name == 'runData' }.configureEach {
+    dependsOn 'copyTreeMods'
+    // Felling a maple sometimes drops a Sappy Maple Log, which Ecologics' spile taps wherever it is placed
+    // (its own maples are the only other source). Added to the loot table the data run writes.
+    doLast {
+        // Each loot table loads only when the mods of its tree are there: the mods of the tree pack its tree file is
+        // in (same list as TreePacks.PACKS) and the mods whose items it names
+        def packMods = [trees_vanilla: [], trees_ecologics: ['ecologics'], trees_terralith: ['terralith'],
+                        trees_bwg: ['biomeswevegone'], trees_bop: ['biomesoplenty'], trees_croptopia: ['croptopia'],
+                        trees_vinery: ['vinery'], trees_cobblemon: ['cobblemon']]
+        // the part of each pack (Parts.java): its tables also need the part to run, which it does not while the
+        // original Dynamic Trees addon for that mod is installed
+        def packPart = [trees_ecologics: 'ecologics', trees_terralith: 'terralith', trees_bwg: 'bwg', trees_bop: 'bop',
+                        trees_croptopia: 'croptopia', trees_vinery: 'vinery', trees_cobblemon: 'cobblemon']
+        // kind -> tree name -> the packs that have a tree file of that kind and name; any one of them is enough
+        def kinds = ['species', 'families', 'leaves_properties', 'fruits', 'pods', 'nekoro_cap_properties']
+        def treePacks = kinds.collectEntries { [(it): [:]] }
+        packMods.each { pack, mods ->
+            kinds.each { kind ->
+                fileTree("../common/resources/${pack}/nekorodynamictrees/${kind}").include('*.json').each {
+                    def name = it.name - '.json'
+                    treePacks[kind][name] = ((treePacks[kind][name] ?: []) + [pack]).unique()
+                }
+            }
+        }
+        def packConditions = { pack ->
+            def c = packMods[pack].collect { [type: 'neoforge:mod_loaded', modid: it] }
+            if (packPart[pack]) c << [type: 'nekorodynamictrees:part', part: packPart[pack]]
+            c
+        }
+        def own = ['minecraft', 'dynamictrees', 'nekorodynamictrees']
+        fileTree('src/generated/resources/data/nekorodynamictrees/loot_table').include('**/*.json').each { lt ->
+            def json = new groovy.json.JsonSlurper().parse(lt)
+            def name = lt.name - '.json'
+            // the kind of tree file a table belongs to: voluntary drops to a species, branches to a family, leaves to
+            // leaves properties (maple: the family is Ecologics', the species of that name Terralith's)
+            def path = lt.path.replace(File.separator, "/")
+            def tableKinds = path.contains('/trees/voluntary/') ? ['species']
+                    : path.contains('/trees/branches/') ? ['families']
+                    : (path.contains('/trees/leaves/') || name.endsWith('_leaves')) ? ['leaves_properties'] : kinds
+            def owned = { n -> tableKinds.collectMany { treePacks[it][n] ?: [] }.unique() }
+            def tree = [name, name - ~/_leaves$/, name - ~/_cap$/, name - ~/_fruit$/, name - ~/_web$/, name - ~/^stripped_/, name - ~/^imbued_/].find { !owned(it).isEmpty() }
+            if (tree == null) logger.warn("Loot table ${lt.name} matches no tree file in ${packMods.keySet()}")
+            def named = (lt.text =~ /"name"\s*:\s*"([a-z0-9_.-]+):/).collect { it[1] }.findAll { !(it in own) }
+            // the mods whose items the table names, then the tree's own pack (mods + part), or any of its packs
+            def conditions = named.unique().sort().collect { [type: 'neoforge:mod_loaded', modid: it] }
+            def owners = (tree == null ? [] : owned(tree)).collect { packConditions(it) }
+            if (!owners.isEmpty() && !owners.any { it.isEmpty() }) {
+                if (owners.size() == 1) {
+                    owners[0].each { if (!(it in conditions)) conditions << it }
+                } else {
+                    conditions << [type: 'neoforge:or', values: owners.collect { it.size() == 1 ? it[0] : [type: 'neoforge:and', values: it] }]
+                }
+            }
+            if (!conditions.isEmpty()) {
+                def out = ['neoforge:conditions': conditions]
+                out.putAll(json.findAll { k, v -> k != 'neoforge:conditions' })
+                lt.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(out)) + '\n'
+            }
+        }
+        // Tag entries name blocks and items that exist only with their mods: none of them is required
+        fileTree('src/generated/resources/data').include('*/tags/**/*.json').each { tag ->
+            def json = new groovy.json.JsonSlurper().parse(tag)
+            json.values = json.values.collect { it instanceof String ? [id: it, required: false] : it }
+            tag.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(json)) + '\n'
+        }
+        // Trees of some mods carry a prefix in their names (bwg_aspen), which the generated names must not show
+        def lang = file('src/generated/resources/assets/nekorodynamictrees/lang/en_us.json')
+        if (lang.exists()) {
+            def names = new groovy.json.JsonSlurper().parse(lang)
+            names.each { k, v -> names[k] = v.replaceAll(/(?<![A-Za-z])(Bwg|Bop|Croptopia|Vinery|Cobblemon) /, '') }
+            lang.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(names)) + '\n'
+        }
+        // Hand-made files in common (like the Vinery leaves with their fruit stages) win over generated ones
+        fileTree('src/generated/resources').include('assets/**', 'data/**').each { gen ->
+            def rel = file('src/generated/resources').toPath().relativize(gen.toPath()).toString()
+            if (file("../common/resources/${rel}").exists()) gen.delete()
+        }
+        def f = file('src/generated/resources/data/nekorodynamictrees/loot_table/trees/branches/maple.json')
+        if (f.exists()) {
+            def table = new groovy.json.JsonSlurper().parse(f)
+            // the data run keeps unchanged files, so the pool may already be there from an earlier run
+            table.pools.removeAll { pool -> pool.entries.any { it.name == 'ecologics:sappy_maple_log' } }
+            table.pools << [rolls: 1.0, bonus_rolls: 0.0,
+                            conditions: [[condition: 'minecraft:random_chance', chance: 0.3]],
+                            entries: [[type: 'minecraft:item', name: 'ecologics:sappy_maple_log']]]
+            f.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(table)) + '\n'
+        }
+    }
+}
+
+processResources {
+    inputs.property 'version', version
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand version: version
+    }
+    exclude '.cache'
+    // a hand-made file in common wins over a generated one of the same name (common comes first in srcDirs)
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+jar {
+    archiveFileName = "Nekoro-DT-${project.mod_version}-NeoForge-${project.mc_version}.jar"
+    from('../../LICENSE')
+    manifest {
+        attributes([
+            'Specification-Title'   : project.mod_id,
+            'Specification-Vendor'  : 'Alolan Xardas',
+            'Specification-Version' : '1',
+            'Implementation-Title'  : project.name,
+            'Implementation-Version': project.mod_version,
+            'Implementation-Vendor' : 'Alolan Xardas'
+        ])
+    }
+}

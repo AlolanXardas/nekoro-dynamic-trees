@@ -1,0 +1,68 @@
+{
+  "family": "oak",
+  "tapering": 0.25,
+  "signal_energy": 14.0,
+  "up_probability": 8,
+  "growth_rate": 0.8,
+  "lowest_branch_height": 7,
+  "leaves_properties": "nekorodynamictrees:bwg_orchard",
+  "generate_seed": true,
+  "generate_sapling": true,
+  "perfect_biomes": {
+    "name": "biomeswevegone:.*orchard.*"
+  },
+  "primitive_saplings": [
+    "biomeswevegone:orchard_sapling",
+    {
+      "sapling_item": "apple",
+      "can_craft_seed_to_sapling": false,
+      "sapling_to_seed_extra_ingredient": "bone_meal"
+    }
+  ],
+  "mega_species": "nekorodynamictrees:bwg_mega_orchard",
+  "fruits": [
+    "apple"
+  ],
+  "features": [
+    {
+      "name": "random_predicate",
+      "properties": {
+        "gen_feature": "bottom_flare"
+      }
+    },
+    "mound",
+    {
+      "name": "roots",
+      "properties": {
+        "min_trunk_radius": 9,
+        "scale_factor": 16
+      }
+    },
+    "bee_nest",
+    {
+      "name": "alt_leaves",
+      "properties": {
+        "alternative_leaves": "nekorodynamictrees:bwg_flowering_orchard",
+        "place_chance": 0.33
+      }
+    },
+    {
+      "name": "fruit",
+      "properties": {
+        "fruit": "apple"
+      }
+    },
+    "mushroom_rot",
+    {
+      "name": "rot_soil",
+      "properties": {
+        "rotted_soil": "podzol"
+      }
+    }
+  ],
+  "lang_overrides": {
+    "seed": "Orchard Apple Pip"
+  },
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5
+}

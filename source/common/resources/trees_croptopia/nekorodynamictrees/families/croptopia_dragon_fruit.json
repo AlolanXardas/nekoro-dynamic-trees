@@ -1,0 +1,10 @@
+{
+  "type": "palm",
+  "common_leaves": "nekorodynamictrees:croptopia_dragon_fruit",
+  "common_species": "nekorodynamictrees:croptopia_dragon_fruit",
+  "primitive_log": "jungle_log",
+  "generate_stripped_branch": false,
+  "max_branch_radius": 8,
+  "primary_thickness": 3,
+  "secondary_thickness": 3
+}

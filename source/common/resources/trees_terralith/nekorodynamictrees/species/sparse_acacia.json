@@ -1,0 +1,14 @@
+{
+  "family": "acacia",
+  "tapering": 0.15,
+  "signal_energy": 12.0,
+  "up_probability": 0,
+  "lowest_branch_height": 3,
+  "growth_rate": 0.1,
+  "leaves_properties": "nekorodynamictrees:acacia_sparse",
+  "perfect_biomes": {
+    "type": "savanna"
+  },
+  "preferred_climate": "arid",
+  "climate_tolerance": 0.5
+}

@@ -1,0 +1,25 @@
+{
+  "family": "nekorodynamictrees:bop_umbran",
+  "generate_seed": true,
+  "generate_sapling": true,
+  "tapering": 0.25,
+  "signal_energy": 7.0,
+  "up_probability": 4,
+  "lowest_branch_height": 3,
+  "growth_rate": 0.9,
+  "growth_logic_kit": "nekorodynamictrees:bop_small_conifer",
+  "leaves_properties": "nekorodynamictrees:bop_umbran",
+  "perfect_biomes": {
+    "type": "coniferous"
+  },
+  "primitive_sapling": "biomesoplenty:umbran_sapling",
+  "mega_species": "nekorodynamictrees:bop_mega_umbran",
+  "features": [
+    "conifer_topper"
+  ],
+  "lang_overrides": {
+    "seed": "Umbran Cone"
+  },
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

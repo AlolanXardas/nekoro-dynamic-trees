@@ -1,0 +1,62 @@
+{
+  "family": "nekorodynamictrees:bwg_skyris",
+  "tapering": 0.3,
+  "signal_energy": 30.0,
+  "up_probability": 9,
+  "lowest_branch_height": 14,
+  "growth_rate": 1,
+  "soil_longevity": 20,
+  "max_branch_radius": 14,
+  "leaves_properties": "nekorodynamictrees:bwg_skyris",
+  "perfect_biomes": {
+    "name": "biomeswevegone:.*skyris.*"
+  },
+  "primitive_saplings": [
+    "biomeswevegone:skyris_sapling",
+    {
+      "sapling_item": "biomeswevegone:green_apple",
+      "can_craft_seed_to_sapling": false
+    }
+  ],
+  "fruits": [
+    "nekorodynamictrees:bwg_green_apple"
+  ],
+  "features": [
+    "clear_volume",
+    "bottom_flare",
+    "mound",
+    {
+      "name": "roots",
+      "properties": {
+        "level_limit": 6,
+        "scale_factor": 23
+      }
+    },
+    {
+      "name": "alt_leaves",
+      "properties": {
+        "alternative_leaves": "nekorodynamictrees:bwg_flowering_skyris",
+        "place_chance": 0.25
+      }
+    },
+    {
+      "name": "fruit",
+      "properties": {
+        "fruit": "nekorodynamictrees:bwg_green_apple"
+      }
+    },
+    {
+      "name": "vines",
+      "properties": {
+        "quantity": 16,
+        "max_length": 16,
+        "block": "biomeswevegone:skyris_vine"
+      }
+    },
+    "conifer_topper"
+  ],
+  "generate_seed": false,
+  "generate_sapling": false,
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

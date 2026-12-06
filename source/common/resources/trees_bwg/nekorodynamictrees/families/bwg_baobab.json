@@ -1,0 +1,13 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_baobab",
+  "common_species": "nekorodynamictrees:bwg_baobab",
+  "primitive_log": "biomeswevegone:baobab_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_baobab_log",
+  "max_branch_radius": 24,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/baobab/log",
+    "branch_top": "biomeswevegone:block/baobab/log_top",
+    "stripped_branch": "biomeswevegone:block/baobab/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/baobab/stripped_log_top"
+  }
+}

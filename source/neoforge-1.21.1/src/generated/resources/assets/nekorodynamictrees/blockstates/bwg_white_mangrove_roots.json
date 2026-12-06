@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "layer=covered": {
+      "model": "minecraft:block/moss_block"
+    },
+    "layer=exposed": {
+      "model": "nekorodynamictrees:block/bwg_white_mangrove_roots"
+    },
+    "layer=filled": {
+      "model": "nekorodynamictrees:block/bwg_white_mangrove_roots_filled"
+    }
+  }
+}

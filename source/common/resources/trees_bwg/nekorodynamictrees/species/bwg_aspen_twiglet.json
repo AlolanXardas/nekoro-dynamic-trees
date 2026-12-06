@@ -1,0 +1,7 @@
+{
+  "type": "nekorodynamictrees:bwg_twiglet",
+  "family": "nekorodynamictrees:bwg_aspen",
+  "leaves_properties": "nekorodynamictrees:bwg_aspen_twiglet",
+  "generate_seed": false,
+  "generate_sapling": false
+}

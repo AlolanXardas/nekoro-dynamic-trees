@@ -1,0 +1,21 @@
+{
+  "family": "oak",
+  "tapering": 0.3,
+  "signal_energy": 12.0,
+  "growth_rate": 0.8,
+  "leaves_properties": "nekorodynamictrees:bop_origin",
+  "generate_seed": true,
+  "generate_sapling": true,
+  "primitive_sapling": "biomesoplenty:origin_sapling",
+  "perfect_biomes": {
+    "name": "biomesoplenty:.*origin_valley"
+  },
+  "features": [
+    "mushroom_rot"
+  ],
+  "lang_overrides": {
+    "seed": "Origin Acorn"
+  },
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5
+}

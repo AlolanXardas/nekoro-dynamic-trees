@@ -1,0 +1,8 @@
+{
+  "common_leaves": "nekorodynamictrees:bop_fir",
+  "common_species": "nekorodynamictrees:bop_fir",
+  "primitive_log": "biomesoplenty:fir_log",
+  "primitive_stripped_log": "biomesoplenty:stripped_fir_log",
+  "max_branch_radius": 24,
+  "conifer_variants": true
+}

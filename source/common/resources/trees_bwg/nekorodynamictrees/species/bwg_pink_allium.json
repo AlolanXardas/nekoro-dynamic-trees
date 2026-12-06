@@ -1,0 +1,18 @@
+{
+  "family": "nekorodynamictrees:bwg_giant_flower",
+  "tapering": 0,
+  "signal_energy": 12.0,
+  "growth_rate": 0.8,
+  "leaves_properties": "nekorodynamictrees:bwg_pink_allium",
+  "growth_logic_kit": "palm",
+  "generate_seed": true,
+  "generate_sapling": true,
+  "perfect_biomes": {
+    "name": "biomeswevegone:allium.*"
+  },
+  "primitive_sapling": "biomeswevegone:tall_pink_allium",
+  "lang_overrides": {
+    "species": "Giant Pink Allium",
+    "seed": "Giant Pink Allium Seeds"
+  }
+}

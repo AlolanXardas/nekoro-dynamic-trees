@@ -1,0 +1,21 @@
+{
+  "type": "nekorodynamictrees:croptopia_fruit_log",
+  "log_drop_item": "croptopia:cinnamon",
+  "log_drop_item_multiplier": 4.5,
+  "family": "nekorodynamictrees:croptopia_cinnamon",
+  "tapering": 0.1,
+  "signal_energy": 14.0,
+  "up_probability": 12,
+  "growth_rate": 1.8,
+  "max_branch_radius": 4,
+  "leaves_properties": "nekorodynamictrees:croptopia_cinnamon",
+  "perfect_biomes": {
+    "tags": [
+      "#is_jungle",
+      "#is_overworld"
+    ]
+  },
+  "primitive_sapling": "croptopia:cinnamon_sapling",
+  "preferred_climate": "tropical",
+  "climate_tolerance": 0.5
+}

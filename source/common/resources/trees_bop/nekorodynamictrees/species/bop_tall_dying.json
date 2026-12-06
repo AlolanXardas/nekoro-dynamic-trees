@@ -1,0 +1,10 @@
+{
+  "family": "nekorodynamictrees:bop_dead",
+  "tapering": 0.05,
+  "signal_energy": 24.0,
+  "growth_rate": 0.5,
+  "leaves_properties": "nekorodynamictrees:bop_dying",
+  "primitive_sapling": "biomesoplenty:dead_sapling",
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5
+}

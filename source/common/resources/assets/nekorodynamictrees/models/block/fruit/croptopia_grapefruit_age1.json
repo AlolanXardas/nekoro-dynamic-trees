@@ -1,0 +1,8 @@
+{
+  "render_type": "minecraft:cutout",
+  "parent": "nekorodynamictrees:block/fruit/generic/fruit_age1_32",
+  "textures": {
+    "particle": "nekorodynamictrees:block/croptopia_grapefruit",
+    "fruit": "nekorodynamictrees:block/croptopia_grapefruit"
+  }
+}

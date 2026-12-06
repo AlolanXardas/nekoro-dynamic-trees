@@ -1,0 +1,19 @@
+{
+  "family": "nekorodynamictrees:bop_null",
+  "tapering": 0.4,
+  "signal_energy": 8.0,
+  "up_probability": 20,
+  "lowest_branch_height": 2,
+  "growth_rate": 0.8,
+  "leaves_properties": "nekorodynamictrees:bop_null",
+  "generate_seed": false,
+  "generate_sapling": false,
+  "acceptable_soils": [
+    "end_like"
+  ],
+  "perfect_biomes": {
+    "name": "biomesoplenty:end_corruption"
+  },
+  "preferred_climate": "temperate",
+  "climate_tolerance": 1.0
+}

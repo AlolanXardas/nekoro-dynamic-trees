@@ -1,0 +1,31 @@
+{
+  "family": "nekorodynamictrees:bwg_palo_verde",
+  "tapering": 0.2,
+  "signal_energy": 10.0,
+  "up_probability": 2,
+  "lowest_branch_height": 2,
+  "growth_rate": 0.7,
+  "leaves_properties": "nekorodynamictrees:bwg_palo_verde",
+  "perfect_biomes": {
+    "tag": "#(minecraft:is_badlands)|(c:is_desert)"
+  },
+  "primitive_sapling": "biomeswevegone:palo_verde_sapling",
+  "acceptable_soils": [
+    "dirt_like",
+    "sand_like",
+    "terracotta_like"
+  ],
+  "features": [
+    {
+      "name": "alt_leaves",
+      "properties": {
+        "alternative_leaves": "nekorodynamictrees:bwg_flowering_palo_verde",
+        "place_chance": 0.15
+      }
+    }
+  ],
+  "generate_seed": true,
+  "generate_sapling": true,
+  "preferred_climate": "arid",
+  "climate_tolerance": 0.5
+}

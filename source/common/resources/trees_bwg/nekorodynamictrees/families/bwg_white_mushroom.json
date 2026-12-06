@@ -1,0 +1,13 @@
+{
+  "type": "nekorodynamictrees:bwg_warty_mushroom",
+  "common_cap": "nekorodynamictrees:bwg_green_mushroom",
+  "common_species": "nekorodynamictrees:bwg_green_mushroom",
+  "primitive_log": "biomeswevegone:white_mushroom_stem",
+  "stick": "air",
+  "generate_stripped_branch": false,
+  "max_branch_radius": 24,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/white_mushroom_stem",
+    "branch_top": "block/mushroom_block_inside"
+  }
+}

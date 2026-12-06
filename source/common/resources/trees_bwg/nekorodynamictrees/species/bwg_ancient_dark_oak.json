@@ -1,0 +1,60 @@
+{
+  "family": "dark_oak",
+  "tapering": 0.4,
+  "signal_energy": 18.0,
+  "up_probability": 2,
+  "lowest_branch_height": 3,
+  "growth_rate": 0.8,
+  "soil_longevity": 6,
+  "max_branch_radius": 24,
+  "leaves_properties": "dark_oak",
+  "growth_logic_kit": "nekorodynamictrees:bwg_ancient",
+  "perfect_biomes": {
+    "name": "biomeswevegone:forgotten_forest"
+  },
+  "features": [
+    "clear_volume",
+    "bottom_flare",
+    "mound",
+    {
+      "name": "roots",
+      "properties": {
+        "min_trunk_radius": 8,
+        "scale_factor": 16
+      }
+    },
+    {
+      "name": "vines",
+      "properties": {
+        "quantity": 24,
+        "max_length": 16
+      }
+    },
+    {
+      "name": "nekorodynamictrees:bwg_lush_vines",
+      "properties": {
+        "block": "cave_vines_plant",
+        "tip_block": "cave_vines",
+        "quantity": 5,
+        "max_length": 8,
+        "berries_chance": 3
+      }
+    },
+    {
+      "name": "nekorodynamictrees:bwg_branch_sprouts",
+      "properties": {
+        "sprout_block": "nekorodynamictrees:bwg_shelf_fungi"
+      }
+    },
+    {
+      "name": "undergrowth",
+      "properties": {
+        "undergrowth_species": "dynamictrees:oak_undergrowth"
+      }
+    }
+  ],
+  "generate_seed": false,
+  "generate_sapling": false,
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5
+}

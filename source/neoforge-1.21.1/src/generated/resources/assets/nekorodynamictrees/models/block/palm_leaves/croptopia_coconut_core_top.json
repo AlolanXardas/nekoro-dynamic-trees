@@ -1,0 +1,6 @@
+{
+  "parent": "dynamictrees:block/smartmodel/palm/core_top",
+  "textures": {
+    "frond": "nekorodynamictrees:block/palm_leaves/croptopia_coconut_frond"
+  }
+}

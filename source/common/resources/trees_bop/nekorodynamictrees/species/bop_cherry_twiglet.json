@@ -1,0 +1,10 @@
+{
+  "type": "nekorodynamictrees:bop_twiglet",
+  "family": "cherry",
+  "leaves_properties": "nekorodynamictrees:bop_cherry_twiglet",
+  "perfect_biomes": {
+    "type": "biomesoplenty:jacaranda_glade"
+  },
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

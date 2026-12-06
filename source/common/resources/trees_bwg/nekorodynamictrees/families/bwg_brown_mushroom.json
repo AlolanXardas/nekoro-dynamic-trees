@@ -1,0 +1,13 @@
+{
+  "type": "nekorodynamictrees:mushroom",
+  "common_cap": "nekorodynamictrees:bwg_wood_blewit",
+  "common_species": "nekorodynamictrees:bwg_wood_blewit",
+  "primitive_log": "biomeswevegone:brown_mushroom_stem",
+  "stick": "air",
+  "generate_stripped_branch": false,
+  "max_branch_radius": 24,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/brown_mushroom_stem",
+    "branch_top": "block/mushroom_block_inside"
+  }
+}

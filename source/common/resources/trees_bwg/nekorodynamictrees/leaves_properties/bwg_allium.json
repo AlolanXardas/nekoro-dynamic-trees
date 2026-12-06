@@ -1,0 +1,11 @@
+{
+  "primitive_leaves": "biomeswevegone:allium_petal_block",
+  "cell_kit": "nekorodynamictrees:bwg_allium",
+  "sound": "azalea",
+  "model_overrides": {
+    "leaves": "biomeswevegone:block/allium_petal_block"
+  },
+  "texture_overrides": {
+    "leaves": "biomeswevegone:block/allium_petal_block"
+  }
+}

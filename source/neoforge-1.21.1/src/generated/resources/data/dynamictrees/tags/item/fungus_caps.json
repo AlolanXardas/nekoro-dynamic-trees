@@ -1,0 +1,32 @@
+{
+    "values": [
+        {
+            "id": "nekorodynamictrees:brown_mushroom_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:red_mushroom_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_green_mushroom_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_weeping_milkcap_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_wood_blewit_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_glowshroom_seed",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_toadstool_seed",
+            "required": false
+        }
+    ]
+}

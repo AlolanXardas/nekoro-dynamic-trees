@@ -1,0 +1,8 @@
+{
+  "primitive_leaves": "biomeswevegone:flowering_jacaranda_leaves",
+  "cell_kit": "nekorodynamictrees:bwg_willow",
+
+  "type": "scruffy",
+  "scruffy_leaf_chance": 0.5,
+  "scruffy_max_hydro": 2
+}

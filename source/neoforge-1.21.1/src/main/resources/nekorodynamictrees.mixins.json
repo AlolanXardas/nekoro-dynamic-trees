@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.xardas.nekorodynamictrees.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "HugeMushroomGenFeatureMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

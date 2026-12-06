@@ -1,0 +1,6 @@
+{
+  "loader": "dynamictrees:medium_palm_fronds",
+  "textures": {
+    "frond": "nekorodynamictrees:block/palm_leaves/croptopia_banana_frond"
+  }
+}

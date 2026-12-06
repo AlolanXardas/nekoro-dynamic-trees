@@ -1,0 +1,132 @@
+{
+    "values": [
+        {
+            "id": "nekorodynamictrees:rooty_bwg_black_sand",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_blue_sand",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_cracked_red_sand",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_cracked_sand",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_lush_dirt",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_lush_dirt",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_lush_grass_block",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_overgrown_dacite",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_overgrown_stone",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_pale_mud",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_peat",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_pink_sand",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_podzol_dacite",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_purple_sand",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_sandy_dirt",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_sandy_dirt",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_spirit_aerial_roots",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_white_mangrove_aerial_roots",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_white_overgrown_dacite",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_white_podzol_dacite",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_white_sand",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_windswept_sand",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bop_algal_end_stone",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bop_black_sand",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bop_dried_salt",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bop_glowing_moss_block",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bop_mossy_black_sand",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bop_null_end_stone",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bop_orange_sand",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bop_origin_grass_block",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bop_unmapped_end_stone",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bop_white_sand",
+            "required": false
+        }
+    ]
+}

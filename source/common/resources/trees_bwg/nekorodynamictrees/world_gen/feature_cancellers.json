@@ -1,0 +1,70 @@
+[
+  {
+    "__comment": "Cancel standard tree features from bwg biomes.",
+    "select": {
+      "name": "biomeswevegone.*"
+    },
+    "cancellers": {
+      "types": [
+        "nekorodynamictrees:bwg_tree",
+        "tree"
+      ],
+      "namespaces": [
+        "biomeswevegone",
+        "corgilib",
+        "minecraft",
+        "ohthetreesyoullgrow"
+      ]
+    }
+  },
+  {
+    "__comment": "Cancel palm tree features from beach biomes.",
+    "select": {
+      "tag": "#c:is_beach"
+    },
+    "cancellers": {
+      "types": [
+        "nekorodynamictrees:bwg_tree",
+        "tree"
+      ],
+      "namespaces": [
+        "biomeswevegone",
+        "corgilib",
+        "ohthetreesyoullgrow"
+      ]
+    }
+  },
+  {
+    "__comment": "Cancel standard cactus features from bwg desert and badlands.",
+    "select": {
+      "tag": "#(minecraft:is_badlands)|(c:is_desert)",
+      "name": "biomeswevegone.*"
+    },
+    "cancellers": {
+      "types": [
+        "nekorodynamictrees:bwg_tree",
+        "tree",
+        "nekorodynamictrees:cactus"
+      ],
+      "namespaces": [
+        "biomeswevegone",
+        "corgilib",
+        "ohthetreesyoullgrow",
+        "minecraft"
+      ]
+    }
+  },
+  {
+    "_comment": "Windswept desert has no desert tag but gets dynamic cacti",
+    "select": {
+      "name": "biomeswevegone:windswept_desert"
+    },
+    "cancellers": {
+      "type": "nekorodynamictrees:cactus",
+      "namespaces": [
+        "biomeswevegone",
+        "minecraft"
+      ]
+    }
+  }
+]

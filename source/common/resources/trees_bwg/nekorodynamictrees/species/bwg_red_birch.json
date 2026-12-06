@@ -1,0 +1,27 @@
+{
+  "family": "birch",
+  "tapering": 0.1,
+  "signal_energy": 14.0,
+  "up_probability": 4,
+  "lowest_branch_height": 4,
+  "growth_rate": 1.25,
+  "leaves_properties": "nekorodynamictrees:bwg_red_birch",
+  "generate_seed": true,
+  "generate_sapling": true,
+  "primitive_sapling": "biomeswevegone:red_birch_sapling",
+  "features": [
+    {
+      "name": "mushroom_rot",
+      "properties": {
+        "alternate_mushroom_chance": 2
+      }
+    },
+    "rot_soil",
+    "bee_nest"
+  ],
+  "lang_overrides": {
+    "seed": "Red Birch Catkin"
+  },
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5
+}

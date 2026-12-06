@@ -1,0 +1,88 @@
+[
+  {
+    "__comment": "apricorn trees in Cobblemon's dense apricorn biomes",
+    "select": {
+      "tags": [
+        "#cobblemon:has_feature/apricorns_dense"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 1050,
+          "nekorodynamictrees:cobblemon_black_apricorn": 1,
+          "nekorodynamictrees:cobblemon_blue_apricorn": 1,
+          "nekorodynamictrees:cobblemon_green_apricorn": 1,
+          "nekorodynamictrees:cobblemon_pink_apricorn": 1,
+          "nekorodynamictrees:cobblemon_red_apricorn": 1,
+          "nekorodynamictrees:cobblemon_white_apricorn": 1,
+          "nekorodynamictrees:cobblemon_yellow_apricorn": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "apricorn trees in Cobblemon's normal apricorn biomes",
+    "select": {
+      "tags": [
+        "#cobblemon:has_feature/apricorns_normal"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 350,
+          "nekorodynamictrees:cobblemon_black_apricorn": 1,
+          "nekorodynamictrees:cobblemon_blue_apricorn": 1,
+          "nekorodynamictrees:cobblemon_green_apricorn": 1,
+          "nekorodynamictrees:cobblemon_pink_apricorn": 1,
+          "nekorodynamictrees:cobblemon_red_apricorn": 1,
+          "nekorodynamictrees:cobblemon_white_apricorn": 1,
+          "nekorodynamictrees:cobblemon_yellow_apricorn": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "apricorn trees in Cobblemon's sparse apricorn biomes",
+    "select": {
+      "tags": [
+        "#cobblemon:has_feature/apricorns_sparse"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 180,
+          "nekorodynamictrees:cobblemon_black_apricorn": 1,
+          "nekorodynamictrees:cobblemon_blue_apricorn": 1,
+          "nekorodynamictrees:cobblemon_green_apricorn": 1,
+          "nekorodynamictrees:cobblemon_pink_apricorn": 1,
+          "nekorodynamictrees:cobblemon_red_apricorn": 1,
+          "nekorodynamictrees:cobblemon_white_apricorn": 1,
+          "nekorodynamictrees:cobblemon_yellow_apricorn": 1
+        }
+      }
+    }
+  },
+  {
+    "__comment": "saccharine trees where Cobblemon puts them, as rare as Cobblemon's own",
+    "select": {
+      "tags": [
+        "#cobblemon:has_feature/saccharine_tree"
+      ]
+    },
+    "apply": {
+      "species": {
+        "method": "SPLICE_BEFORE",
+        "random": {
+          "...": 3000,
+          "nekorodynamictrees:cobblemon_saccharine": 1
+        }
+      }
+    }
+  }
+]

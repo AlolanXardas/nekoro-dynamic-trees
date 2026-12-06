@@ -1,0 +1,10 @@
+{
+  "primitive_leaves": "biomeswevegone:willow_leaves",
+  "cell_kit": "nekorodynamictrees:bwg_willow",
+  "model_overrides": {
+    "leaves": "biomeswevegone:block/willow_leaves"
+  },
+  "texture_overrides": {
+    "leaves": "biomeswevegone:block/willow/leaves"
+  }
+}

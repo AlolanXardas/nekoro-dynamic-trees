@@ -1,0 +1,13 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_skyris",
+  "common_species": "nekorodynamictrees:bwg_skyris",
+  "primitive_log": "biomeswevegone:skyris_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_skyris_log",
+  "max_branch_radius": 24,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/skyris/log",
+    "branch_top": "biomeswevegone:block/skyris/log_top",
+    "stripped_branch": "biomeswevegone:block/skyris/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/skyris/stripped_log_top"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "dynamictrees:item/branch",
+  "textures": {
+    "bark": "ecologics:block/maple_log",
+    "rings": "ecologics:block/maple_log_top"
+  }
+}

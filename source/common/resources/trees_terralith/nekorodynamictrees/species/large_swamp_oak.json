@@ -1,0 +1,43 @@
+{
+  "type": "swamp",
+  "family": "oak",
+  "tapering": 0.3,
+  "up_probability": 0,
+  "signal_energy": 16.0,
+  "lowest_branch_height": 5,
+  "growth_rate": 0.8,
+  "soil_longevity": 10,
+  "leaves_properties": "oak",
+  "common_override": {
+    "type": "swamp"
+  },
+  "perfect_biomes": {
+    "type": "swamp"
+  },
+  "generate_sapling": true,
+  "acceptable_soils": [
+    "dirt_like",
+    "water_like"
+  ],
+  "features": [
+    {
+      "name": "vines",
+      "properties": {
+        "max_length": 7,
+        "vertical_spread": 30,
+        "ray_distance": 6,
+        "quantity": 24
+      }
+    },
+    {
+      "name": "rot_soil",
+      "properties": {
+        "block": "podzol"
+      }
+    },
+    "mushroom_rot",
+    "bottom_flare"
+  ],
+  "preferred_climate": "tropical",
+  "climate_tolerance": 0.5
+}

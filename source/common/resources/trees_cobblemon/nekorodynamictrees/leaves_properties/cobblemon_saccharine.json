@@ -1,0 +1,6 @@
+{
+  "primitive_leaves": "cobblemon:saccharine_leaves",
+  "texture_overrides": {
+    "leaves": "cobblemon:block/wood/saccharine_leaves"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "type": "underground_roots",
+  "family": "nekorodynamictrees:bwg_spirit",
+  "tapering": 0.3,
+  "root_tapering": 0.2,
+  "signal_energy": 20.0,
+  "root_signal_energy": 30.0,
+  "up_probability": 6,
+  "lowest_branch_height": 6,
+  "growth_rate": 0.6,
+  "soil_longevity": 12,
+  "min_world_gen_height_offset": 5,
+  "max_world_gen_height_offset": 8,
+  "leaves_properties": "nekorodynamictrees:bwg_spirit",
+  "growth_logic_kit": "dark_oak",
+  "roots_growth_logic_kit": "mangrove_roots",
+  "perfect_biomes": {
+    "tag": "#c:is_swamp"
+  },
+  "drop_seeds": true,
+  "primitive_sapling": "biomeswevegone:spirit_sapling",
+  "sapling_shape": "slim_sapling",
+  "model_overrides": {
+    "sapling": "dynamictrees:block/smartmodel/water_sapling_thin"
+  },
+  "acceptable_soils": [
+    "dirt_like",
+    "mud_like",
+    "water_like"
+  ],
+  "plantable_on_fluid": true,
+  "fruits": [
+    "nekorodynamictrees:bwg_soul_fruit"
+  ],
+  "features": [
+    {
+      "name": "alt_leaves",
+      "properties": {
+        "alternative_leaves": "nekorodynamictrees:bwg_flowering_spirit",
+        "place_chance": 0.33
+      }
+    },
+    {
+      "name": "vines",
+      "properties": {
+        "max_length": 7,
+        "quantity": 24
+      }
+    },
+    {
+      "name": "fruit",
+      "properties": {
+        "fruit": "nekorodynamictrees:bwg_soul_fruit",
+        "quantity": 2
+      }
+    }
+  ],
+  "lang_overrides": {
+    "seed": "Spirit Propagule"
+  },
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

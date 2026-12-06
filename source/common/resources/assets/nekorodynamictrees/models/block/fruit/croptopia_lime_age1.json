@@ -1,0 +1,8 @@
+{
+  "render_type": "minecraft:cutout",
+  "parent": "dynamictrees:block/fruit/apple_age1",
+  "textures": {
+    "particle": "nekorodynamictrees:block/croptopia_lime",
+    "apple": "nekorodynamictrees:block/croptopia_lime"
+  }
+}

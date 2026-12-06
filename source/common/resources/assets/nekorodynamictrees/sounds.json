@@ -1,0 +1,9 @@
+{
+  "falling_fruit.bonk": {
+    "category": "blocks",
+    "subtitle": "subtitle.nekorodynamictrees.falling_fruit.bonk",
+    "sounds": [{
+      "name": "nekorodynamictrees:blocks/fruit/bonk"
+    }]
+  }
+}

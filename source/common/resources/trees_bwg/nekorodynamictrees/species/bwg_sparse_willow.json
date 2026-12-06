@@ -1,0 +1,35 @@
+{
+  "type": "nekorodynamictrees:bwg_generates_underwater",
+  "family": "nekorodynamictrees:bwg_willow",
+  "tapering": 0.4,
+  "signal_energy": 18.0,
+  "lowest_branch_height": 10,
+  "growth_rate": 0.8,
+  "leaves_properties": "nekorodynamictrees:bwg_sparse_willow",
+  "growth_logic_kit": "nekorodynamictrees:bwg_willow",
+  "does_rot": false,
+  "perfect_biomes": {
+    "tag": "#c:is_swamp"
+  },
+  "primitive_sapling": "biomeswevegone:willow_sapling",
+  "acceptable_soils": [
+    "dirt_like",
+    "water_like"
+  ],
+  "mega_species": "nekorodynamictrees:bwg_mega_willow",
+  "features": [
+    "bottom_flare",
+    {
+      "name": "roots",
+      "properties": {
+        "min_trunk_radius": 6,
+        "level_limit": 4,
+        "scale_factor": 14
+      }
+    }
+  ],
+  "generate_seed": false,
+  "generate_sapling": false,
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5
+}

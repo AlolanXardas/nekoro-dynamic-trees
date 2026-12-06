@@ -1,0 +1,25 @@
+{
+  "family": "acacia",
+  "tapering": 0.15,
+  "signal_energy": 24.0,
+  "up_probability": 1,
+  "lowest_branch_height": 6,
+  "growth_rate": 0.6,
+  "leaves_properties": "nekorodynamictrees:azalea_canopy",
+  "seed": "nekorodynamictrees:lush_acacia_seed",
+  "growth_logic_kit": "nekorodynamictrees:tall_deciduous",
+  "perfect_biomes": {
+    "type": "savanna"
+  },
+  "features": [
+    {
+      "name": "alt_leaves",
+      "properties": {
+        "alternative_leaves": "nekorodynamictrees:flowering_azalea_canopy",
+        "place_chance": 0.35
+      }
+    }
+  ],
+  "preferred_climate": "arid",
+  "climate_tolerance": 0.5
+}

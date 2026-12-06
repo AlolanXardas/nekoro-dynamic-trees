@@ -1,0 +1,16 @@
+{
+  "family": "acacia",
+  "tapering": 0.15,
+  "signal_energy": 6.0,
+  "up_probability": 0,
+  "lowest_branch_height": 1,
+  "growth_rate": 0.6,
+  "soil_longevity": 2,
+  "leaves_properties": "acacia",
+  "mega_species": "acacia",
+  "perfect_biomes": {
+    "type": "savanna"
+  },
+  "preferred_climate": "arid",
+  "climate_tolerance": 0.5
+}

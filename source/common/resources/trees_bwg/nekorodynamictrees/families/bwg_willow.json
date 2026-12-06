@@ -1,0 +1,14 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_willow",
+  "common_species": "nekorodynamictrees:bwg_willow",
+  "primitive_log": "biomeswevegone:willow_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_willow_log",
+  "max_branch_radius": 24,
+  "generate_surface_root": true,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/willow/log",
+    "branch_top": "biomeswevegone:block/willow/log_top",
+    "stripped_branch": "biomeswevegone:block/willow/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/willow/stripped_log_top"
+  }
+}

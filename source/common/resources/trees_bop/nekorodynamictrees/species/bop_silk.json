@@ -1,0 +1,13 @@
+{
+  "family": "nekorodynamictrees:bop_dead",
+  "tapering": 0.3,
+  "signal_energy": 12.0,
+  "growth_rate": 0.5,
+  "leaves_properties": "nekorodynamictrees:bop_silk",
+  "primitive_sapling": "biomesoplenty:dead_sapling",
+  "perfect_biomes": {
+    "name": "biomesoplenty:silkglade"
+  },
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5
+}

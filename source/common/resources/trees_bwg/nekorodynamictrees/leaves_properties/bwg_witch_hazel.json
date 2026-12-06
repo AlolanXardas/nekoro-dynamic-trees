@@ -1,0 +1,13 @@
+{
+  "type": "scruffy",
+  "scruffy_leaf_chance": 0.66,
+  "scruffy_max_hydro": 1,
+  "primitive_leaves": "biomeswevegone:witch_hazel_leaves",
+  "cell_kit": "nekorodynamictrees:bwg_willow",
+  "model_overrides": {
+    "leaves": "biomeswevegone:block/witch_hazel_leaves"
+  },
+  "texture_overrides": {
+    "leaves": "biomeswevegone:block/witch_hazel/leaves"
+  }
+}

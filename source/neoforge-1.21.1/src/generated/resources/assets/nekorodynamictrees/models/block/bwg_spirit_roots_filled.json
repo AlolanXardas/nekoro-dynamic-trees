@@ -1,0 +1,7 @@
+{
+  "loader": "dynamictrees:roots",
+  "textures": {
+    "bark": "biomeswevegone:block/spirit/roots_side",
+    "rings": "biomeswevegone:block/spirit/roots_top"
+  }
+}

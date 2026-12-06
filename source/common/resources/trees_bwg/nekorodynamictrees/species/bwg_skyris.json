@@ -1,0 +1,56 @@
+{
+  "family": "nekorodynamictrees:bwg_skyris",
+  "tapering": 0.3,
+  "signal_energy": 22.0,
+  "up_probability": 6,
+  "lowest_branch_height": 6,
+  "growth_rate": 0.7,
+  "leaves_properties": "nekorodynamictrees:bwg_skyris",
+  "perfect_biomes": {
+    "name": "biomeswevegone:.*skyris.*"
+  },
+  "primitive_saplings": [
+    "biomeswevegone:skyris_sapling",
+    {
+      "sapling_item": "biomeswevegone:green_apple",
+      "can_craft_seed_to_sapling": false
+    }
+  ],
+  "mega_species": "nekorodynamictrees:bwg_mega_skyris",
+  "fruits": [
+    "nekorodynamictrees:bwg_green_apple"
+  ],
+  "features": [
+    {
+      "name": "alt_leaves",
+      "properties": {
+        "alternative_leaves": "nekorodynamictrees:bwg_flowering_skyris",
+        "place_chance": 0.25
+      }
+    },
+    {
+      "name": "fruit",
+      "properties": {
+        "fruit": "nekorodynamictrees:bwg_green_apple"
+      }
+    },
+    {
+      "name": "vines",
+      "properties": {
+        "quantity": 16,
+        "max_length": 16,
+        "block": "biomeswevegone:skyris_vine"
+      }
+    },
+    "conifer_topper",
+    "bottom_flare",
+    "mound"
+  ],
+  "lang_overrides": {
+    "seed": "Green Apple Pip"
+  },
+  "generate_seed": true,
+  "generate_sapling": true,
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

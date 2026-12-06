@@ -1,0 +1,64 @@
+{
+  "type": "nekorodynamictrees:bop_cypress",
+  "family": "nekorodynamictrees:bop_willow",
+  "tapering": 0.4,
+  "signal_energy": 6.0,
+  "up_probability": 5,
+  "lowest_branch_height": 3,
+  "growth_rate": 0.8,
+  "soil_longevity": 8,
+  "max_branch_radius": 16,
+  "growth_logic_kit": "nekorodynamictrees:bop_cypress",
+  "leaves_properties": "nekorodynamictrees:bop_cypress_willow",
+  "perfect_biomes": {
+    "types": [
+      "swamp",
+      "overworld"
+    ]
+  },
+  "acceptable_soils": [
+    "water_like",
+    "dirt_like",
+    "mud_like"
+  ],
+  "features": [
+    {
+      "name": "vines",
+      "properties": {
+        "vine_type": "ceiling",
+        "block": "biomesoplenty:spanish_moss_plant",
+        "tip_block": "biomesoplenty:spanish_moss",
+        "max_length": 4,
+        "quantity": 32
+      }
+    },
+    {
+      "name": "biome_predicate",
+      "properties": {
+        "only_world_gen": true,
+        "biome_predicate": {
+          "name": "biomesoplenty:deep_bayou"
+        },
+        "gen_feature": {
+          "name": "vines",
+          "properties": {
+            "block": "biomesoplenty:willow_vine",
+            "max_length": 7,
+            "vertical_spread": 30,
+            "ray_distance": 6,
+            "quantity": 12
+          }
+        }
+      }
+    },
+    "nekorodynamictrees:bop_extra_bottom_flare",
+    {
+      "name": "mound",
+      "properties": {
+        "mound_cutoff_radius": 999
+      }
+    }
+  ],
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

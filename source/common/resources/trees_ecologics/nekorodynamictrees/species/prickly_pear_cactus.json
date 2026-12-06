@@ -1,0 +1,39 @@
+{
+  "type": "nekorodynamictrees:prickly_pear_cactus",
+  "family": "nekorodynamictrees:cactus",
+  "signal_energy": 4,
+  "up_probability": 1,
+  "lowest_branch_height": 0,
+  "growth_rate": 1,
+  "soil_longevity": 2,
+  "always_show_on_waila": true,
+  "drop_seeds": false,
+  "generate_seed": true,
+  "generate_sapling": true,
+  "sapling_shape": "nekorodynamictrees:short_cactus",
+  "cactus_thickness_logic": "nekorodynamictrees:prickly_pear",
+  "perfect_biomes": {
+    "name": "minecraft:desert"
+  },
+  "primitive_saplings": [
+    {
+      "sapling_item": "ecologics:prickly_pear",
+      "can_craft_seed_to_sapling": false
+    }
+  ],
+  "fruits": [
+    "nekorodynamictrees:prickly_pear"
+  ],
+  "features": [
+    {
+      "name": "nekorodynamictrees:cactus_fruit",
+      "properties": {
+        "fruit": "nekorodynamictrees:prickly_pear"
+      }
+    }
+  ],
+  "lang_overrides": {
+    "seed": "Prickly Pear Seeds"
+  },
+  "growth_logic_kit": "nekorodynamictrees:prickly_pear"
+}

@@ -1,0 +1,7 @@
+{
+  "common_leaves": "nekorodynamictrees:spruce_moonlight",
+  "common_species": "nekorodynamictrees:moonlight_spruce",
+  "primitive_log": "stripped_spruce_log",
+  "generate_stripped_branch": false,
+  "max_branch_radius": 8
+}

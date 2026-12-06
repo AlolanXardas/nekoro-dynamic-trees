@@ -1,0 +1,14 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_jacaranda",
+  "common_species": "nekorodynamictrees:bwg_jacaranda",
+  "primitive_log": "biomeswevegone:jacaranda_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_jacaranda_log",
+  "max_branch_radius": 16,
+  "generate_surface_root": true,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/jacaranda/log",
+    "branch_top": "biomeswevegone:block/jacaranda/log_top",
+    "stripped_branch": "biomeswevegone:block/jacaranda/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/jacaranda/stripped_log_top"
+  }
+}

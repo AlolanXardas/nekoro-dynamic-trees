@@ -1,0 +1,6 @@
+{
+  "loader": "dynamictrees:medium_palm_fronds",
+  "textures": {
+    "frond": "nekorodynamictrees:block/bwg_palm_frond"
+  }
+}

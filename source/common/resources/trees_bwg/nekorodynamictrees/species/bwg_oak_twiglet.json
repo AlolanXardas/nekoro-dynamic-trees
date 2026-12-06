@@ -1,0 +1,7 @@
+{
+  "type": "nekorodynamictrees:bwg_twiglet",
+  "family": "oak",
+  "leaves_properties": "nekorodynamictrees:bwg_oak_twiglet",
+  "generate_seed": false,
+  "generate_sapling": false
+}

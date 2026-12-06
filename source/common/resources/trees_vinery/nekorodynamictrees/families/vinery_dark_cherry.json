@@ -1,0 +1,13 @@
+{
+  "common_leaves": "nekorodynamictrees:vinery_dark_cherry",
+  "common_species": "nekorodynamictrees:vinery_dark_cherry",
+  "primitive_log": "vinery:dark_cherry_log",
+  "primitive_stripped_log": "vinery:stripped_dark_cherry_log",
+  "max_branch_radius": 8,
+  "texture_overrides": {
+    "branch": "vinery:block/dark_cherry_log_side",
+    "branch_top": "vinery:block/dark_cherry_log_top",
+    "stripped_branch": "vinery:block/stripped_dark_cherry_log_side",
+    "stripped_branch_top": "vinery:block/stripped_dark_cherry_log_top"
+  }
+}

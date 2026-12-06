@@ -1,0 +1,19 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_allium",
+  "common_species": "nekorodynamictrees:bwg_allium",
+  "primitive_log": "biomeswevegone:florus_stem",
+  "primitive_stripped_log": "biomeswevegone:stripped_florus_stem",
+  "max_branch_radius": 8,
+  "primary_thickness": 3,
+  "secondary_thickness": 4,
+  "min_radius_for_stripping": 4,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/florus/stem",
+    "branch_top": "biomeswevegone:block/florus/stem_top",
+    "stripped_branch": "biomeswevegone:block/florus/stripped_stem",
+    "stripped_branch_top": "biomeswevegone:block/florus/stripped_stem_top"
+  },
+  "lang_overrides": {
+    "branch": "Giant Flower"
+  }
+}

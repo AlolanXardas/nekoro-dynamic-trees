@@ -1,0 +1,138 @@
+{
+  "render_type": "minecraft:cutout",
+  "credit": "Made with Blockbench",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "nekorodynamictrees:block/croptopia_fig",
+    "fruit": "nekorodynamictrees:block/croptopia_fig"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        14,
+        7
+      ],
+      "to": [
+        9,
+        16,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            5,
+            8,
+            7
+          ],
+          "texture": "#fruit"
+        },
+        "east": {
+          "uv": [
+            6,
+            5,
+            8,
+            7
+          ],
+          "texture": "#fruit"
+        },
+        "south": {
+          "uv": [
+            6,
+            5,
+            8,
+            7
+          ],
+          "texture": "#fruit"
+        },
+        "west": {
+          "uv": [
+            6,
+            5,
+            8,
+            7
+          ],
+          "texture": "#fruit"
+        },
+        "up": {
+          "uv": [
+            6,
+            1,
+            8,
+            3
+          ],
+          "texture": "#fruit"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        11,
+        6
+      ],
+      "to": [
+        10,
+        14,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            7,
+            9,
+            10
+          ],
+          "texture": "#fruit"
+        },
+        "east": {
+          "uv": [
+            5,
+            7,
+            9,
+            10
+          ],
+          "texture": "#fruit"
+        },
+        "south": {
+          "uv": [
+            5,
+            7,
+            9,
+            10
+          ],
+          "texture": "#fruit"
+        },
+        "west": {
+          "uv": [
+            5,
+            7,
+            9,
+            10
+          ],
+          "texture": "#fruit"
+        },
+        "up": {
+          "uv": [
+            5,
+            0,
+            9,
+            4
+          ],
+          "texture": "#fruit"
+        },
+        "down": {
+          "uv": [
+            5,
+            11,
+            9,
+            15
+          ],
+          "texture": "#fruit"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_maple",
+  "common_species": "nekorodynamictrees:bwg_maple",
+  "primitive_log": "biomeswevegone:maple_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_maple_log",
+  "max_branch_radius": 24,
+  "generate_surface_root": true,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/maple/log",
+    "branch_top": "biomeswevegone:block/maple/log_top",
+    "stripped_branch": "biomeswevegone:block/maple/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/maple/stripped_log_top"
+  }
+}

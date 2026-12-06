@@ -1,0 +1,32 @@
+{
+  "family": "oak",
+  "tapering": 0.25,
+  "signal_energy": 32.0,
+  "up_probability": 2,
+  "lowest_branch_height": 9,
+  "growth_rate": 1.5,
+  "soil_longevity": 16,
+  "max_branch_radius": 24,
+  "leaves_properties": "nekorodynamictrees:bwg_prairie_oak",
+  "world_gen_leaf_map_height": 60,
+  "perfect_biomes": {
+    "name": "biomeswevegone:prairie.*"
+  },
+  "features": [
+    {
+      "name": "rot_soil",
+      "properties": {
+        "rotted_soil": "podzol"
+      }
+    },
+    "bottom_flare",
+    "mound",
+    "roots",
+    "mushroom_rot",
+    "bee_nest"
+  ],
+  "generate_seed": false,
+  "generate_sapling": false,
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5
+}

@@ -1,0 +1,59 @@
+{
+  "type": "nekorodynamictrees:bwg_generates_underwater",
+  "family": "nekorodynamictrees:bwg_cypress",
+  "tapering": 0.45,
+  "signal_energy": 36.0,
+  "up_probability": 2,
+  "lowest_branch_height": 6,
+  "growth_rate": 1.3,
+  "soil_longevity": 18,
+  "max_branch_radius": 24,
+  "growth_logic_kit": {
+    "name": "nekorodynamictrees:bwg_cypress",
+    "properties": {
+      "canopy_energy": 18.5,
+      "height_variation": 5,
+      "bottom_branch_side_energy": 6.5
+    }
+  },
+  "leaves_properties": "nekorodynamictrees:bwg_cypress",
+  "perfect_biomes": {
+    "tags": [
+      "#c:is_swamp",
+      "#minecraft:is_overworld"
+    ]
+  },
+  "acceptable_soils": [
+    "water_like",
+    "dirt_like"
+  ],
+  "features": [
+    "nekorodynamictrees:bwg_extra_bottom_flare",
+    {
+      "name": "mound",
+      "properties": {
+        "mound_cutoff_radius": 999
+      }
+    },
+    {
+      "name": "roots",
+      "properties": {
+        "min_trunk_radius": 6,
+        "level_limit": 5,
+        "scale_factor": 25
+      }
+    },
+    "bee_nest"
+  ],
+  "generate_seed": true,
+  "generate_sapling": true,
+  "sapling_shape": "fat_sapling",
+  "model_overrides": {
+    "sapling": "dynamictrees:block/smartmodel/large_sapling"
+  },
+  "lang_overrides": {
+    "seed": "Mega Cypress Cone"
+  },
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

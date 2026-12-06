@@ -1,0 +1,34 @@
+{
+  "family": "nekorodynamictrees:bwg_redwood",
+  "tapering": 0.45,
+  "signal_energy": 17.0,
+  "up_probability": 3,
+  "lowest_branch_height": 9,
+  "growth_rate": 0.9,
+  "soil_longevity": 2,
+  "max_branch_radius": 24,
+  "growth_logic_kit": "nekorodynamictrees:bwg_small_redwood",
+  "leaves_properties": "nekorodynamictrees:bwg_redwood",
+  "seed": "nekorodynamictrees:bwg_redwood_seed",
+  "sapling_name": "redwood_sapling",
+  "perfect_biomes": {
+    "name": ".*redwood.*"
+  },
+  "primitive_sapling": "biomeswevegone:redwood_sapling",
+  "mega_species": "nekorodynamictrees:bwg_redwood",
+  "features": [
+    "conifer_topper",
+    "bottom_flare",
+    {
+      "name": "mound",
+      "properties": {
+        "mound_cutoff_radius": 999
+      }
+    }
+  ],
+  "always_show_on_waila": true,
+  "generate_seed": false,
+  "generate_sapling": false,
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

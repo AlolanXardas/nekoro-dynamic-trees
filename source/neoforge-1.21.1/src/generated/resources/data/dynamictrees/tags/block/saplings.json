@@ -1,0 +1,692 @@
+{
+    "values": [
+        {
+            "id": "nekorodynamictrees:pillar_cactus_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:pipe_cactus_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:saguaro_cactus_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:coconut_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:green_maple_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:orange_maple_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:prickly_pear_cactus_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:red_maple_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:walnut_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:yellow_maple_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:amethyst_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:ancient_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:birch_pine_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:black_poplar_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:blue_pine_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cedar_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dwarf_pine_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dwarf_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:ebony_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:giga_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:jacaranda_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:kapok_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:larch_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:large_swamp_oak_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:lush_acacia_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:maple_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mega_ancient_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mega_blue_pine_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mega_larch_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mega_mirage_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mega_oasis_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mega_orange_pine_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mega_red_pine_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mirage_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:moonlight_pine_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:moonlight_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:oasis_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:orange_pine_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:poplar_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:red_pine_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:sakura_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:silverleaf_poplar_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:swamp_birch_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_allium_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_araucaria_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_aspen_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_baobab_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_blue_enchanted_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_blue_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_brown_birch_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_brown_oak_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_brown_zelkova_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_cika_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_cypress_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_ebony_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_fir_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_giga_blue_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_giga_orange_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_giga_red_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_giga_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_giga_yellow_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_green_enchanted_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_holly_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_indigo_jacaranda_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_ironwood_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_jacaranda_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mahogany_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_maple_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_blue_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_cypress_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_fir_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_holly_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_indigo_jacaranda_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_jacaranda_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_mahogany_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_orange_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_palm_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_pine_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_rainbow_eucalyptus_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_red_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_willow_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_yellow_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_orange_birch_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_orange_oak_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_orange_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_orchard_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_palm_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_palo_verde_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_pine_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_pink_allium_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_poplar_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_rainbow_eucalyptus_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_redwood_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_red_birch_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_red_maple_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_red_oak_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_red_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_rose_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_silver_maple_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_skyris_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_spirit_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_white_allium_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_white_mangrove_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_white_sakura_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_willow_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_witch_hazel_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_yellow_birch_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_yellow_poplar_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_yellow_sakura_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_yellow_spruce_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_yucca_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_zelkova_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_aspen_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_dark_poplar_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_dying_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_empyreal_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_fir_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_flowering_oak_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_hellbark_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_jacaranda_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_magic_poplar_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_mahogany_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_mega_fir_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_mega_umbran_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_orange_maple_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_origin_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_palm_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_pine_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_poplar_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_rainbow_birch_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_redwood_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_red_maple_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_snowblossom_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_spruce_poplar_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_umbran_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_willow_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_yellow_maple_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_almond_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_apricot_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_avocado_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_banana_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_cashew_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_cherry_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_cinnamon_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_coconut_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_date_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_dragon_fruit_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_fig_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_grapefruit_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_kumquat_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_lemon_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_lime_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_mango_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_nectarine_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_nutmeg_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_orange_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_peach_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_pear_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_pecan_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_persimmon_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_plum_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_starfruit_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_walnut_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:vinery_apple_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:vinery_dark_cherry_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_black_apricorn_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_blue_apricorn_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_green_apricorn_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_pink_apricorn_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_red_apricorn_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_white_apricorn_sapling",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_yellow_apricorn_sapling",
+            "required": false
+        }
+    ]
+}

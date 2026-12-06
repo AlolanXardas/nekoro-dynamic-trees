@@ -1,0 +1,7 @@
+{
+  "common_leaves": "nekorodynamictrees:bop_jacaranda",
+  "common_species": "nekorodynamictrees:bop_jacaranda",
+  "primitive_log": "biomesoplenty:jacaranda_log",
+  "primitive_stripped_log": "biomesoplenty:stripped_jacaranda_log",
+  "max_branch_radius": 8
+}

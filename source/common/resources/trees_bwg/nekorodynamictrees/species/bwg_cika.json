@@ -1,0 +1,39 @@
+{
+  "family": "nekorodynamictrees:bwg_cika",
+  "tapering": 0.15,
+  "signal_energy": 34.0,
+  "up_probability": 7,
+  "lowest_branch_height": 14,
+  "growth_rate": 1.0,
+  "soil_longevity": 14,
+  "max_branch_radius": 24,
+  "growth_logic_kit": {
+    "name": "conifer",
+    "properties": {
+      "energy_divisor": 3.5,
+      "horizontal_limiter": 5,
+      "height_variation": 8
+    }
+  },
+  "leaves_properties": "nekorodynamictrees:bwg_cika",
+  "always_show_on_waila": false,
+  "world_gen_leaf_map_height": 60,
+  "common_override": {
+    "name": ".*cika.*"
+  },
+  "perfect_biomes": {
+    "tag": "#c:is_coniferous"
+  },
+  "features": [
+    "conifer_topper",
+    "clear_volume",
+    "mound"
+  ],
+  "lang_overrides": {
+    "seed": "Cika Cone"
+  },
+  "generate_seed": true,
+  "generate_sapling": true,
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

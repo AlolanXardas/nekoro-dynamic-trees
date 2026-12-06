@@ -1,0 +1,50 @@
+{
+  "family": "oak",
+  "tapering": 0.33,
+  "signal_energy": 32.0,
+  "up_probability": 8,
+  "lowest_branch_height": 9,
+  "growth_rate": 1.2,
+  "soil_longevity": 16,
+  "max_branch_radius": 24,
+  "leaves_properties": "nekorodynamictrees:bwg_orchard",
+  "seed": "nekorodynamictrees:bwg_orchard_seed",
+  "world_gen_leaf_map_height": 60,
+  "perfect_biomes": {
+    "name": "biomeswevegone:.*orchard.*"
+  },
+  "fruits": [
+    "apple"
+  ],
+  "features": [
+    {
+      "name": "rot_soil",
+      "properties": {
+        "rotted_soil": "podzol"
+      }
+    },
+    "bottom_flare",
+    "mound",
+    "roots",
+    "mushroom_rot",
+    "bee_nest",
+    "podzol",
+    {
+      "name": "alt_leaves",
+      "properties": {
+        "alternative_leaves": "nekorodynamictrees:bwg_flowering_orchard",
+        "place_chance": 0.33
+      }
+    },
+    {
+      "name": "fruit",
+      "properties": {
+        "fruit": "apple"
+      }
+    }
+  ],
+  "generate_seed": false,
+  "generate_sapling": false,
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5
+}

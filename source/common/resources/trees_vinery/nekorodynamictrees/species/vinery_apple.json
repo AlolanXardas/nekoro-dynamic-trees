@@ -1,0 +1,19 @@
+{
+  "always_show_on_waila": true,
+  "family": "nekorodynamictrees:vinery_apple",
+  "tapering": 0.42,
+  "signal_energy": 16.0,
+  "up_probability": 0.95,
+  "lowest_branch_height": 5,
+  "growth_rate": 0.72,
+  "leaves_properties": "nekorodynamictrees:vinery_apple",
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5,
+  "primitive_sapling": "vinery:apple_tree_sapling",
+  "generate_seed": true,
+  "generate_sapling": true,
+  "drop_seeds": false,
+  "texture_overrides": {
+    "leaves": "vinery:block/apple_leaves_0"
+  }
+}

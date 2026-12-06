@@ -1,0 +1,40 @@
+{
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "cobblemon"
+        },
+        {
+            "type": "nekorodynamictrees:part",
+            "part": "cobblemon"
+        }
+    ],
+    "type": "minecraft:block",
+    "pools": [
+        {
+            "bonus_rolls": 0.0,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "conditions": [
+                        {
+                            "block": "nekorodynamictrees:cobblemon_red_apricorn",
+                            "condition": "minecraft:block_state_property",
+                            "properties": {
+                                "age": "3"
+                            }
+                        }
+                    ],
+                    "functions": [
+                        {
+                            "function": "minecraft:explosion_decay"
+                        }
+                    ],
+                    "name": "cobblemon:red_apricorn"
+                }
+            ],
+            "rolls": 1.0
+        }
+    ],
+    "random_sequence": "nekorodynamictrees:blocks/cobblemon_red_apricorn"
+}

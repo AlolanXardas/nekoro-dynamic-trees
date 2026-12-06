@@ -1,0 +1,15 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_cika",
+  "common_species": "nekorodynamictrees:bwg_cika",
+  "primitive_log": "biomeswevegone:cika_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_cika_log",
+  "max_branch_radius": 24,
+  "max_signal_depth": 64,
+  "conifer_variants": true,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/cika/log",
+    "branch_top": "biomeswevegone:block/cika/log_top",
+    "stripped_branch": "biomeswevegone:block/cika/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/cika/stripped_log_top"
+  }
+}

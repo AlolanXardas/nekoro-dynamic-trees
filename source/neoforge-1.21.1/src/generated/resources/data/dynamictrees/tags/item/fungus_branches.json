@@ -1,0 +1,16 @@
+{
+    "values": [
+        {
+            "id": "nekorodynamictrees:mushroom_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_brown_mushroom_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_white_mushroom_branch",
+            "required": false
+        }
+    ]
+}

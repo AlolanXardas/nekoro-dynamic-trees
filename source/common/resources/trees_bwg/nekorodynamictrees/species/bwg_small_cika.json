@@ -1,0 +1,27 @@
+{
+  "family": "nekorodynamictrees:bwg_cika",
+  "tapering": 0.2,
+  "signal_energy": 18.0,
+  "up_probability": 4,
+  "lowest_branch_height": 8,
+  "growth_rate": 0.9,
+  "soil_longevity": 3,
+  "growth_logic_kit": "conifer",
+  "leaves_properties": "nekorodynamictrees:bwg_cika",
+  "seed": "nekorodynamictrees:bwg_cika_seed",
+  "sapling_name": "cika_sapling",
+  "perfect_biomes": {
+    "tag": "#c:is_coniferous"
+  },
+  "primitive_sapling": "biomeswevegone:cika_sapling",
+  "mega_species": "nekorodynamictrees:bwg_cika",
+  "features": [
+    "conifer_topper",
+    "bottom_flare"
+  ],
+  "always_show_on_waila": true,
+  "generate_seed": false,
+  "generate_sapling": false,
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

@@ -1,0 +1,7 @@
+{
+  "primitive_leaves": "minecraft:acacia_leaves",
+  "cell_kit": "nekorodynamictrees:poplar",
+  "color": "12763305",
+  "smother": 9,
+  "light_requirement": 13
+}

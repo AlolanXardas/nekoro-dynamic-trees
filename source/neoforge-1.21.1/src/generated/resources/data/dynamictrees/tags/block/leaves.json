@@ -1,0 +1,816 @@
+{
+    "values": [
+        {
+            "id": "nekorodynamictrees:coconut_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:green_maple_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:orange_maple_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:red_maple_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:walnut_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:yellow_maple_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:acacia_amethyst_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:acacia_bush_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:acacia_conifer_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:acacia_deciduous_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:acacia_kapok_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:acacia_poplar_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:acacia_sparse_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:acacia_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:acacia_windswept_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:azalea_bush_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:azalea_canopy_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:azalea_ebony_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:azalea_mahogany_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:azalea_mangrove_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:azalea_oasis_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:birch_conifer_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:birch_poplar_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:birch_scruffy_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:birch_scruffy_conifer_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:birch_short_conifer_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:birch_sparse_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:birch_twilight_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:birch_windswept_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cherry_bush_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dark_oak_ancient_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dark_oak_ancient_mirage_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dark_oak_blue_conifer_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dark_oak_canopy_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dark_oak_canopy_mirage_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dark_oak_jacaranda_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dark_oak_maple_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dark_oak_orange_conifer_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dark_oak_red_azalea_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dark_oak_red_conifer_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dark_oak_red_maple_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dark_oak_sakura_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dark_oak_sakura_bush_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:dark_oak_wide_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:flowering_azalea_canopy_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:flowering_azalea_mahogany_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:flowering_azalea_mangrove_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:flowering_azalea_oasis_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:jungle_jacaranda_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:jungle_sakura_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:jungle_sparse_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:jungle_windswept_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mangrove_scruffy_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:mangrove_sparse_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:oak_conifer_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:oak_kapok_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:oak_scruffy_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:oak_scruffy_tall_conifer_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:oak_sparse_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:oak_tall_conifer_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:oak_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:oak_twilight_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:oak_yellow_conifer_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:spruce_bush_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:spruce_moonlight_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:spruce_poplar_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:spruce_round_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:spruce_short_conifer_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:spruce_sparse_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:spruce_tall_conifer_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:spruce_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:tall_dark_oak_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_allium_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_ancient_ebony_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_ancient_oak_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_ancient_silver_maple_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_araucaria_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_aspen_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_aspen_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_baobab_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_blooming_witch_hazel_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_blue_enchanted_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_blue_spruce_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_brown_birch_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_brown_oak_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_brown_zelkova_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_canopy_dark_oak_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_canopy_oak_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_cika_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_cypress_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_dark_oak_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_ebony_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_fir_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_firecracker_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_firecracker_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_flowering_baobab_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_flowering_indigo_jacaranda_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_flowering_ironwood_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_flowering_jacaranda_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_flowering_orchard_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_flowering_palo_verde_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_flowering_skyris_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_flowering_spirit_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_flowering_yucca_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_green_apple_skyris_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_green_enchanted_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_holly_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_holly_berry_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_indigo_jacaranda_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_ironwood_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_jacaranda_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mahogany_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_maple_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_mega_palm_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_northern_spruce_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_oak_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_orange_birch_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_orange_oak_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_orange_spruce_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_orchard_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_palm_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_palo_verde_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_pine_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_pink_allium_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_poplar_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_prairie_oak_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_rainbow_eucalyptus_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_redwood_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_red_birch_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_red_maple_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_red_oak_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_red_spruce_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_ripe_orchard_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_rose_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_silver_maple_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_skyris_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_sparse_willow_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_sparse_witch_hazel_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_spirit_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_tapered_oak_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_white_allium_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_white_mangrove_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_white_sakura_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_willow_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_witch_hazel_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_yellow_birch_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_yellow_poplar_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_yellow_sakura_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_yellow_spruce_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_yucca_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bwg_zelkova_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_acacia_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_acacia_undergrowth_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_aspen_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_cherry_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_cypress_willow_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_dark_oak_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_dark_poplar_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_dying_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_empyreal_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_fir_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_flowering_oak_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_flowering_oak_undergrowth_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_hellbark_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_hellbark_bush_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_jacaranda_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_jungle_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_magic_poplar_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_mahogany_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_mangrove_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_maple_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_mega_dark_oak_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_null_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_oak_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_orange_maple_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_origin_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_palm_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_pine_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_poplar_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_rainbow_birch_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_redwood_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_red_maple_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_silk_web",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_silk_undergrowth_web",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_snowblossom_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_snowblossom_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_sparse_acacia_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_sparse_oak_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_spruce_poplar_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_spruce_twiglet_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_spruce_undergrowth_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_umbran_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_willow_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:bop_yellow_maple_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_banana_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_cinnamon_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_coconut_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_date_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:croptopia_dragon_fruit_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:vinery_apple_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:vinery_dark_cherry_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_apricorn_leaves",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:cobblemon_saccharine_leaves",
+            "required": false
+        }
+    ]
+}

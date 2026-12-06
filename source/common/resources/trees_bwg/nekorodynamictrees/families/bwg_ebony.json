@@ -1,0 +1,14 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_ebony",
+  "common_species": "nekorodynamictrees:bwg_ebony",
+  "primitive_log": "biomeswevegone:ebony_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_ebony_log",
+  "max_branch_radius": 24,
+  "generate_surface_root": true,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/ebony/log",
+    "branch_top": "biomeswevegone:block/ebony/log_top",
+    "stripped_branch": "biomeswevegone:block/ebony/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/ebony/stripped_log_top"
+  }
+}

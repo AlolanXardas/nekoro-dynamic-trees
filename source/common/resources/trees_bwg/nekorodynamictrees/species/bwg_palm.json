@@ -1,0 +1,25 @@
+{
+  "type": "palm",
+  "family": "nekorodynamictrees:bwg_palm",
+  "tapering": 0.2,
+  "signal_energy": 10.0,
+  "growth_rate": 0.8,
+  "soil_longevity": 2,
+  "max_branch_radius": 8,
+  "growth_logic_kit": "nekorodynamictrees:bwg_diagonal_palm",
+  "leaves_properties": "nekorodynamictrees:bwg_palm",
+  "mega_species": "nekorodynamictrees:bwg_mega_palm",
+  "transformable": false,
+  "perfect_biomes": {
+    "tag": "#minecraft:is_beach"
+  },
+  "primitive_sapling": "biomeswevegone:palm_sapling",
+  "acceptable_soils": [
+    "dirt_like",
+    "sand_like"
+  ],
+  "generate_seed": true,
+  "generate_sapling": true,
+  "preferred_climate": "arid",
+  "climate_tolerance": 0.5
+}

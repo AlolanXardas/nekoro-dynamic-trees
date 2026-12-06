@@ -1,0 +1,22 @@
+{
+  "family": "nekorodynamictrees:bwg_aspen",
+  "tapering": 0.125,
+  "signal_energy": 24.0,
+  "growth_rate": 0.8,
+  "leaves_properties": "nekorodynamictrees:bwg_aspen",
+  "growth_logic_kit": "nekorodynamictrees:bwg_aspen",
+  "perfect_biomes": {
+    "name": "biomeswevegone:aspen.*"
+  },
+  "primitive_sapling": "biomeswevegone:aspen_sapling",
+  "features": [
+    "conifer_topper"
+  ],
+  "lang_overrides": {
+    "seed": "Aspen Catkin"
+  },
+  "generate_seed": true,
+  "generate_sapling": true,
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

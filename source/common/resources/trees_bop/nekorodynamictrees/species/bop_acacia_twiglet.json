@@ -1,0 +1,14 @@
+{
+  "type": "nekorodynamictrees:bop_twiglet",
+  "family": "acacia",
+  "leaves_properties": "nekorodynamictrees:bop_acacia_twiglet",
+  "perfect_biomes": {
+    "name": "biomesoplenty:.*scrublands.*"
+  },
+  "acceptable_soils": [
+    "dirt_like",
+    "sand_like"
+  ],
+  "preferred_climate": "arid",
+  "climate_tolerance": 0.5
+}

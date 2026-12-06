@@ -1,0 +1,52 @@
+{
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "biomeswevegone"
+        },
+        {
+            "type": "nekorodynamictrees:part",
+            "part": "bwg"
+        }
+    ],
+    "type": "minecraft:block",
+    "pools": [
+        {
+            "bonus_rolls": 0.0,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "functions": [
+                        {
+                            "function": "dynamictrees:multiply_logs_count"
+                        },
+                        {
+                            "function": "minecraft:explosion_decay"
+                        }
+                    ],
+                    "name": "biomeswevegone:fir_log"
+                }
+            ],
+            "rolls": 1.0
+        },
+        {
+            "bonus_rolls": 0.0,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "functions": [
+                        {
+                            "function": "dynamictrees:multiply_sticks_count"
+                        },
+                        {
+                            "function": "minecraft:explosion_decay"
+                        }
+                    ],
+                    "name": "minecraft:stick"
+                }
+            ],
+            "rolls": 1.0
+        }
+    ],
+    "random_sequence": "nekorodynamictrees:trees/branches/bwg_fir"
+}

@@ -1,0 +1,79 @@
+{
+  "render_type": "minecraft:cutout",
+  "credit": "Made with Blockbench",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "nekorodynamictrees:block/croptopia_kumquat",
+    "fruit": "nekorodynamictrees:block/croptopia_kumquat"
+  },
+  "elements": [
+    {
+      "from": [
+        6.5,
+        12,
+        6.5
+      ],
+      "to": [
+        9.5,
+        16,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            6,
+            4,
+            10
+          ],
+          "texture": "#fruit"
+        },
+        "east": {
+          "uv": [
+            1,
+            6,
+            4,
+            10
+          ],
+          "texture": "#fruit"
+        },
+        "south": {
+          "uv": [
+            1,
+            6,
+            4,
+            10
+          ],
+          "texture": "#fruit"
+        },
+        "west": {
+          "uv": [
+            1,
+            6,
+            4,
+            10
+          ],
+          "texture": "#fruit"
+        },
+        "up": {
+          "uv": [
+            1,
+            1,
+            4,
+            4
+          ],
+          "texture": "#fruit"
+        },
+        "down": {
+          "uv": [
+            1,
+            11,
+            4,
+            14
+          ],
+          "texture": "#fruit"
+        }
+      }
+    }
+  ]
+}

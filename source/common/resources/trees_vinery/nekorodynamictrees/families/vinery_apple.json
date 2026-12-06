@@ -1,0 +1,13 @@
+{
+  "common_leaves": "nekorodynamictrees:vinery_apple",
+  "common_species": "nekorodynamictrees:vinery_apple",
+  "primitive_log": "vinery:apple_log",
+  "primitive_stripped_log": "minecraft:stripped_oak_log",
+  "max_branch_radius": 8,
+  "texture_overrides": {
+    "branch": "vinery:block/apple_log_side",
+    "branch_top": "vinery:block/apple_log_top",
+    "stripped_branch": "minecraft:block/stripped_oak_log",
+    "stripped_branch_top": "minecraft:block/stripped_oak_log_top"
+  }
+}

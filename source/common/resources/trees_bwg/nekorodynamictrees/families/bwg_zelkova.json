@@ -1,0 +1,14 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_zelkova",
+  "common_species": "nekorodynamictrees:bwg_zelkova",
+  "primitive_log": "biomeswevegone:zelkova_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_zelkova_log",
+  "max_branch_radius": 8,
+  "conifer_variants": true,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/zelkova/log",
+    "branch_top": "biomeswevegone:block/zelkova/log_top",
+    "stripped_branch": "biomeswevegone:block/zelkova/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/zelkova/stripped_log_top"
+  }
+}

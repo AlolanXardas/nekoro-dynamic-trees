@@ -1,0 +1,87 @@
+{
+    "multipart": [
+        {   "when": { "age": 0, "is_offset": false },
+            "apply": [
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age0" },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age0", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age0", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age0", "y": 270 }
+            ]
+        },
+        {   "when": { "age": 1, "is_offset": false },
+            "apply": [
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age1" },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age1", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age1", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age1", "y": 270 }
+            ]
+        },
+        {   "when": { "age": 2, "is_offset": false },
+            "apply": [
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age2" },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age2", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age2", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age2", "y": 270 }
+            ]
+        },
+        {   "when": { "age": 3, "is_offset": false },
+            "apply": [
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age3_a" },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age3_a", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age3_a", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age3_a", "y": 270 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age3_b" },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age3_b", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age3_b", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age3_b", "y": 270 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age3_c" },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age3_c", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age3_c", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_age3_c", "y": 270 }
+            ]
+        },
+
+
+
+        {   "when": { "age": 0, "is_offset": true },
+            "apply": [
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age0" },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age0", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age0", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age0", "y": 270 }
+            ]
+        },
+        {   "when": { "age": 1, "is_offset": true },
+            "apply": [
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age1" },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age1", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age1", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age1", "y": 270 }
+            ]
+        },
+        {   "when": { "age": 2, "is_offset": true },
+            "apply": [
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age2" },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age2", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age2", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age2", "y": 270 }
+            ]
+        },
+        {   "when": { "age": 3, "is_offset": true },
+            "apply": [
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age3_a" },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age3_a", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age3_a", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age3_a", "y": 270 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age3_b" },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age3_b", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age3_b", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age3_b", "y": 270 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age3_c" },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age3_c", "y": 90 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age3_c", "y": 180 },
+                { "model": "nekorodynamictrees:block/fruit/saguaro_offset_age3_c", "y": 270 }
+            ]
+        }
+    ]
+}

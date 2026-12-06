@@ -1,0 +1,6 @@
+{
+  "parent": "dynamictrees:item/standard_seed",
+  "textures": {
+    "layer0": "nekorodynamictrees:item/black_poplar_seed"
+  }
+}

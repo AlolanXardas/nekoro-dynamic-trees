@@ -1,0 +1,188 @@
+{
+    "values": [
+        {
+            "id": "nekorodynamictrees:stripped_azalea_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_coconut_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_maple_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_walnut_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_aspen_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_baobab_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_blue_enchanted_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_cika_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_cypress_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_ebony_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_fir_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_giant_flower_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_green_enchanted_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_holly_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_ironwood_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_jacaranda_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_mahogany_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_maple_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_palm_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_palo_verde_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_pine_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_rainbow_eucalyptus_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_redwood_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_sakura_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_skyris_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_spirit_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_white_mangrove_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_willow_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_witch_hazel_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bwg_zelkova_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bop_dead_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bop_empyreal_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bop_fir_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bop_jacaranda_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bop_magic_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bop_mahogany_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bop_maple_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bop_palm_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bop_pine_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bop_redwood_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bop_umbran_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_bop_willow_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_vinery_apple_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_vinery_dark_cherry_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_cobblemon_apricorn_branch",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:stripped_cobblemon_saccharine_branch",
+            "required": false
+        }
+    ]
+}

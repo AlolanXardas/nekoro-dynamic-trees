@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "age=0": { "model": "nekorodynamictrees:block/fruit/croptopia_orange_age0" },
+        "age=1": { "model": "nekorodynamictrees:block/fruit/croptopia_orange_age1" },
+        "age=2": { "model": "nekorodynamictrees:block/fruit/croptopia_orange_age2" },
+        "age=3": { "model": "nekorodynamictrees:block/fruit/croptopia_orange_age3" }
+    }
+}

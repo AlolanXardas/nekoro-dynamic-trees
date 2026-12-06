@@ -1,0 +1,49 @@
+{
+  "type": "palm",
+  "family": "nekorodynamictrees:coconut",
+  "tapering": 0.3,
+  "signal_energy": 10.0,
+  "up_probability": 1,
+  "growth_rate": 0.4,
+  "leaves_properties": "nekorodynamictrees:coconut",
+  "generate_seed": true,
+  "generate_sapling": true,
+  "always_show_on_waila": true,
+  "preferred_climate": "tropical",
+  "climate_tolerance": 0.4,
+  "inherit_fruiting_offset_to_pods": true,
+  "perfect_biomes": {
+    "tags": [
+      "#minecraft:is_beach",
+      "#minecraft:is_overworld"
+    ]
+  },
+  "acceptable_soils": [
+    "dirt_like",
+    "sand_like"
+  ],
+  "primitive_saplings": [
+    {
+      "sapling_block": "ecologics:coconut_seedling"
+    },
+    {
+      "sapling_item": "ecologics:coconut",
+      "can_craft_seed_to_sapling": false
+    }
+  ],
+  "pods": [
+    "nekorodynamictrees:coconut"
+  ],
+  "features": [
+    {
+      "name": "nekorodynamictrees:palm_fruit",
+      "properties": {
+        "pod": "nekorodynamictrees:coconut",
+        "fruiting_radius": 5
+      }
+    }
+  ],
+  "lang_overrides": {
+    "seed": "Coconut"
+  }
+}

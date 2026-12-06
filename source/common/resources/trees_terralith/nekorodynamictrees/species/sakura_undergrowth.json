@@ -1,0 +1,11 @@
+{
+  "family": "dark_oak",
+  "up_probability": 0,
+  "lowest_branch_height": 0,
+  "signal_energy": 1.2,
+  "soil_longevity": 1,
+  "leaves_properties": "nekorodynamictrees:dark_oak_sakura_bush",
+  "seed": "nekorodynamictrees:sakura_seed",
+  "perfect_biomes": { "names_or": [".*sakura.*", ".*cherry.*"] },
+  "acceptable_soils": ["dirt_like"]
+}

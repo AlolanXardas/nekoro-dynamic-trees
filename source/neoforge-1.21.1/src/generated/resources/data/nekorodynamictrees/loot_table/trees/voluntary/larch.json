@@ -1,0 +1,32 @@
+{
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "terralith"
+        },
+        {
+            "type": "nekorodynamictrees:part",
+            "part": "terralith"
+        }
+    ],
+    "type": "minecraft:block",
+    "pools": [
+        {
+            "bonus_rolls": 0.0,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "conditions": [
+                        {
+                            "condition": "dynamictrees:voluntary_seed_drop_chance",
+                            "rarity": 1.0
+                        }
+                    ],
+                    "name": "nekorodynamictrees:larch_seed"
+                }
+            ],
+            "rolls": 1.0
+        }
+    ],
+    "random_sequence": "nekorodynamictrees:trees/voluntary/larch"
+}

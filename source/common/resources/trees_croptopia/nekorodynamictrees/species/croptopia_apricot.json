@@ -1,0 +1,49 @@
+{
+  "family": "oak",
+  "tapering": 0.3,
+  "signal_energy": 8.0,
+  "up_probability": 4,
+  "lowest_branch_height": 3,
+  "growth_rate": 0.8,
+  "leaves_properties": "oak",
+  "generate_seed": true,
+  "generate_sapling": true,
+  "inherit_fruiting_offset_to_fruits": true,
+  "perfect_biomes": {
+    "tags": [
+      "#is_forest",
+      "#is_overworld"
+    ]
+  },
+  "primitive_saplings": [
+    {
+      "sapling_block": "croptopia:apricot_sapling"
+    },
+    {
+      "sapling_item": "croptopia:apricot",
+      "can_craft_seed_to_sapling": false
+    }
+  ],
+  "fruits": [
+    "nekorodynamictrees:croptopia_apricot"
+  ],
+  "features": [
+    {
+      "name": "fruit",
+      "properties": {
+        "fruit": "nekorodynamictrees:croptopia_apricot",
+        "fruiting_radius": 5
+      }
+    }
+  ],
+  "preferred_climate": "temperate",
+  "climate_tolerance": 0.5,
+  "seasonal_offsets": {
+    "fruiting": {
+      "temperate": 0.5,
+      "tropical": 0.5,
+      "arid": 0.5,
+      "cold": 0.5
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "family": "dark_oak",
+  "tapering": 0.3,
+  "signal_energy": 12.0,
+  "lowest_branch_height": 5,
+  "growth_rate": 0.8,
+  "leaves_properties": "nekorodynamictrees:dark_oak_red_maple",
+  "generate_seed": true,
+  "generate_sapling": true,
+  "perfect_biomes": {
+    "name": ".*maple.*"
+  },
+  "world_gen_acceptable_soils": [
+    "snow_like"
+  ],
+  "features": [
+    {
+      "name": "rot_soil",
+      "properties": {
+        "rotten_soil": "podzol"
+      }
+    },
+    "mushroom_rot",
+    "bee_nest"
+  ],
+  "lang_overrides": {
+    "seed": "Maple Samara"
+  },
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

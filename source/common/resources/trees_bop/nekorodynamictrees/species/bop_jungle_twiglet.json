@@ -1,0 +1,10 @@
+{
+  "type": "nekorodynamictrees:bop_twiglet",
+  "family": "jungle",
+  "leaves_properties": "nekorodynamictrees:bop_jungle_twiglet",
+  "perfect_biomes": {
+    "name": "biomesoplenty:tropics"
+  },
+  "preferred_climate": "tropical",
+  "climate_tolerance": 0.5
+}

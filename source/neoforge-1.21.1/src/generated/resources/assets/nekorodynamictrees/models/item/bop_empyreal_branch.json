@@ -1,0 +1,7 @@
+{
+  "parent": "dynamictrees:item/branch",
+  "textures": {
+    "bark": "biomesoplenty:block/empyreal_log",
+    "rings": "biomesoplenty:block/empyreal_log_top"
+  }
+}

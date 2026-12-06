@@ -1,0 +1,7 @@
+{
+  "loader": "dynamictrees:branch",
+  "textures": {
+    "bark": "biomesoplenty:block/null_block",
+    "rings": "biomesoplenty:block/null_block"
+  }
+}

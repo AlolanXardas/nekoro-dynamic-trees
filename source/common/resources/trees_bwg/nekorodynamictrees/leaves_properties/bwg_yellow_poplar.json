@@ -1,0 +1,6 @@
+{
+  "primitive_leaves": "biomeswevegone:yellow_birch_leaves",
+  "cell_kit": "nekorodynamictrees:bwg_poplar",
+  "smother": 9,
+  "light_requirement": 13
+}

@@ -1,0 +1,34 @@
+{
+  "family": "oak",
+  "tapering": 0.25,
+  "signal_energy": 25.0,
+  "up_probability": 3,
+  "lowest_branch_height": 4,
+  "growth_rate": 1.1,
+  "soil_longevity": 18,
+  "growth_logic_kit": {
+    "name": "conifer",
+    "properties": {
+      "energy_divisor": 6
+    }
+  },
+  "leaves_properties": "nekorodynamictrees:oak_yellow_conifer",
+  "generate_seed": true,
+  "generate_sapling": true,
+  "mega_species": "nekorodynamictrees:mega_larch",
+  "perfect_biomes": {
+    "type": "coniferous"
+  },
+  "acceptable_soils": [
+    "dirt_like"
+  ],
+  "features": [
+    "conifer_topper",
+    "mushroom_rot"
+  ],
+  "lang_overrides": {
+    "seed": "Larch Cone"
+  },
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

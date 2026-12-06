@@ -1,0 +1,15 @@
+{
+  "common_leaves": "nekorodynamictrees:bwg_cypress",
+  "common_species": "nekorodynamictrees:bwg_cypress",
+  "primitive_log": "biomeswevegone:cypress_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_cypress_log",
+  "max_branch_radius": 24,
+  "max_signal_depth": 64,
+  "generate_surface_root": true,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/cypress/log",
+    "branch_top": "biomeswevegone:block/cypress/log_top",
+    "stripped_branch": "biomeswevegone:block/cypress/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/cypress/stripped_log_top"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "nekorodynamictrees:bwg_imbued_log",
+  "common_leaves": "nekorodynamictrees:bwg_blue_enchanted",
+  "common_species": "nekorodynamictrees:bwg_blue_enchanted",
+  "primitive_log": "biomeswevegone:blue_enchanted_log",
+  "primitive_stripped_log": "biomeswevegone:stripped_blue_enchanted_log",
+  "primitive_imbued_log": "biomeswevegone:imbued_blue_enchanted_wood",
+  "max_branch_radius": 24,
+  "conifer_variants": true,
+  "texture_overrides": {
+    "branch": "biomeswevegone:block/blue_enchanted/log",
+    "branch_top": "biomeswevegone:block/blue_enchanted/log_top",
+    "stripped_branch": "biomeswevegone:block/blue_enchanted/stripped_log",
+    "stripped_branch_top": "biomeswevegone:block/blue_enchanted/stripped_log_top",
+    "imbued_branch": "biomeswevegone:block/blue_enchanted/imbued_wood",
+    "imbued_branch_top": "biomeswevegone:block/blue_enchanted/log_top"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "nekorodynamictrees:bop_twiglet",
+  "family": "spruce",
+  "leaves_properties": "nekorodynamictrees:bop_spruce_twiglet",
+  "perfect_biomes": {
+    "type": "biomesoplenty:tundra.*"
+  },
+  "preferred_climate": "cold",
+  "climate_tolerance": 0.5
+}

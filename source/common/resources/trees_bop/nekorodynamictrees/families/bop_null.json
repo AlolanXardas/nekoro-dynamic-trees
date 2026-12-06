@@ -1,0 +1,11 @@
+{
+  "common_leaves": "nekorodynamictrees:bop_null",
+  "common_species": "nekorodynamictrees:bop_null",
+  "primitive_log": "biomesoplenty:null_block",
+  "generate_stripped_branch": false,
+  "max_branch_radius": 8,
+  "texture_overrides": {
+    "branch": "biomesoplenty:block/null_block",
+    "branch_top": "biomesoplenty:block/null_block"
+  }
+}

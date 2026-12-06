@@ -1,0 +1,1326 @@
+[
+  {
+    "_comment": "update vanilla swamp",
+    "select": { "name": "minecraft:swamp" },
+    "apply": {
+      "species" : {
+        "method" : "replace",
+        "random" : {
+          "swamp_oak" : 1,
+          "nekorodynamictrees:large_swamp_oak" : 2,
+          "nekorodynamictrees:scruffy_oak" : 1,
+          "nekorodynamictrees:sparse_swamp_oak" : 2,
+          "nekorodynamictrees:dead_oak" : 1
+        }
+      },
+      "density": 0.4,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "update vanilla dark oak forest",
+    "select": { "name": "minecraft:dark_forest" },
+    "apply": {
+      "species" : {
+        "method" : "replace",
+        "random" : {
+          "nekorodynamictrees:twilight_oak" : 1,
+          "nekorodynamictrees:twilight_birch" : 1,
+          "nekorodynamictrees:tall_dark_oak" : 6
+        }
+      },
+      "density" : [ 0.9 ],
+      "multipass" : true
+    }
+  },
+  {
+    "select": { "name": "minecraft:dark_forest" },
+    "apply": {
+      "species" : {
+        "method" : "splice_before",
+        "random" : {
+          "..." : 32,
+          "nekorodynamictrees:red_mushroom" : 1,
+          "nekorodynamictrees:mega_red_mushroom" : 1,
+          "nekorodynamictrees:brown_mushroom" : 1,
+          "nekorodynamictrees:mega_brown_mushroom" : 1
+        }
+      }
+    }
+  },
+  {
+    "_comment": "update vanilla jungle",
+    "select": { "name": "minecraft:jungle" },
+    "apply": {
+      "species" : {
+        "method" : "splice_before",
+        "random" : {
+          "..." : 2,
+          "windswept_jungle" : 1
+        }
+      }
+    }
+  },
+  {
+    "_comment": "update vanilla taiga",
+    "select": { "name": "minecraft:taiga" },
+    "apply": {
+      "species" : {
+        "method" : "splice_before",
+        "random" : {
+          "..." : 1,
+          "big_spruce" : 1
+        }
+      }
+    }
+  },
+  {
+    "_comment": "update vanilla grove",
+    "select": { "name": "minecraft:grove" },
+    "apply": {
+      "species" : {
+        "method" : "splice_before",
+        "random" : {
+          "..." : 2,
+          "northern_spruce" : 1,
+          "black_poplar" : 1
+        }
+      }
+    }
+  },
+  {
+    "_comment": "minecraft:plain_vegetation",
+    "select": { "name": "terralith:cave/desert_caves" },
+    "apply": {
+      "species" : "oak",
+      "density": 0.05,
+      "chance": 0.1
+    }
+  },
+  {
+    "_comment": "",
+    "select": { "name": "terralith:cave/fungal_caves" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:red_mushroom" : 1,
+          "nekorodynamictrees:mega_red_mushroom" : 1,
+          "nekorodynamictrees:brown_mushroom" : 1,
+          "nekorodynamictrees:mega_brown_mushroom" : 1
+        }
+      },
+      "density": 1,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "",
+    "select": { "name": "terralith:cave/underground_jungle" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:azalea_bush" : 1,
+          "cherry" : 2,
+          "nekorodynamictrees:lush_mangrove" : 4
+        }
+      },
+      "density": 2.5,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "",
+    "select": { "name": "terralith:cave/underground_jungle" },
+    "apply": {
+      "species" : {
+        "method" : "splice_before",
+        "random" : {
+          "..." : 16,
+          "nekorodynamictrees:red_mushroom" : 1,
+          "nekorodynamictrees:brown_mushroom" : 1
+        }
+      },
+      "density": 1,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:grove/alpine/trees_tiny",
+    "select": { "name": "terralith:alpine_grove" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "spruce" : 1,
+          "nekorodynamictrees:black_poplar" : 1,
+          "nekorodynamictrees:dwarf_spruce" : 1
+        }
+      },
+      "density": 0.25,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:highlands/alpine/bushes",
+    "select": { "name": "terralith:alpine_highlands" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:dwarf_pine" : 1,
+          "nekorodynamictrees:dwarf_spruce" : 1,
+          "nekorodynamictrees:oak_twiglet" : 2,
+          "oak_undergrowth" : 2
+        }
+      },
+      "density": 0.5,
+      "chance": 0.75
+    }
+  },
+  {
+    "_comment": "terralith:jungle/violet/trees",
+    "select": { "name": "terralith:amethyst_canyon" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "jungle_undergrowth" : 2,
+          "nekorodynamictrees:lush_tall_acacia" : 2,
+          "nekorodynamictrees:lush_mahogany" : 1,
+          "nekorodynamictrees:amethyst_mahogany" : 1,
+          "nekorodynamictrees:amethyst" : 1,
+          "nekorodynamictrees:lush_acacia" : 3
+        }
+      },
+      "density": 2.5,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:jungle/violet/trees",
+    "select": { "name": "terralith:amethyst_rainforest" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "jungle_undergrowth" : 2,
+          "nekorodynamictrees:lush_tall_acacia" : 2,
+          "nekorodynamictrees:lush_mahogany" : 1,
+          "nekorodynamictrees:amethyst_mahogany" : 1,
+          "nekorodynamictrees:amethyst" : 1,
+          "nekorodynamictrees:windswept_acacia" : 1,
+          "nekorodynamictrees:lush_acacia" : 3
+        }
+      },
+      "density": 2.5,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:highlands/arid/bushes",
+    "select": { "name": "terralith:arid_highlands" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:small_acacia" : 1,
+          "nekorodynamictrees:acacia_bush" : 4,
+          "nekorodynamictrees:acacia_twiglet" : 4
+        }
+      },
+      "density": 0.2,
+      "chance": 1
+    }
+  },
+  {
+    "_comment1": "terralith:shrubland/hot/small_trees",
+    "_comment2": "terralith:shrubland/hot/tiny_trees",
+    "_comment3": "terralith:shrubland/hot/cone_trees",
+    "_comment4": "terralith:savanna/baobabs",
+    "select": { "name": "terralith:ashen_savanna" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:small_acacia" : 1,
+          "nekorodynamictrees:acacia_bush" : 5,
+          "nekorodynamictrees:acacia_twiglet" : 2
+        }
+      },
+      "density": 0.5,
+      "chance": 0.5
+    }
+  },
+  {
+    "_comment": "terralith:taiga/birch/trees_small",
+    "select": { "name": "terralith:birch_taiga" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:scruffy_pine" : 1,
+          "nekorodynamictrees:scruffy_birch_pine" : 5,
+          "nekorodynamictrees:twilight_pine" : 2,
+          "nekorodynamictrees:birch_pine" : 2,
+          "nekorodynamictrees:taiga_birch" : 1
+        }
+      },
+      "density": 0.8,
+      "chance": 1,
+      "forestness" : 1
+    }
+  },
+  {
+    "_comment": "minecraft:trees_meadow",
+    "select": { "name": "terralith:blooming_plateau" },
+    "apply": {
+      "species": {
+        "random": {
+          "oak": 1,
+          "tall_birch": 1
+        }
+      },
+      "density": 0.1,
+      "chance": 0.01
+    }
+  },
+  {
+    "_comment1": "terralith:forest/flower/cloud_trees",
+    "_comment2": "terralith:forest/flower/tiny/trees_tiny",
+    "_comment3": "terralith:forest/flower/small/trees_small",
+    "_comment4": "terralith:forest/flower/mid/trees_mid",
+    "_comment5": "terralith:forest/flower/tall/trees_tall",
+    "select": { "name": "terralith:blooming_valley" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:lush_tree" : 2,
+          "birch" : 1
+        }
+      },
+      "density": 1,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:brushland/bushes",
+    "select": { "name": "terralith:brushland" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "oak" : 1,
+          "nekorodynamictrees:acacia_bush" : 1,
+          "nekorodynamictrees:acacia_twiglet" : 4,
+          "nekorodynamictrees:oak_twiglet" : 8,
+          "oak_undergrowth" : 6
+        }
+      },
+      "density": [ 1.3 ],
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "minecraft:trees_giant_spruce",
+    "select": { "name": "terralith:bryce_canyon" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "spruce" : 2,
+          "mega_spruce" : 1
+        }
+      },
+      "density": 1,
+      "chance": 0.75
+    }
+  },
+  {
+    "_comment": "minecraft:patch_cactus_decorated",
+    "select": { "name": "terralith:bryce_canyon" },
+    "apply": {
+      "species" : {
+        "method" : "splice_before",
+        "random" : {
+          "..." : 2,
+          "nekorodynamictrees:saguaro_cactus" : 1
+        }
+      },
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:flower/white/trees",
+    "select": { "name": "terralith:cloud_forest" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:windswept_birch" : 1,
+          "nekorodynamictrees:windswept_spruce" : 1,
+          "nekorodynamictrees:canopy_spruce" : 5
+        }
+      },
+      "density": 1.4,
+      "chance": 1,
+      "forestness" : 1
+    }
+  },
+  {
+    "_comment1": "terralith:shrubland/cold/bushes",
+    "_comment2": "terralith:shrubland/cold/small_trees",
+    "_comment3": "terralith:shrubland/cold/tiny_trees",
+    "_comment4": "terralith:shrubland/cold/cone_trees",
+    "_comment5": "minecraft:plain_vegetation",
+    "select": { "name": "terralith:cold_shrubland" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:creeping_juniper" : 2,
+          "nekorodynamictrees:spruce_twiglet" : 2,
+          "nekorodynamictrees:black_poplar" : 1,
+          "nekorodynamictrees:sparse_spruce" : 1
+        }
+      },
+      "density": 0.3,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "minecraft:patch_cactus_desert",
+    "select": { "name": "terralith:desert_canyon" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:pillar_cactus" : 6,
+          "nekorodynamictrees:pipe_cactus" : 1
+        }
+      },
+      "density": { "math": { "add": [ { "mul": [ "noise", 0.6 ] },  0.4 ] } },
+      "chance": 0.1
+    }
+  },
+  {
+    "_comment1": "terralith:canyon/sandstone/scattered_palms",
+    "_comment2": "terralith:canyon/sandstone/lake_palms",
+    "_comment3": "minecraft:patch_cactus_desert",
+    "select": { "name": "terralith:desert_oasis" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:oasis" : 2,
+          "nekorodynamictrees:mega_oasis" : 1
+        }
+      },
+      "density": 0.5,
+      "chance": 1
+    }
+  },
+  {
+    "_comment1": "terralith:canyon/sandstone/scattered_palms",
+    "_comment2": "terralith:canyon/sandstone/lake_palms",
+    "_comment3": "minecraft:patch_cactus_desert",
+    "select": { "name": "terralith:desert_oasis" },
+    "apply": {
+      "species" : {
+        "method" : "splice_before",
+        "random" : {
+          "..." : 12,
+          "nekorodynamictrees:pillar_cactus" : 6,
+          "nekorodynamictrees:pipe_cactus" : 1
+        }
+      },
+      "chance": 0.3
+    }
+  },
+  {
+    "_comment1": "terralith:canyon/sandstone/scattered_palms",
+    "_comment2": "terralith:canyon/sandstone/lake_palms",
+    "_comment3": "minecraft:patch_cactus_desert",
+    "select": { "name": "terralith:desert_spires" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:oasis" : 2,
+          "nekorodynamictrees:mega_oasis" : 1
+        }
+      },
+      "density": 0.5,
+      "chance": 1
+    }
+  },
+  {
+    "_comment1": "terralith:canyon/sandstone/scattered_palms",
+    "_comment2": "terralith:canyon/sandstone/lake_palms",
+    "_comment3": "minecraft:patch_cactus_desert",
+    "select": { "name": "terralith:desert_spires" },
+    "apply": {
+      "species" : {
+        "method" : "splice_before",
+        "random" : {
+          "..." : 12,
+          "nekorodynamictrees:pillar_cactus" : 6,
+          "nekorodynamictrees:pipe_cactus" : 1
+        }
+      }
+    }
+  },
+  {
+    "_comment1": "terralith:highlands/forest/trees_maple",
+    "_comment2": "terralith:highlands/forest/tall/trees_tall",
+    "_comment3": "terralith:highlands/forest/mid/trees_mid",
+    "_comment4": "terralith:highlands/forest/small/trees_small",
+    "_comment5": "terralith:highlands/forest/tiny/trees_tiny",
+    "_comment6": "terralith:highlands/trees",
+    "select": { "name": "terralith:forested_highlands" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:red_pine" : 1,
+          "nekorodynamictrees:black_poplar" : 1,
+          "nekorodynamictrees:tall_spruce" : 1,
+          "nekorodynamictrees:big_spruce" : 1,
+          "spruce" : 1
+        }
+      },
+      "density": 0.5,
+      "chance": 1,
+      "forestness" : 1
+    }
+  },
+  {
+    "_comment1": "terralith:savanna/shattered/trees_tall",
+    "_comment2": "terralith:savanna/shattered/med/trees_med",
+    "_comment3": "terralith:savanna/shattered/small/trees_small",
+    "_comment4": "terralith:savanna/shattered/tiny/trees_tiny",
+    "_comment5": "minecraft:trees_savanna",
+    "select": { "name": "terralith:fractured_savanna" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "acacia" : 1,
+          "nekorodynamictrees:small" : 1,
+          "nekorodynamictrees:sparse_acacia" : 1,
+          "nekorodynamictrees:tall_acacia" : 1,
+          "nekorodynamictrees:sparce_oak" : 1
+        }
+      },
+      "density": 0.2,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "minecraft:trees_snowy",
+    "select": { "name": "terralith:frozen_cliffs" },
+    "apply": {
+      "species" : "spruce",
+      "density": 0.1,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:cliffs/white/trees_small",
+    "select": { "name": "terralith:granite_cliffs" },
+    "apply": {
+      "species" : "nekorodynamictrees:poplar",
+      "density": 0.2,
+      "chance": 1
+    }
+  },
+  {
+    "_comment1": "terralith:mountains/misty/trees_mid",
+    "_comment2": "terralith:mountains/misty/trees_base",
+    "_comment3": "terralith:mountains/misty/trees_top",
+    "_comment4": "terralith:mountains/misty/trees_birch",
+    "_comment5": "terralith:shrubland/small_trees",
+    "_comment6": "terralith:shrubland/tiny_trees",
+    "_comment7": "terralith:shrubland/cone_trees",
+    "_comment8": "minecraft:trees_mountain",
+    "select": { "name": "terralith:haze_mountain" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "spruce" : 1,
+          "nekorodynamictrees:sparse_oak" : 1,
+          "nekorodynamictrees:scruffy_oak" : 1,
+          "nekorodynamictrees:ponderosa_pine" : 6,
+          "nekorodynamictrees:scruffy_birch_pine" : 2
+        }
+      },
+      "density": 1.5,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:highlands/trees",
+    "select": { "name": "terralith:highlands" },
+    "apply": {
+      "species" : "spruce",
+      "density": 0.1,
+      "chance": 1
+    }
+  },
+  {
+    "_comment1": "terralith:shrubland/hot/bushes",
+    "_comment2": "terralith:shrubland/hot/small_trees",
+    "_comment3": "terralith:shrubland/hot/tiny_trees",
+    "_comment4": "terralith:shrubland/hot/cone_trees",
+    "_comment5": "minecraft:plain_vegetation",
+    "select": { "name": "terralith:hot_shrubland" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:small_acacia" : 1,
+          "nekorodynamictrees:sparse_acacia" : 1,
+          "nekorodynamictrees:acacia_bush" : 5,
+          "nekorodynamictrees:acacia_twiglet" : 2
+        }
+      },
+      "density": 0.5,
+      "chance": 0.5
+    }
+  },
+  {
+    "_comment1": "terralith:swamp/ice/small/trees_small",
+    "_comment2": "terralith:swamp/ice/tiny/trees_tiny",
+    "select": { "name": "terralith:ice_marsh" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:scruffy_swamp_mangrove" : 1,
+          "nekorodynamictrees:sparse_swamp_mangrove" : 4,
+          "nekorodynamictrees:dead_mangrove" : 1
+        }
+      },
+      "density": 0.3,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "minecraft:trees_jungle",
+    "select": { "name": "terralith:jungle_mountains" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "jungle_undergrowth" : 1,
+          "mega_jungle" : 4,
+          "oak" : 2,
+          "jungle" : 2,
+          "nekorodynamictrees:windswept_jungle" : 4,
+          "cocoa" : 1
+        }
+      },
+      "density": 2,
+      "chance": 1,
+      "forestness": 1
+    }
+  },
+  {
+    "_comment": "terralith:flower/lavender/trees",
+    "select": { "name": "terralith:lavender_forest" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:jacaranda" : 20,
+          "birch" : 10,
+          "nekorodynamictrees:canopy_acacia" : 1
+        }
+      },
+      "density": 1.5,
+      "chance": 1,
+      "forestness" : 1
+    }
+  },
+  {
+    "_comment": "terralith:flower/lavender/trees",
+    "select": { "name": "terralith:lavender_valley" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:jacaranda" : 20,
+          "birch" : 10,
+          "nekorodynamictrees:canopy_acacia" : 1
+        }
+      },
+      "density": 1.5,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:desert/lush/cacti",
+    "_comment": "minecraft:patch_cactus_desert",
+    "select": { "name": "terralith:lush_desert" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:pillar_cactus" : 6,
+          "nekorodynamictrees:pipe_cactus" : 1
+        }
+      },
+      "density": { "math": { "add": [ { "mul": [ "noise", 0.6 ] },  0.4 ] } },
+      "chance": 0.1
+    }
+  },
+  {
+    "_comment1": "terralith:shield/trees",
+    "_comment2": "terralith:shield/trees_birch",
+    "_comment3": "terralith:shield/trees_lark",
+    "select": { "name": "terralith:lush_valley" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:big_spruce" : 4,
+          "nekorodynamictrees:birch_pine" : 2,
+          "nekorodynamictrees:larch" : 1
+        }
+      },
+      "density": 0.5,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:enchanted/trees",
+    "select": { "name": "terralith:mirage_isles" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:ancient" : 4,
+          "nekorodynamictrees:mega_ancient" : 1,
+          "nekorodynamictrees:mirage" : 2
+        }
+      },
+      "density": 0.8,
+      "chance": 1.0,
+      "forestness" : 1
+    }
+  },
+  {
+    "_comment1": "terralith:enchanted/shrooms",
+    "_comment2": "terralith:enchanted/shrooms_brown",
+    "select": { "name": "terralith:mirage_isles" },
+    "apply": {
+      "species" : {
+        "method" : "splice_before",
+        "random" : {
+          "..." : 12,
+          "nekorodynamictrees:mega_red_mushroom" : 1,
+          "nekorodynamictrees:mega_brown_mushroom" : 1
+        }
+      }
+    }
+  },
+  {
+    "_comment": "terralith:flower/blue/trees",
+    "select": { "name": "terralith:moonlight_grove" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:moonlight_pine" : 3,
+          "nekorodynamictrees:moonlight_spruce" : 1
+        }
+      },
+      "density": 0.8,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:flower/blue/trees",
+    "select": { "name": "terralith:moonlight_valley" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:moonlight_pine" : 3,
+          "nekorodynamictrees:moonlight_spruce" : 1
+        }
+      },
+      "density": 0.8,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:highlands/steppe/bush",
+    "select": { "name": "terralith:mountain_steppe" },
+    "apply": {
+      "species" : "oak_undergrowth",
+      "density": 0.3,
+      "chance": 0.3
+    }
+  },
+  {
+    "_comment": "terralith:swamp/orchid/small/trees_small",
+    "select": { "name": "terralith:orchid_swamp" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:swamp_birch" : 4,
+          "nekorodynamictrees:sparse_swamp_birch" : 1
+        }
+      },
+      "density": 0.5,
+      "chance": 0.4
+    }
+  },
+  {
+    "_comment1": "terralith:canyon/sandstone/scattered_palms",
+    "_comment2": "terralith:canyon/sandstone/lake_palms",
+    "_comment3": "minecraft:patch_cactus_desert",
+    "select": { "name": "terralith:red_oasis" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:oasis" : 2,
+          "nekorodynamictrees:mega_oasis" : 1
+        }
+      },
+      "density": 0.5,
+      "chance": 1
+    }
+  },
+  {
+    "_comment1": "terralith:canyon/sandstone/scattered_palms",
+    "_comment2": "terralith:canyon/sandstone/lake_palms",
+    "_comment3": "minecraft:patch_cactus_desert",
+    "select": { "name": "terralith:red_oasis" },
+    "apply": {
+      "species" : {
+        "method" : "splice_before",
+        "random" : {
+          "..." : 2,
+          "nekorodynamictrees:saguaro_cactus" : 1
+        }
+      }
+    }
+  },
+  {
+    "_comment": "minecraft:trees_jungle",
+    "select": { "name": "terralith:rocky_jungle" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "jungle_undergrowth" : 1,
+          "mega_jungle" : 4,
+          "oak" : 2,
+          "jungle" : 2,
+          "nekorodynamictrees:windswept_jungle" : 4,
+          "cocoa" : 1
+        }
+      },
+      "density": 2,
+      "chance": 1,
+      "forestness": 1
+    }
+  },
+  {
+    "_comment1": "terralith:shrubland/cold/bushes",
+    "_comment2": "terralith:shrubland/cold/small_trees",
+    "_comment3": "terralith:shrubland/cold/tiny_trees",
+    "_comment4": "terralith:shrubland/cold/cone_trees",
+    "_comment5": "minecraft:plain_vegetation",
+    "select": { "name": "terralith:rocky_shrubland" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:creeping_juniper" : 2,
+          "nekorodynamictrees:spruce_twiglet" : 2,
+          "nekorodynamictrees:black_poplar" : 1,
+          "nekorodynamictrees:dwarf_spruce" : 1
+        }
+      },
+      "density": 0.3,
+      "chance": 1
+    }
+  },
+  {
+    "_comment1": "terralith:cherry/birch",
+    "_comment2": "terralith:cherry/birch_sparse",
+    "_comment3": "terralith:cherry/cherry_trees",
+    "_comment4": "terralith:cherry/cherry_trees_light",
+    "select": { "name": "terralith:sakura_.*" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:twilight_birch" : 1,
+          "nekorodynamictrees:sakura" : 2,
+          "cherry" : 2,
+          "nekorodynamictrees:cherry_bush" : 1
+        }
+      },
+      "density": 0.3,
+      "chance": 1
+    }
+  },
+  {
+    "_comment1": "terralith:canyon/sandstone/scattered_palms",
+    "_comment2": "terralith:canyon/sandstone/lake_palms",
+    "_comment3": "minecraft:patch_cactus_desert",
+    "select": { "name": "terralith:sandstone_valley" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:oasis" : 2,
+          "nekorodynamictrees:mega_oasis" : 1
+        }
+      },
+      "density": 0.5,
+      "chance": 1
+    }
+  },
+  {
+    "_comment1": "terralith:canyon/sandstone/scattered_palms",
+    "_comment2": "terralith:canyon/sandstone/lake_palms",
+    "_comment3": "minecraft:patch_cactus_desert",
+    "select": { "name": "terralith:sandstone_valley" },
+    "apply": {
+      "species" : {
+        "method" : "splice_before",
+        "random" : {
+          "..." : 12,
+          "nekorodynamictrees:pillar_cactus" : 6,
+          "nekorodynamictrees:pipe_cactus" : 1
+        }
+      }
+    }
+  },
+  {
+    "_comment": "minecraft:trees_savanna",
+    "select": { "name": "terralith:savanna_badlands" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "acacia" : 4,
+          "oak" : 1
+        }
+      },
+      "density": 0.1,
+      "chance": 1
+    }
+  },
+  {
+    "_comment1": "terralith:savanna/baobabs",
+    "_comment2": "minecraft:trees_savanna",
+    "select": { "name": "terralith:savanna_slopes" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "acacia" : 4,
+          "oak" : 1
+        }
+      },
+      "density": 0.1,
+      "chance": 1
+    }
+  },
+  {
+    "_comment1": "terralith:shield/trees",
+    "_comment2": "terralith:shield/trees_birch",
+    "_comment3": "terralith:shield/trees_lark",
+    "select": { "name": "terralith:shield" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:big_spruce" : 4,
+          "nekorodynamictrees:birch_pine" : 2,
+          "nekorodynamictrees:larch" : 1
+        }
+      },
+      "density": 0.5,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:highlands/steppe/bush",
+    "select": { "name": "terralith:shield_clearing" },
+    "apply": {
+      "species" : "oak_undergrowth",
+      "density": 0.3,
+      "chance": 0.3
+    }
+  },
+  {
+    "_comment1": "terralith:shrubland/bushes",
+    "_comment2": "terralith:shrubland/small_trees",
+    "_comment3": "terralith:shrubland/tiny_trees",
+    "_comment4": "terralith:shrubland/cone_trees",
+    "_comment5": "minecraft:plain_vegetation",
+    "select": { "name": "terralith:shrubland" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "oak_undergrowth" : 1,
+          "nekorodynamictrees:oak_twiglet" : 1,
+          "nekorodynamictrees:sparse_oak" : 1
+        }
+      },
+      "density": 0.3,
+      "chance": 1
+    }
+  },
+  {
+    "_comment1": "terralith:taiga/siberian/trees_new",
+    "_comment2": "terralith:taiga/siberian/trees_new_orange",
+    "select": { "name": "terralith:siberian_.*" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "spruce" : 1,
+          "nekorodynamictrees:orange_pine" : 2,
+          "nekorodynamictrees:tall_spruce" : 2
+        }
+      },
+      "density": 0.4,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:skylands/trees",
+    "select": { "name": "terralith:skylands_autumn" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:mega_orange_pine" : 1,
+          "nekorodynamictrees:birch_pine" : 1,
+          "nekorodynamictrees:larch" : 1,
+          "nekorodynamictrees:ponderosa_pine" : 1
+        }
+      },
+      "density": 0.2,
+      "chance": 0.8,
+      "heightmap": "ocean_floor"
+    }
+  },
+  {
+    "_comment1": "terralith:cherry/birch_sparse",
+    "_comment2": "terralith:skylands/spring/trees",
+    "select": { "name": "terralith:skylands_spring" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:twilight_birch" : 1,
+          "nekorodynamictrees:sakura" : 2,
+          "cherry" : 2,
+          "nekorodynamictrees:cherry_bush" : 1
+        }
+      },
+      "density": 0.3,
+      "chance": 1,
+      "heightmap": "ocean_floor"
+    }
+  },
+  {
+    "_comment1": "terralith:skylands/summer/trees",
+    "_comment2": "terralith:skylands/summer/cactus",
+    "select": { "name": "terralith:skylands_summer" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "jungle_undergrowth" : 3,
+          "nekorodynamictrees:lush_tall_acacia" : 1,
+          "nekorodynamictrees:lush_acacia" : 1,
+          "nekorodynamictrees:ebony" : 1,
+          "nekorodynamictrees:kapok" : 1,
+          "nekorodynamictrees:windswept_acacia" : 2,
+          "nekorodynamictrees:sparse_jungle" : 3
+        }
+      },
+      "density": 1.5,
+      "chance": 1,
+      "heightmap": "ocean_floor"
+    }
+  },
+  {
+    "_comment1": "terralith:skylands/summer/trees",
+    "_comment2": "terralith:skylands/summer/cactus",
+    "select": { "name": "terralith:skylands_summer" },
+    "apply": {
+      "species" : {
+        "method" : "splice_before",
+        "random" : {
+          "..." : 12,
+          "nekorodynamictrees:pillar_cactus" : 6,
+          "nekorodynamictrees:pipe_cactus" : 1
+        }
+      }
+    }
+  },
+  {
+    "_comment": "terralith:skylands/winter/trees",
+    "select": { "name": "terralith:skylands_winter" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:tall_spruce" : 1,
+          "mega_spruce" : 2,
+          "nekorodynamictrees:mega_blue_pine" : 2,
+          "nekorodynamictrees:blue_pine" : 4
+        }
+      },
+      "density": 0.4,
+      "chance": 1,
+      "heightmap": "ocean_floor"
+    }
+  },
+  {
+    "_comment": "minecraft:patch_cactus_decorated",
+    "select": { "name": "terralith:snowy_badlands" },
+    "apply": {
+      "species": "nekorodynamictrees:saguaro_cactus",
+      "density": { "math": { "add": [ { "mul": [ "noise", 0.6 ] }, 0.4 ] } },
+      "chance": 0.3
+    }
+  },
+  {
+    "select": { "name": "terralith:snowy_cherry_grove" },
+    "apply": {
+      "species": {
+        "random": {
+          "cherry": 2,
+          "nekorodynamictrees:azalea_bush": 1
+        }
+      },
+      "density": [ 0.45 ],
+      "chance": 1.0
+    }
+  },
+  {
+    "only_if_loaded": "dtbop",
+    "select": { "name": "terralith:snowy_cherry_grove" },
+    "apply": {
+      "species": {
+        "random": {
+          "dtbop:snowblossom": 1,
+          "cherry": 3,
+          "nekorodynamictrees:azalea_bush": 2
+        }
+      }
+    }
+  },
+  {
+    "_comment1": "terralith:highlands/forest/trees_maple_cold",
+    "_comment2": "terralith:highlands/forest/tall/trees_tall",
+    "_comment3": "terralith:highlands/forest/mid/trees_mid",
+    "_comment4": "terralith:highlands/forest/small/trees_small",
+    "_comment5": "terralith:highlands/forest/tiny/trees_tiny",
+    "_comment6": "terralith:highlands/trees",
+    "select": { "name": "terralith:snowy_maple_forest" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:maple" : 1,
+          "nekorodynamictrees:black_poplar" : 1,
+          "nekorodynamictrees:tall_spruce" : 1,
+          "spruce" : 1
+        }
+      },
+      "density": 0.5,
+      "chance": 1,
+      "forestness" : 1
+    }
+  },
+  {
+    "_comment1": "terralith:shield/trees",
+    "_comment2": "terralith:shield/trees_birch",
+    "_comment3": "terralith:shield/trees_lark",
+    "select": { "name": "terralith:snowy_shield" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:big_spruce" : 4,
+          "nekorodynamictrees:birch_pine" : 2,
+          "nekorodynamictrees:larch" : 1
+        }
+      },
+      "density": 0.5,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:highlands/steppe/bush",
+    "select": { "name": "terralith:steppe" },
+    "apply": {
+      "species" : "oak_undergrowth",
+      "density": 0.3,
+      "chance": 0.3
+    }
+  },
+  {
+    "_comment": "terralith:shrubland/bushes",
+    "_comment": "terralith:spires/oak_tree",
+    "_comment": "terralith:spires/azalea_rare",
+    "select": { "name": "terralith:stony_spires" },
+    "apply": {
+      "random" : {
+        "nekorodynamictrees:ponderosa_pine": 2,
+        "oak_undergrowth": 1
+      }
+    },
+    "density": 0.3,
+    "chance": 0.3
+  },
+  {
+    "_comment1": "terralith:highlands/temperate/trees_orange",
+    "_comment2": "terralith:highlands/temperate/dark_oak",
+    "_comment3": "terralith:highlands/temperate/cloud_trees",
+    "_comment4": "terralith:highlands/temperate/trees_neg",
+    "_comment5": "terralith:highlands/temperate/trees_pos",
+    "select": { "name": "terralith:temperate_highlands" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "birch" : 6,
+          "nekorodynamictrees:twilight_birch" :2,
+          "nekorodynamictrees:birch_pine" : 2,
+          "oak" : 1,
+          "nekorodynamictrees:red_shrub" : 1
+        }
+      },
+      "density": 0.3,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "terralith:coastal/trees_hawaii",
+    "select": { "name": "terralith:tropical_jungle" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "jungle_undergrowth" : 4,
+          "jungle" : 3,
+          "nekorodynamictrees:sparse_jungle" : 1,
+          "nekorodynamictrees:windswept_acacia" : 1,
+          "nekorodynamictrees:tall_acacia" : 1,
+          "cocoa" : 1
+        }
+      },
+      "density": 1.5,
+      "chance": 1,
+      "forestness" : 1
+    }
+  },
+  {
+    "_comment": "terralith:highlands/steppe/bush",
+    "select": { "name": "terralith:valley_clearing" },
+    "apply": {
+      "species" : "oak_undergrowth",
+      "density": 0.3,
+      "chance": 0.3
+    }
+  },
+  {
+    "_comment": "minecraft:trees_water",
+    "select": { "name": "terralith:warm_river" },
+    "apply": {
+      "species" : "oak",
+      "density": 0.3,
+      "chance": 0.3
+    }
+  },
+  {
+    "_comment": "minecraft:patch_cactus_decorated",
+    "select": { "name": "terralith:warped_mesa" },
+    "apply": {
+      "species": "nekorodynamictrees:saguaro_cactus",
+      "density": { "math": { "add": [ { "mul": [ "noise", 0.6 ] }, 0.4 ] } },
+      "chance": 0.3
+    }
+  },
+  {
+    "_comment": "terralith:cliffs/white/trees_small",
+    "select": { "name": "terralith:white_cliffs" },
+    "apply": {
+      "species" : "nekorodynamictrees:poplar",
+      "density": 0.2,
+      "chance": 1
+    }
+  },
+  {
+    "_comment": "minecraft:patch_cactus_decorated",
+    "select": { "name": "terralith:white_mesa" },
+    "apply": {
+      "species": "nekorodynamictrees:saguaro_cactus",
+      "density": { "math": { "add": [ { "mul": [ "noise", 0.6 ] }, 0.4 ] } },
+      "chance": 0.3
+    }
+  },
+  {
+    "_comment": "minecraft:trees_mountain",
+    "select": { "name": "terralith:windswept_spires" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "spruce" : 2,
+          "oak" : 1
+        }
+      },
+      "density": 0.01,
+      "chance": 1
+    }
+  },
+  {
+    "_comment1": "terralith:snowy/trees_center",
+    "_comment2": "terralith:snowy/trees_giant",
+    "_comment3": "terralith:snowy/trees_edge",
+    "_comment4": "terralith:snowy/trees_outer",
+    "select": { "name": "terralith:wintry_forest" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "spruce" : 1,
+          "nekorodynamictrees:big_spruce" : 1,
+          "nekorodynamictrees:tall_spruce" : 1,
+          "mega_spruce" : 1,
+          "nekorodynamictrees:giga_spruce" : 1
+        }
+      },
+      "density": 2.5,
+      "chance": 1,
+      "forestness" : 1
+    }
+  },
+  {
+    "_comment1": "terralith:snowy/trees_center",
+    "_comment2": "terralith:snowy/trees_giant",
+    "_comment3": "terralith:snowy/trees_edge",
+    "_comment4": "terralith:snowy/trees_outer",
+    "select": { "name": "terralith:wintry_lowlands" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "spruce" : 1,
+          "nekorodynamictrees:big_spruce" : 1,
+          "nekorodynamictrees:tall_spruce" : 1,
+          "mega_spruce" : 1,
+          "nekorodynamictrees:giga_spruce" : 1
+        }
+      },
+      "density": 2.5,
+      "chance": 1
+    }
+  },
+  {
+    "_comment1": "terralith:yellowstone/spruce_trees_big",
+    "_comment2": "terralith:yellowstone/spruce_trees_big_alt",
+    "_comment3": "terralith:yellowstone/birch_trees",
+    "_comment4": "terralith:yellowstone/birch_trees_alt",
+    "select": { "name": "terralith:yellowstone" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "spruce" : 1,
+          "nekorodynamictrees:northern_spruce" : 2,
+          "nekorodynamictrees:birch_pine" : 2,
+          "nekorodynamictrees:big_spruce" : 1
+        }
+      },
+      "density": 0.8,
+      "chance": 0.8
+    }
+  },
+  {
+    "_comment": "terralith:yosemite/oaks",
+    "select": { "name": "terralith:yosemite_lowlands" },
+    "apply": {
+      "species" : {
+        "random" : {
+          "nekorodynamictrees:ponderosa_pine" : 4,
+          "nekorodynamictrees:cedar" : 4,
+          "nekorodynamictrees:northern_spruce" : 1,
+          "nekorodynamictrees:scruffy_birch_pine" : 1,
+          "nekorodynamictrees:birch_pine" : 1,
+          "nekorodynamictrees:big_spruce" : 1
+        }
+      },
+      "density": 1,
+      "chance": 1
+    }
+  }
+]

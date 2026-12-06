@@ -1,0 +1,12 @@
+{
+    "values": [
+        {
+            "id": "nekorodynamictrees:rooty_bwg_spirit_aerial_roots",
+            "required": false
+        },
+        {
+            "id": "nekorodynamictrees:rooty_bwg_white_mangrove_aerial_roots",
+            "required": false
+        }
+    ]
+}
