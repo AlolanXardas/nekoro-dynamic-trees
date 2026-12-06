@@ -1,0 +1,101 @@
+plugins {
+    id 'fabric-loom' version '1.17.21'
+    id 'java-library'
+}
+
+version = mod_version
+group = 'dev.xardas'
+base.archivesName = 'nekorodynamictrees'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+loom {
+    accessWidenerPath = file('src/main/resources/nekorodynamictrees.accesswidener')
+    // dev test client (Claude's screenshot tests): runs/client has its own mods (the tree mods), configs and saves
+    runs {
+        client {
+            runDir 'runs/client'
+            programArgs '--quickPlaySingleplayer', 'dttest'
+        }
+    }
+}
+
+sourceSets.main {
+    java.srcDirs '../common/java-core', '../common/java-fabric'
+    // trees and hand-made assets in common; models, blockstates, loot tables and lang come from the NeoForge data run
+    // (Dynamic Trees for Fabric has no data run)
+    resources.srcDirs '../common/resources', '../neoforge-1.21.1/src/generated/resources'
+}
+
+repositories {
+    mavenCentral()
+}
+
+// The mods this one builds on, taken from the Fabric Test instance (not shipped, not on GitHub)
+def treeMods = ['libs/dynamictrees-fabric-1.21.1-1.7.2-BETA.jar', 'libs/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar',
+                'libs/Ecologics-Fabric-1.21.1-2.3.12.jar',
+                'libs/Terralith_1.21.x_v2.6.2.jar', 'libs/lithostitched-1.8.1-fabric-21.1.jar',
+                'libs/Oh-The-Biomes-Weve-Gone-Fabric-2.6.4.jar', 'libs/Oh-The-Trees-Youll-Grow-fabric-1.21.1-5.3.6.jar',
+                'libs/Corgilib-Fabric-1.21.1-5.0.0.10.jar', 'libs/TerraBlender-fabric-1.21.1-4.1.0.8.jar',
+                'libs/BiomesOPlenty-fabric-1.21.1-21.1.0.14.jar',
+                'libs/GlitchCore-fabric-1.21.1-2.1.0.2.jar', 'libs/croptopia-fabric-1.21.1-4.2.4.jar',
+                'libs/EpheroLib-FABRIC-1.2.0-1.21.1.jar', 'libs/letsdo-vinery-fabric-1.5.6.jar',
+                'libs/letsdo-foundation-fabric-1.1.0.jar', 'libs/architectury-13.0.12-fabric.jar',
+                'libs/Cobblemon-fabric-1.8.4+1.21.1.jar']
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_version}"
+    treeMods.each { modCompileOnly files(it) }
+    compileOnly 'com.google.code.findbugs:jsr305:3.0.2'
+    compileOnly "com.google.code.findbugs:jsr305:3.0.2"
+}
+
+processResources {
+    inputs.property 'version', version
+    filesMatching('fabric.mod.json') {
+        expand version: version
+    }
+    exclude '.cache', 'META-INF/neoforge.mods.toml'
+    // a hand-made file in common wins over a generated one of the same name (common comes first in srcDirs)
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    // Fabric's built-in packs live in resourcepacks/<name>, data and resources alike
+    from('../common/resources/datapacks') { into 'resourcepacks' }
+    exclude 'datapacks/**'
+    // Loot tables and recipes carry NeoForge load conditions; Fabric reads the same ones as fabric:load_conditions
+    doLast {
+        def slurper = new groovy.json.JsonSlurper()
+        def convert
+        convert = { c ->
+            switch (c.type) {
+                case 'neoforge:mod_loaded': return [condition: 'fabric:all_mods_loaded', values: [c.modid]]
+                case 'neoforge:or': return [condition: 'fabric:or', values: c.values.collect { convert(it) }]
+                case 'neoforge:and': return [condition: 'fabric:and', values: c.values.collect { convert(it) }]
+                case 'neoforge:not': return [condition: 'fabric:not', value: convert(c.value)]
+                case 'nekorodynamictrees:part': return [condition: 'nekorodynamictrees:part', part: c.part]
+                default: throw new GradleException("No Fabric form for the load condition ${c.type}")
+            }
+        }
+        fileTree(destinationDir).include('**/*.json').each { f ->
+            if (!f.text.contains('neoforge:conditions')) return
+            def json = slurper.parse(f)
+            if (!(json instanceof Map) || !json.containsKey('neoforge:conditions')) return
+            def out = ['fabric:load_conditions': json['neoforge:conditions'].collect { convert(it) }]
+            out.putAll(json.findAll { k, v -> k != 'neoforge:conditions' })
+            f.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(out)) + '\n'
+        }
+    }
+}
+
+jar {
+    from('../../LICENSE')
+}
+
+remapJar {
+    archiveFileName = "Nekoro-DT-${version}-Fabric-${minecraft_version}.jar"
+}

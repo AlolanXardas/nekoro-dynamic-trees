@@ -13,7 +13,7 @@ Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/nekoro-dt)
 
 | Minecraft | Loaders |
 |---|---|
-| 1.21.1 | NeoForge |
+| 1.21.1 | NeoForge, Fabric |
 
 ## Config
 

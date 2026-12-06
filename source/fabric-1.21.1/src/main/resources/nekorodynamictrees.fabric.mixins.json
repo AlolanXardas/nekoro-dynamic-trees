@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.xardas.nekorodynamictrees.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "HugeMushroomGenFeatureMixin",
+    "fabric.DynamicTreesFabricMixin",
+    "fabric.ModEventHandlerMixin",
+    "fabric.ProjectileMixin",
+    "fabric.ResourcesMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "fabric.DynamicTreesFabricClientMixin"
+  ]
+}

@@ -9,6 +9,7 @@ import net.minecraft.world.food.FoodProperties.Builder;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item.Properties;
 
+/** A seed that can be eaten (saguaro fruit); java-fabric has a class of the same name without the cactus check. */
 public class FoodSeed extends Seed {
    public static final FoodProperties SAGUARO_FRUIT = new Builder().nutrition(2).saturationModifier(0.2F).build();
 

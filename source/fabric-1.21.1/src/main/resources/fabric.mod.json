@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "nekorodynamictrees",
+  "version": "${version}",
+  "name": "Nekoro Dynamic Trees",
+  "description": "Dynamic Trees versions of cacti, huge mushrooms and the trees of other mods.",
+  "authors": [
+    "Alolan Xardas"
+  ],
+  "license": "MIT",
+  "icon": "assets/nekorodynamictrees/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.xardas.nekorodynamictrees.NekoroDynamicTreesFabric"
+    ],
+    "server": [
+      "dev.xardas.nekorodynamictrees.NekoroDynamicTreesFabricServer"
+    ],
+    "client": [
+      "dev.xardas.nekorodynamictrees.NekoroDynamicTreesFabricClient"
+    ],
+    "dynamictrees": [
+      "dev.xardas.nekorodynamictrees.NekoroDynamicTreesFabric"
+    ]
+  },
+  "mixins": [
+    "nekorodynamictrees.fabric.mixins.json"
+  ],
+  "accessWidener": "nekorodynamictrees.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "dynamictrees": ">=1.7.2"
+  }
+}
