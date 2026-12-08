@@ -20,7 +20,7 @@ import org.apache.logging.log4j.Logger;
 /**
  * The parts of this mod, one per tree mod. A part runs only when its tree mod is loaded. The original Dynamic Trees
  * addon for that mod comes first (user, 2026-12-06): while it is installed, the matching part stays off as a whole
- * (tree pack, blocks, built-in packs, loot tables and recipes through the condition nekorodynamictrees:part), unless config/Nekoro/dynamic_trees.json says "on".
+ * (tree pack, blocks, built-in packs, loot tables and recipes through the condition nekorodynamictrees:part), unless config/Nekoro/DynamicTrees/parts.json says "on".
  */
 public final class Parts {
     private static final Logger LOGGER = LogManager.getLogger("Nekoro Dynamic Trees");
@@ -91,7 +91,7 @@ public final class Parts {
             """;
 
     private static JsonObject read() {
-        Path file = LoaderPlatform.configDir().resolve("Nekoro").resolve("dynamic_trees.json");
+        Path file = LoaderPlatform.configDir().resolve("Nekoro").resolve("DynamicTrees").resolve("parts.json");
         try {
             if (Files.notExists(file)) {
                 Files.createDirectories(file.getParent());

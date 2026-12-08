@@ -17,7 +17,7 @@ Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/nekoro-dt)
 
 ## Config
 
-`config/Nekoro/dynamic_trees.json`: the trees of each mod can be turned on or off, also next to its original addon.
+`config/Nekoro/DynamicTrees/parts.json`: the trees of each mod can be turned on or off, also next to its original addon.
 The trees themselves are Dynamic Trees tree packs, which datapacks can change.
 
 ## License
